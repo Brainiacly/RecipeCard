@@ -100,3 +100,6 @@ Smart guides are on by default. During movement and resizing, colored lines show
 Reference Notes no longer attempts unreliable cross-origin cookbook downloads. The cookbook source links remain, along with local document import and offline recipe planning prompts. To use an author’s text, open the source, download its plain text edition and import it. Offline prompts are not historical author recipes. Notes remain temporary unless explicitly inserted.
 
 Install over Build 11; no new dependencies or secrets. Targeted Chromium checks are in `tests/test_precision_guides.py`.
+
+### Build 11.2 — Rotated object selection
+Single-object selection frames, resize handles and the rotation control now follow the object's rotation, using physical card coordinates. Side resizing preserves font size; corners scale proportionally. The printed frame and text continue to share the same transform. Magnetic snapping is bypassed for rotated resize handles (movement snapping and guide display remain available). Multi-object selections retain a page-aligned bounding box. Targeted Chromium tests: `python tests/test_rotated_selection.py`, `python tests/test_precision_guides.py`, `python tests/test_v11.py`.
