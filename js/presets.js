@@ -13,7 +13,7 @@ function sampleProject(r){
  const make=(role,text,size,more={})=>({id:'sample-'+i+'-'+role,name:role==='directions'?'Directions':role[0].toUpperCase()+role.slice(1),role,type:'text',text,heading:'',x:0,y:0,w:1,h:.1,size,font:'Georgia',color:ink,accent,align:'left',valign:'middle',autoFit:false,columns:1,list:'plain',spacing:1.16,opacity:1,rotation:0,...more});
  const titleFont=['Georgia','Georgia','Garamond','Georgia','Palatino Linotype','Trebuchet MS','Arial','Trebuchet MS','Garamond','Georgia','Georgia','Trebuchet MS','Georgia','Times New Roman','Georgia','Trebuchet MS','Georgia','Palatino Linotype','Georgia','Trebuchet MS','Trebuchet MS','Georgia','Palatino Linotype','Georgia'][i]||'Georgia';
  const t=make('title',r.title,32,{font:titleFont,bold:true,color:accent,align:'center',spacing:1.04}),me=make('meta',r.yield+'  •  '+r.time,12.5,{align:'center',color:accent}),ing=make('ingredients',r.ingredients,18,{heading:'Ingredients',list:'bullets'}),dir=make('directions',r.directions,18,{heading:'Directions',list:'numbered'}),story=make('story',r.story,12.5,{italic:true,align:'center'}),notes=make('notes',r.notes,11.5,{align:'center'});
- const p={id:'sample-'+i+'-photo',name:'Photo',role:'photo',type:'image',src:r.photo,alt:r.alt,fit:'crop',shape:'rect',opacity:1,rotation:0};
+ const p={id:'sample-'+i+'-photo',name:'Photo',role:'photo',type:'image',src:r.photo,alt:r.alt,fit:r.placeholder?'contain':'crop',shape:'rect',opacity:1,rotation:0};
  const box=(o,x,y,ww,hh)=>Object.assign(o,{x:x/w,y:y/h,w:ww/w,h:hh/h});
  const measure=(o,ww,size=o.size)=>textPlan(c,{...o,size,autoFit:false},ww,Infinity).needed+1;
  function choose(o,ww,maxH,maxSize=o.size,minSize=9){let z=maxSize;while(z>minSize&&measure(o,ww,z)>maxH)z-=.25;o.size=Math.max(minSize,z);return measure(o,ww)}
@@ -36,7 +36,10 @@ function sampleProject(r){
  }else{ // top or bottom image with two text columns.
    bodyStart=T+header(L,T,C)+gap;let avail=end-bodyStart,[a,b]=chooseBody(half,half,avail-145-gap,'columns'),th=Math.max(a,b),ph=avail-th-gap;if(layout===3){pair(L,bodyStart,C,a,b);box(p,L,bodyStart+th+gap,C,ph)}else{box(p,L,bodyStart,C,ph);pair(L,bodyStart+ph+gap,C,a,b)}
  }
- notes.text='Generated food image for illustration.';notes.size=11;let cw=p.w*w,ch=measure(notes,cw),oldH=p.h*h; p.h=Math.max(20,oldH-ch-4)/h;text(notes,p.x*w,(p.y+p.h)*h+3,cw,ch);s.objects=[t,p,me,ing,dir,story,notes];return s;
+ notes.text=r.placeholder?'Your photograph here.':'Generated food image for illustration.';notes.size=11;let cw=p.w*w,ch=measure(notes,cw),oldH=p.h*h; p.h=Math.max(20,oldH-ch-4)/h;text(notes,p.x*w,(p.y+p.h)*h+3,cw,ch);s.objects=[t,p,me,ing,dir,story,notes];
+ // A narrow, editable ornamental divider in the reserved footer gap.
+ const dc=document.createElement('canvas');dc.width=320;dc.height=20;const dg=dc.getContext('2d');dg.fillStyle=dg.strokeStyle=accent;dg.lineWidth=2;dg.beginPath();dg.moveTo(0,10);dg.lineTo(145,10);dg.moveTo(175,10);dg.lineTo(320,10);dg.stroke();dg.beginPath();dg.moveTo(160,1);dg.lineTo(170,10);dg.lineTo(160,19);dg.lineTo(150,10);dg.closePath();dg.fill();
+ const decoration=(suffix,x,y,ww,hh)=>box({id:'sample-'+i+'-ornament-'+suffix,name:'Decorative rule',role:'extra',type:'image',src:dc.toDataURL(),alt:'Decorative diamond divider',artwork:true,divider:{kind:'diamond',orientation:'horizontal',color:accent,weight:2},fit:'contain',shape:'rect',opacity:1,rotation:0},x,y,ww,hh);s.objects.push(decoration('footer',L+C*.25,end+2,C*.5,gap-4));if(Math.abs(ing.y-dir.y)<.002&&Math.abs(ing.h-dir.h)*h>32){const short=ing.h<dir.h?ing:dir;const long=short===ing?dir:ing;const blank=(long.h-short.h)*h;s.objects.push(decoration('column',short.x*w+short.w*w*.13,(short.y+short.h)*h+Math.min(20,blank*.35),short.w*w*.74,9));}return s;
 }
 
 /* V9.7: solid material frame patterns; appended IDs preserve REC files. */

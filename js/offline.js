@@ -7,7 +7,7 @@
  const close=()=>{menu.open=false};
  function move(el){if(!el)return;body.append(el);el.addEventListener('click',close)}
  const button=(label,fn)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',()=>{close();fn()});body.append(b);return b};
- const section=label=>{const h=document.createElement('strong');h.className='app-menu-section';h.textContent=label;body.append(h)};section('Recipe Catalogue');move($id('samplesMenu'));move(document.querySelector('.gallery-link'));move($id('referenceNotes'));section('Application');
+ const section=label=>{const h=document.createElement('strong');h.className='app-menu-section';h.textContent=label;body.append(h)};if($id('samplesMenu')){section('Recipe Catalogue');move($id('samplesMenu'));const galleryLink=document.querySelector('.gallery-link');if(galleryLink)galleryLink.hidden=true;move($id('referenceNotes'));body.append(document.createElement('hr'))}section('Application');
  const tools=document.querySelector('.v12-more-body');if(tools){for(const b of [...tools.querySelectorAll('button')])if(/^(Interface preferences|Help & shortcuts)/.test(b.textContent.trim()))move(b)}
  const install=button('Install app',installApp), update=button('Apply available update',applyUpdate);update.hidden=true;
  const status=document.createElement('small');status.setAttribute('role','status');body.append(status);body.append(document.createElement('hr'));move($id('darkToggle'));move($id('aboutButton'));
