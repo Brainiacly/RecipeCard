@@ -3,14 +3,14 @@
 Extract the entire ZIP. Open index.html in Edge or Chrome. No server, installation, or external libraries are required. Keep the folders together. For GitHub Pages, publish the folder contents from the repository root.
 
 ## Editing
-Choose Design & paper to change style, layout, borders, size and ingredients columns separately. Click objects to open their inspector; double-click text to focus its editor. Shift-click selects multiple objects; Select all selects all visible content. Drag to move, drag selection handles to resize; multi-object resizing is proportional. Borders are page-level settings, not objects. Use toolbar or keyboard Ctrl+A/C/V/X/D/Z/Y, Delete, Escape and arrow keys. Text inputs retain normal shortcuts. Add ingredients or steps in the inspector, one entry per line. Add content includes two starter pictures, decorations, photo import and a Wikimedia Commons search link. Verify licenses before importing downloaded art. Font choices depend on installed system fonts; imported fonts are available for the current session only.
+Choose Design & paper to change style, layout, borders, size and ingredients columns separately. Click objects to open their inspector; double-click text to focus its editor. Shift-click selects multiple objects; Select all selects all visible content. Drag to move, drag selection handles to resize; multi-object resizing is proportional. Borders are page-level settings, not objects. Use toolbar or keyboard Ctrl+A/C/V/X/D/Z/Y, Delete, Escape and arrow keys. Text inputs retain normal shortcuts. Add ingredients or steps in the inspector, one entry per line. Add content includes built-in shapes and artwork, photo import and live Wikimedia Commons search. Verify licenses before importing downloaded art. Font choices depend on installed system fonts; imported fonts are available for the current session only.
 
 Save project downloads JSON; Open restores it. Autosave uses browser localStorage when available. PNG/JPEG export uses 300 pixels per inch of selected dimensions; browser image metadata may report 96 DPI, so choose the intended physical dimensions when printing. Print / PDF invokes the browser print dialog; select actual size and the appropriate paper, or Save as PDF. Printer margins may vary. Text automatically shrinks inside its box and reports overflow if it cannot fit. Small cards and long recipes may need manual rearrangement. Single-page projects only. No nutritional facts.
 
 ## Structure
 index.html — interface
 css/editor.css — editor and print appearance
-js/sample.js — initial family recipe and embedded starter images
+js/sample.js — public recipe samples and embedded original illustrations
 js/designs.js — styles, borders, layouts, paper and font choices
 js/render.js — canvas painting and text fitting
 js/editor.js — editing, selection, persistence and export
@@ -42,3 +42,6 @@ Run `python tests/test_footer.py` for precision and footer regression checks.
 The Recipe panel is the default. Choose Title, Servings & time, Ingredients, Steps, Family story, Notes or Photo. Entries can be added, removed and reordered. Design & layout opens Themes, Borders, Paper and Add; Object tools opens Content, Font, Arrange and Layers. The card fits the available workspace with reduced padding; Hide editor enlarges the workspace. Existing saved projects remain compatible. `tests/test_builder.py` checks the new workflow in Chromium using an inline test harness. Older regression tests may require opening the secondary menus before clicking their controls.
 
 V6 also moves the secondary menus into the top toolbar, leaving the form area scrollable. Arrange offers left/right/top/bottom alignment to the safe border and horizontal/vertical centering of the selection. Dragging within eight screen pixels of the card center snaps to the center and shows a temporary guide; hold Alt to bypass snapping. X/Y and dimensions are percentages of the card. `python tests/test_alignment.py` and `python tests/test_auto_fit.py` verify center alignment, guides and startup fitting. Tests use Chromium, not physical touch devices or printers.
+
+## V7 update
+Public sample recipes are attributed to Martha Stewart, Ina Garten and Alton Brown with source links. Illustrations are original schematic food artwork, not publisher photographs. Online search requests reusable Wikimedia Commons bitmap results and stores source/license metadata with imported objects; check attribution and licensing before publishing. Theme and border menus are categorized and alphabetized. Old default recipe autosaves matching the former title are replaced; other locally saved projects may remain. Replace both old photo assets, and review your Git history and old project files separately.
