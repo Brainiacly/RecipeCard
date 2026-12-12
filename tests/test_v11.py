@@ -23,9 +23,9 @@ with sync_playwright() as p:
  page.evaluate('setSelect([state.objects.find(o=>o.type==="image").id])');assert page.locator('#v11Quick').get_by_role('button',name='Picture & frame').is_visible()
  page.evaluate('setSelect([state.objects.find(o=>o.type==="text").id])');assert page.locator('#v11Quick').get_by_role('button',name='Text properties').is_visible()
  page.locator('#previewButton').click();page.wait_for_timeout(300);assert page.locator('.v11-preview').is_visible();assert page.locator('.v11-preview canvas').evaluate('(c)=>c.width>100');page.locator('[data-view=close]').click()
- if page.evaluate('!!crypto.subtle'): assert page.evaluate('''async()=>{let a=await recipeRec2.encode(state), c=await recipeRec2.encode(state), b=await recipeRec2.decode(a.buffer), old=encodeRec(state), legacy=await recipeRec2.decode(old.buffer);a[a.length-1]^=1;let rejected=false;try{await recipeRec2.decode(a.buffer)}catch{rejected=true}return rejected&&b.objects.length===state.objects.length&&legacy.objects.length===state.objects.length&&a.slice(5,21).some((v,i)=>v!==c[i+5])}''')
+ assert page.evaluate('''async()=>{let a=await recipeRec2.encode(state), c=await recipeRec2.encode(state), b=await recipeRec2.decode(a.buffer), old=encodeRec(state), legacy=await recipeRec2.decode(old.buffer);let same=a.every((v,i)=>v===c[i]);a[20]^=3;let rejected=false;try{await recipeRec2.decode(a.buffer)}catch{rejected=true}return rejected&&b.objects.length===state.objects.length&&legacy.objects.length===state.objects.length&&same}''')
  for w,h in [(1440,900),(768,1024),(390,844)]:
   page.set_viewport_size({'width':w,'height':h});page.wait_for_timeout(250); print(w,page.evaluate('({stage:$("stage").clientHeight,card:canvas.clientHeight,body:document.body.scrollWidth})'));assert page.evaluate('$("stage").clientHeight>0');assert page.locator('#collapseTools').is_visible();assert page.locator('#toggleRight').is_visible()
  print('errors',errors);assert not errors,errors
- print('PASS grouping, contextual selection, preview, three viewports; browser crypto tested only when available (see test_rec2.cjs for codec tests)')
+ print('PASS grouping, contextual selection, preview, three viewports; REC2 codec checked')
  b.close()
