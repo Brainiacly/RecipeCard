@@ -84,3 +84,32 @@ html[data-theme=light] .inline-card-edit{background:#e9e9df}
 #sideControls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;padding:5px 8px;background:var(--surface);border-bottom:1px solid var(--line);flex:none;color:var(--ink)}
 #sideTabs{display:flex;gap:4px}#sideControls button{min-height:34px;padding:5px 9px;font-size:12px}#sideHint{color:var(--muted);font-size:11px}.beta-tag{font-size:10px;text-transform:uppercase;letter-spacing:.05em;margin-inline-start:2px}
 @media(pointer:coarse){#sideControls button{min-height:44px}}@media(max-width:599px){#sideHint{display:none}#sideControls{justify-content:space-between;gap:4px}}
+/* V9.12 stable pane controls and compact horizontal mobile rails. */
+.pane-toggle{flex:0 0 30px;display:flex;align-items:flex-start;justify-content:center;padding:4px 2px;background:var(--surface);border-inline-end:1px solid var(--line)}.pane-toggle button{min-width:26px;min-height:32px;padding:2px 5px;font-size:20px;line-height:1}.pane-toggle.right{order:2;border-inline-start:1px solid var(--line);border-inline-end:0}#rightRail{order:3}.pane-toggle.left{order:0}#tools{order:0}#workspace{order:1} .rights-check{display:flex!important;flex-direction:row!important;align-items:center;gap:10px}.rights-check input{width:20px;height:20px;min-height:20px;flex:none}.rights-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.rights-dialog button:disabled{opacity:.45}.studio-about .about-head img{width:76px;height:76px}.studio-about h3{font-size:1.15rem;color:var(--ink)}
+@media(max-width:849px){header .file-actions{display:flex;flex-wrap:nowrap!important;overflow-x:auto!important;justify-content:flex-start!important;min-width:0;width:100%;gap:5px}header .file-actions>*{flex:none;white-space:nowrap}#recipeSections{display:flex!important;overflow-x:auto;flex-wrap:nowrap;gap:5px;padding-bottom:5px}#recipeSections button{flex:none;white-space:nowrap} .pane-toggle{flex:0 0 auto;width:100%;height:32px;justify-content:flex-end;padding:0 6px;align-items:center} .pane-toggle.right{order:2} .pane-toggle button{min-height:30px;min-width:38px}#tools{max-height:35%}#rightRail{flex-wrap:nowrap;overflow-x:auto}#flyout{bottom:77px}#contextTools{overflow-x:auto;flex-wrap:nowrap}}
+@media print{.pane-toggle,#sideControls{display:none!important}body.unapproved-print>*{display:none!important}body.unapproved-print::before{content:'Please confirm content rights using the application export menu before printing.';display:block;color:#000}}
+/* Compact mobile chrome: collapse controls sit at the edges, not on extra rows. */
+@media(max-width:849px){
+ .pane-toggle{position:absolute;z-index:12;width:38px;height:34px;background:transparent;border:0;padding:0;top:3px;bottom:auto;display:flex;justify-content:center}
+ .pane-toggle.left{left:3px;right:auto}.pane-toggle.right{right:3px;left:auto}
+ .pane-toggle button{min-width:34px;min-height:32px;border:1px solid var(--line);background:var(--surface)}
+ #tools:not(.collapsed) .panel-heading{padding-left:46px;padding-right:46px;min-height:38px}
+ #sideControls{padding-inline:44px;justify-content:center;min-height:38px;gap:4px}
+ #sideControls button{min-height:30px;padding:4px 8px}
+ #rightRail{min-height:36px;padding-block:2px}
+ #flyout{bottom:40px}
+ header .brand span{display:none}header .brand strong{font-size:16px}header .brand-mark{width:30px;height:30px}
+ header{padding:4px 8px;gap:4px}header .file-actions button,header .file-actions a,header .export-menu summary{min-height:34px;padding:5px 9px;font-size:12px}
+ #contextTools{padding:2px 0}#contextTools input,#contextTools select,#contextTools button{min-height:32px}
+ #actionFooter{padding-block:2px}#actionFooter nav button{min-height:34px}
+}
+@media(max-width:849px) and (max-height:500px) and (orientation:landscape){
+ header .brand{flex:0 0 auto}header .file-actions{flex:1 1 0!important;width:0!important;max-width:100%;min-width:0}
+ header #contextTools{flex:1 1 100%;max-height:40px}
+ #tools:not(.collapsed){max-height:42%;overflow:hidden}
+ #rightRail{min-height:34px}#sideControls{padding-block:2px}#status{font-size:11px;padding-block:2px}
+ #actionFooter nav{padding-block:0}#actionFooter nav button{min-height:32px}
+}
+
+/* Drawing studio: persistent tools, transparent artwork and responsive board. */
+.drawing-dialog{width:min(1040px,96vw);max-width:96vw;max-height:94dvh;overflow:auto;padding:16px;border:1px solid var(--line,#697581);border-radius:14px;background:var(--surface,#222b35);color:var(--ink,#eee);box-shadow:0 16px 60px #0006}.drawing-dialog::backdrop{background:#0009}.drawing-head,.drawing-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.drawing-head h2{margin:0;flex:1;font-size:1.15rem}.drawing-controls{display:flex;gap:10px;align-items:end;flex-wrap:wrap;padding:12px 0}.drawing-controls label{display:flex;flex-direction:column;gap:4px;font-size:.83rem}.drawing-controls label:has(input[type=checkbox]){flex-direction:row;align-items:center;min-height:36px}.drawing-controls input[type=number]{width:74px}.drawing-controls input[type=color]{width:48px;min-height:36px}.drawing-area{display:grid;place-items:center;min-height:0;background:#7b849322;border:1px solid #7b849355;border-radius:8px;padding:8px}.drawing-surface{position:relative;width:min(100%,calc(49dvh * var(--drawing-ratio,1)));background:white;box-shadow:0 2px 12px #0004}.drawing-surface canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.drawing-surface #drawingInk{touch-action:none;cursor:crosshair}.drawing-actions{padding-top:12px}.drawing-actions span{flex:1;min-width:120px;font-size:.85rem}.drawing-actions #drawingInsert{font-weight:700}.drawing-dialog button{min-height:38px}.drawing-dialog button:disabled{opacity:.5}@media(max-width:650px){.drawing-dialog{padding:10px}.drawing-controls{flex-wrap:nowrap;overflow-x:auto;align-items:center;padding:8px 0}.drawing-controls>*{flex:0 0 auto}.drawing-surface{width:min(100%,calc(44dvh * var(--drawing-ratio,1)))}.drawing-actions{gap:6px}.drawing-actions span{flex-basis:100%}}
