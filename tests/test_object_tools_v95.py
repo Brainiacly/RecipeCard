@@ -12,7 +12,7 @@ with sync_playwright() as p:
  page.evaluate("let o=selected()[0];o.text='A long text that should wrap into multiple lines rather than overflow the box. '.repeat(4);o.w=.35;o.h=.01;o.size=18;o.autoFit=false;fitTextBox(o,true)")
  assert page.evaluate('!textPlan(ctx,selected()[0],selected()[0].w*state.width*base,selected()[0].h*state.height*base).overflow')
  page.evaluate("setSelect(state.objects.map(o=>o.id));rotateSelection(90)");assert page.evaluate('selected().every(o=>o.rotation===90)')
- page.evaluate("setSelect([state.objects.find(o=>o.type==='image').id])");page.locator('#rightRail button[data-target=objectPanel]').click();assert page.locator('#inspector select').last.is_visible();page.locator('#inspector select').last.select_option('37');assert page.evaluate('selected()[0].frameBorder')==37
+ page.evaluate("setSelect([state.objects.find(o=>o.type==='image').id])");page.locator('#rightRail button[data-target=objectPanel]').click();assert page.locator('#inspector [data-property=frameBorder]').is_visible();page.locator('#inspector [data-property=frameBorder]').select_option('37');assert page.evaluate('selected()[0].frameBorder')==37
  page.evaluate("setSelect([state.objects.find(o=>o.type==='image').id]);canvas.focus()")
  page.evaluate("let a=selected()[0];let r=canvas.getBoundingClientRect();canvas.dispatchEvent(new MouseEvent('contextmenu',{bubbles:true,cancelable:true,clientX:r.left+(a.x+a.w/2)*r.width,clientY:r.top+(a.y+a.h/2)*r.height}))");assert page.get_by_role('menuitem',name='Picture options & border').is_visible();page.keyboard.press('Escape');assert not page.get_by_role('menu').is_visible()
  page.evaluate("setSelect([state.objects.find(o=>o.type==='text').id]);canvas.focus()")

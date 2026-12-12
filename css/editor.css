@@ -63,3 +63,24 @@ header #contextTools{flex:0 0 100%;width:100%;min-width:0}
 
 .font-stepper{display:inline-flex;align-items:center;gap:3px;min-width:0}.font-stepper input{min-width:0;width:5.2em!important;appearance:textfield}.font-stepper input::-webkit-inner-spin-button,.font-stepper input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.font-stepper button{min-width:30px;padding:3px 7px;min-height:32px} @media(pointer:coarse){.font-stepper button{min-width:44px;min-height:44px}}
 .object-context-menu{position:fixed;z-index:99999;display:grid;gap:2px;min-width:210px;max-width:calc(100vw - 8px);max-height:calc(100dvh - 8px);overflow:auto;padding:7px;background:#fff;color:#202a38;border:1px solid #aab4c1;border-radius:10px;box-shadow:0 8px 28px #0003}.object-context-menu[hidden]{display:none}.object-context-menu strong{padding:7px 9px;font-size:.85rem}.object-context-menu button{text-align:left;background:transparent;color:inherit;border:0;min-height:34px;padding:7px 10px;border-radius:5px}.object-context-menu button:hover,.object-context-menu button:focus-visible{background:#e1edf9;color:#133f70}.object-context-menu button:disabled{opacity:.45}html[data-theme=dark] .object-context-menu,body.dark .object-context-menu{background:#202b3a;color:#f1f5f9;border-color:#64748b} @media(pointer:coarse){.object-context-menu button{min-height:44px}}
+
+/* V9.7 low-glare day mode and consistent dark chrome. Recipe canvas colors are untouched. */
+:root[data-theme=light]{color-scheme:light;--ink:#263832;--muted:#495d54;--accent:#285d4d;--accent-dark:#184636;--line:#899b91;--surface:#deded3;--soft:#cbd3c8}
+html[data-theme=light] body{background:#c3cac0;color:var(--ink)}
+html[data-theme=light] :is(header,aside,nav,#contextTools,#actionFooter,#rightRail,#flyout,#status,.panel-heading,.menu-items){background:var(--surface);color:var(--ink)}
+html[data-theme=light] :is(button,input,select,textarea){background:#e9e9df;color:var(--ink);border-color:var(--line)}
+html[data-theme=light] button:hover{background:var(--soft)}
+html[data-theme=light] :is(button.active,button[aria-pressed=true],.export-menu summary,.primary-add){background:var(--accent);color:#fff}
+html[data-theme=light] #stage{background:radial-gradient(#a0aea2 .7px,transparent .7px) 0 0/16px 16px,#bcc7ba}
+html[data-theme=light] .object-context-menu{background:#deded3;color:var(--ink);border-color:var(--line)}
+html[data-theme=light] .object-context-menu button:hover{background:#bbc9bc;color:#183d31}
+html[data-theme=light] :is(button,input,select,textarea,summary,a):focus-visible{outline:3px solid #285d4d;outline-offset:2px}
+.brand-mark{background:none;border-radius:50%}.brand-mark img{width:100%;height:100%;display:block}.studio-about{max-width:min(460px,calc(100vw - 24px));background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:24px;line-height:1.55}.studio-about::backdrop{background:#0d1919a8}.about-head{display:flex;align-items:center;gap:14px}.about-head h2,.about-head p{margin:0}.studio-about form{display:flex;justify-content:flex-end}.studio-about button{min-height:44px;padding:8px 20px}.art-tile[hidden]{display:none!important}
+#addButtons button[hidden]{display:none!important}
+html[data-theme=light] #delete{background:#d9c5c0;color:#702d2d;border-color:#a68d86}
+html[data-theme=light] .inline-card-edit{background:#e9e9df}
+
+/* V9.8 double-sided controls remain outside the printable canvas. */
+#sideControls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;padding:5px 8px;background:var(--surface);border-bottom:1px solid var(--line);flex:none;color:var(--ink)}
+#sideTabs{display:flex;gap:4px}#sideControls button{min-height:34px;padding:5px 9px;font-size:12px}#sideHint{color:var(--muted);font-size:11px}.beta-tag{font-size:10px;text-transform:uppercase;letter-spacing:.05em;margin-inline-start:2px}
+@media(pointer:coarse){#sideControls button{min-height:44px}}@media(max-width:599px){#sideHint{display:none}#sideControls{justify-content:space-between;gap:4px}}
