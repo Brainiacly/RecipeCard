@@ -30,3 +30,10 @@ Verification for v2: the updated browser smoke test passed all 81 themes, 97 bor
 ## V3 responsive workspace
 
 Phone layouts put the card first and the collapsible editing panel below it. Wider screens use a side-by-side inspector. The eight design tools, scrollable quick actions, export menu, touch multi-select toggle, 44px touch controls and responsive fit mode work without a framework or backend. Manual zoom is retained until Fit is selected again. Browser tests cover six viewport sizes; physical devices and Safari have not been tested. The regression tests inline local scripts/styles because local HTTP navigation is blocked in the test environment.
+
+## V4: automatic viewport fitting
+The card opens at the largest zoom that fits both available workspace dimensions, with consistent padding and centered positioning. Automatic fitting follows screen, panel, and paper changes (including undo and new projects). Manually moving the zoom slider disables automatic fitting until Fit is selected. Resource URLs include a version query to reduce stale browser assets after deployment. Tests: `python tests/test_auto_fit.py`, `python tests/test_responsive.py`, `python tests/test_browser.py` (Chromium with Playwright). Tests inline the local source files because the test environment blocks local HTTP navigation.
+
+## V5
+Font sizes accept 1–200 canvas pixels in 0.01 increments, with two decimal places displayed. Auto fit may reduce the rendered size; disable it for exact sizing. Selection actions remain in a persistent bottom dock, and checkbox labels align horizontally.
+Run `python tests/test_footer.py` for precision and footer regression checks.

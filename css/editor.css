@@ -7,3 +7,19 @@
 /* On phones, all eight design tools stay visible without sideways scrolling. */
 @media(max-width:599px){.paneltabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.paneltabs button{font-size:12px;padding:8px 3px;min-width:0}.panel-heading{padding:3px 12px}.panel-heading button{min-height:44px}aside{max-height:51%}}
 @media(max-height:500px) and (max-width:849px){.paneltabs{display:flex;overflow-x:auto}.panel-heading{display:flex;padding:0 12px}.panel-heading button{min-height:44px}aside{max-height:55%}}
+
+/* Center fitted art on both axes; oversized art remains scrollable. */
+@media screen{#stage{display:flex;align-items:flex-start;justify-content:flex-start;padding:clamp(8px,1.5vw,20px)}#card{margin:auto;max-width:none;max-height:none}}
+
+/* V5: persistent action dock; consistent checkbox alignment. */
+#actionFooter{flex:none;display:flex;align-items:center;gap:12px;background:var(--surface);border-top:1px solid var(--line);padding:6px 12px calc(6px + env(safe-area-inset-bottom,0px));z-index:6;min-width:0}
+#actionFooter nav{flex:1;min-width:0;border:0;padding:0;justify-content:flex-start;gap:6px;background:transparent}
+.footer-label{font-size:12px;font-weight:700;color:var(--muted)}
+#actionFooter #delete{margin-left:auto}
+#toolbar{justify-content:flex-end;padding-block:4px}
+#toolbar #undo{margin-right:0}#toolbar #redo{margin-right:auto}
+label.check-row,label:has(input[type=checkbox]){display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:10px;min-height:40px;margin:0 0 6px;padding:4px 0;line-height:1.4}
+label input[type=checkbox]{flex:0 0 20px;width:20px;height:20px;min-height:20px;margin:0;padding:0;vertical-align:middle}
+#inspector>strong,#fontInspector>strong,#arrangeInspector>strong{display:block;margin-bottom:14px}
+@media(max-width:599px){#actionFooter{padding-inline:8px;gap:0}.footer-label{display:none}#actionFooter nav button{padding-inline:10px;font-size:12px}#actionFooter #delete{margin-left:0}#toolbar{padding-inline:8px}#zoom{width:76px}}
+@media print{#actionFooter{display:none!important}}
