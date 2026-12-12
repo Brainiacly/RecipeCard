@@ -1,3 +1,22 @@
+# Version 13.0 — picture library and reliability update
+
+Apply this patch over version 12.1. The existing installation, REC2 format, and project controls are retained. Back up personal REC files before updating. No secrets or backend are needed.
+
+- New cards and all 24 existing sample designs start with zero outer-border inset. Old projects retain their own border settings.
+- Pictures & artwork includes searchable sample photographs, a general-food view of those same photographs, and pictures already on either side of the current project. Upload and replace remain available. All 24 sample photographs are reusable. The general-food collection does not yet contain additional independent photos.
+- Reference notes includes additional original recipe-planning prompts by cuisine and category. These are not finished, kitchen-tested recipes. External cookbook links and local document import remain separate from the project.
+- REC2 saves embed image data from both sides, including uploaded pictures and supported retrievable image URLs. A failed image retrieval stops saving instead of producing a broken project. Existing REC1/REC2 files remain supported. The decoded REC2 limit is now 64 MiB; upload/paste limit is 24 MiB per raster image and 64 megapixels. Large projects may still exhaust available device memory. Make regular REC backups.
+- Browser recovery uses IndexedDB where available and falls back to local storage. Small projects get a synchronous local backup as well. Temporary notes are excluded. Browser storage is not a replacement for a downloaded REC file. Decoded unused image cache entries are trimmed when possible.
+- Application menu is organized into discovery and application sections; About is last, after the light/dark control. PWA cache has been versioned for this release.
+
+## Verification and limitations
+
+Actual Chromium integration tests (inline application resources, simulated localStorage) covered the 24 sample layouts, border insets, library categories and search, a real PNG upload, image embedding including a temporary blob URL, two-sided REC save/reopen, PDF page dimensions, PNG resolution metadata, and four responsive viewport sizes. Existing Version 12 command, format painter, group, image adjustment, palette, recovery, sheet PDF and command-dialog integration, rotated selection, and REC2 codec tests also ran successfully. JavaScript syntax and local resource paths were checked. Live IndexedDB recovery, service worker installation, actual offline use, real mobile devices, external searches and physical printing were not verified in this environment. The older source notes below document previous releases, not promises about this release.
+
+Run the tests from the project root with Node.js and (for browser tests only) Python, Playwright, Chromium, Pillow and PyMuPDF installed. `node tests/test_rec2.cjs`, `python tests/test_v13.py`, `python tests/test_v12.py`, and `python tests/test_rotated_selection.py`.
+
+---
+
 # Recipe Card Studio — Version 10.0
 
 Created by Brian Phillips.
@@ -116,3 +135,10 @@ Verified: `tests/test_v12.py`, `tests/test_v11.py`, `tests/test_precision_guides
 
 ## 12.1 — Installable app and application menu
 Use Menu → Install app on HTTPS GitHub Pages. Browser installation and REC file associations depend on platform support. The Menu also contains Samples, Design gallery, interface preferences, help, theme toggle and About (last). Project commands stay in the header. The static cache supports offline editing after installation; external resources remain online-only. Apply available update appears when a replacement worker is waiting; save a REC backup before updating. No secrets required.
+
+## Version 13.1 — Recipe Catalogue and local image storage
+Install directly over 12.1 (or 13.0). The catalogue contains 24 existing designed samples. The compact synchronous `js/sample.js` metadata supports direct browser opening; `catalogue/index.json` is a matching structured catalogue index for future development. Photographs are separate JPEG assets and the picture chooser uses lazy WebP thumbnails. Gallery cards render near the viewport rather than all at startup. New recipe ideas include banana cream pie, chocolate and vanilla pudding pops and lemon bars; these are planning prompts, not verified finished recipes. No database server, Redis or SQLite runtime is required.
+
+Uploaded pictures remain embedded in the working project, which uses IndexedDB recovery with a small localStorage fallback. Export does not delete pictures. Save REC backups: the REC2 writer embeds referenced images on both sides, up to the existing 64 MiB decoded-project limit. Built-in image assets are cached on demand when the service worker is active, so unvisited photographs may require internet access. Browser storage can be cleared or evicted; it is not a permanent backup. HTTPS hosting is recommended; direct file opening may restrict fetching externalized assets for REC export.
+
+Verification for this revision: JavaScript syntax checks, existing REC2 codec tests, Chromium inline startup with simulated storage and embedded test assets, zero-inset sample checks and an embedded REC round trip. Actual HTTP navigation was blocked by the test environment, so live relative-image fetch, real IndexedDB persistence across reload, PWA caching, physical printing and full regression testing are not certified. Original photo dimensions are retained; separate full-resolution and thumbnail files are provided, but a separate optimized editing-preview tier and image deduplication across all projects are not implemented.

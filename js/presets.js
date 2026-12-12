@@ -8,7 +8,7 @@ const sampleStyleStart=styles.length;
 for(const r of samples){let [name,bg,ink,accent,edge,border]=r.design;styles.push([name+' • sample',bg,ink,accent,edge,'Georgia',border]);}
 function sampleProject(r){
  const [name,bg,ink,accent,edge,border,layout]=r.design,i=samples.indexOf(r),w=480,h=672;
- const s={version:1,width:5,height:7,style:sampleStyleStart+i,layout:[0,11,2,4,7,5][layout],border,borderWidth:4,borderInset:.045,borderDepth:.155,borderOpacity:1,borderColor:edge,background:bg,columns:1,objects:[],sampleIndex:i};
+ const s={version:1,width:5,height:7,style:sampleStyleStart+i,layout:[0,11,2,4,7,5][layout],border,borderWidth:4,borderInset:0,borderDepth:.155,borderOpacity:1,borderColor:edge,background:bg,columns:1,objects:[],sampleIndex:i};
  const c=document.createElement('canvas').getContext('2d'),margin=borderSafe(s)+9,L=margin,R=w-margin,C=R-L,T=margin,B=h-margin,gap=12;
  const make=(role,text,size,more={})=>({id:'sample-'+i+'-'+role,name:role==='directions'?'Directions':role[0].toUpperCase()+role.slice(1),role,type:'text',text,heading:'',x:0,y:0,w:1,h:.1,size,font:'Georgia',color:ink,accent,align:'left',valign:'middle',autoFit:false,columns:1,list:'plain',spacing:1.16,opacity:1,rotation:0,...more});
  const titleFont=['Georgia','Georgia','Garamond','Georgia','Palatino Linotype','Trebuchet MS','Arial','Trebuchet MS','Garamond','Georgia','Georgia','Trebuchet MS','Georgia','Times New Roman','Georgia','Trebuchet MS','Georgia','Palatino Linotype','Georgia','Trebuchet MS','Trebuchet MS','Georgia','Palatino Linotype','Georgia'][i]||'Georgia';
