@@ -20,7 +20,12 @@ with sync_playwright() as p:
         page.evaluate('''()=>{const a=textObj('Moving','A'),b=textObj('Reference','B');Object.assign(a,{id:'move',x:.10,y:.12,w:.20,h:.13,size:12});Object.assign(b,{id:'reference',x:.55,y:.55,w:.22,h:.13,size:12});state.objects=[a,b];selection=[];refresh();}''')
         page.wait_for_timeout(60)
     def pref(key,value):
-        if not page.locator('#precisionPanel').is_visible(): page.get_by_role('button',name='Guides and snapping',exact=True).click()
+        if not page.locator('#precisionPanel').is_visible():
+            tool=page.get_by_role('button',name='Guides and snapping',exact=True)
+            if not tool.is_visible():
+                group=page.locator('#rightRail .v12-tool-group > summary',has_text='Arrange & guides')
+                if group.is_visible():group.click()
+            tool.click()
         page.locator('#precision-'+key).set_checked(value)
     def close_panel():
         if page.locator('#precisionPanel').is_visible():page.locator('#flyClose').click()
