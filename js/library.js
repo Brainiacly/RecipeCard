@@ -1,6 +1,7 @@
 (()=>{
 const picker=$('samplePicker'), source=$('sampleSource'); $('showClipart').onclick=()=>{if(typeof showFly==='function'){if(movedPanel?.id!=='addPanel')showFly('addPanel','Clipart & shapes');}else openPanel('addPanel');$('query').focus({preventScroll:true});};
 function sourceLink(r){source.href=r.source||'';source.textContent='Published reference: '+r.author;source.hidden=!r.source}
+picker.replaceChildren(new Option('Choose a recipe…',''));
 for(const cat of [...new Set(samples.map(r=>r.category))].sort()){let g=document.createElement('optgroup');g.label=cat;for(const r of samples.filter(r=>r.category===cat).sort((a,b)=>a.title.localeCompare(b.title)))g.append(new Option(r.title,samples.indexOf(r)));picker.append(g)}
 const [sampleCatLabel,sampleCat]=catalogCategorySelect(samples.map((r,i)=>[r.title,i]),(n,i)=>samples[i].category,v=>{for(const group of picker.querySelectorAll('optgroup'))group.hidden=!!v&&group.label!==v},'Recipe category');picker.closest('label').before(sampleCatLabel);
 let current=samples.find(r=>state.objects.some(o=>o.role==='title'&&o.text===r.title));if(current)sourceLink(current);else source.hidden=true;

@@ -279,649 +279,22 @@ EXTENSION: .jpg
 
 
 ========================================
-FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\catalogue\index.json
-FILENAME: index.json
-SIZE_BYTES: 24338
-EXTENSION: .json
+FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\assets\recipe-photo-placeholder.png
+FILENAME: recipe-photo-placeholder.png
+SIZE_BYTES: 5321
+EXTENSION: .png
 ----------------------------------------
-{
-  "version": 1,
-  "recipes": [
-    {
-      "title": "Crispy Carnitas Burritos",
-      "author": "Rick Bayless (carnitas inspiration)",
-      "source": "https://www.rickbayless.com/recipe/home-style-pork-carnitas/",
-      "time": "425°F • 10–15 min assembly bake",
-      "ingredients": "3 cups cooked pork carnitas\n6 large flour tortillas\n1½ cups cooked rice\n1½ cups refried beans\n1 cup shredded cheese\n½ cup salsa\nOil for brushing",
-      "directions": "Warm tortillas until flexible.\nDivide warm carnitas, rice, beans and cheese among tortillas. Add salsa.\nFold sides inward and roll tightly. Place seam-side down on a baking sheet.\nBrush lightly with oil and bake at 425°F until golden, 10–15 minutes. Serve hot.",
-      "story": "Burrito assembly inspired by Rick Bayless’s published pork carnitas recipe.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-00.jpg",
-      "yield": "6 burritos",
-      "category": "Pork & sausage",
-      "theme": 0,
-      "layout": 0,
-      "alt": "Oven-browned burrito served with rice and beans",
-      "design": [
-        "Southwestern Adobe",
-        "#fff0d8",
-        "#412c24",
-        "#9b3920",
-        "#137a77",
-        97,
-        0
-      ],
-      "thumbnail": "assets/thumbnails/food-00.webp"
-    },
-    {
-      "title": "Old-Fashioned Apple Pie",
-      "author": "Martha Stewart",
-      "source": "https://www.marthastewart.com/344255/old-fashioned-apple-pie",
-      "time": "375°F • about 1 hour baking",
-      "ingredients": "Double pie pastry\n12 Granny Smith apples\n2 tbsp flour, plus dusting\n¾ cup sugar, plus topping\n1 lemon (juice and zest)\n1½ tsp cinnamon\n½ tsp nutmeg\nPinch of cloves\n2 tbsp unsalted butter\n1 large egg, beaten",
-      "directions": "Roll two pastry rounds for an 11-inch pie plate; chill 30 minutes.\nPeel, core and slice apples; combine with flour, sugar, lemon and spices.\nFill pastry shell, add butter, cover with second crust and seal. Cut vents; apply egg and sugar.\nBake until golden and bubbling, about 1 hour. Cool completely.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-01.jpg",
-      "yield": "12 servings",
-      "story": "Adapted from Martha Stewart. See published source for the full original recipe.",
-      "category": "Pies",
-      "theme": 11,
-      "layout": 11,
-      "alt": "Golden lattice apple pie",
-      "design": [
-        "Autumn Farmhouse",
-        "#fff6e5",
-        "#513721",
-        "#8e3e24",
-        "#b58034",
-        16,
-        1
-      ],
-      "thumbnail": "assets/thumbnails/food-01.webp"
-    },
-    {
-      "title": "Perfect Roast Chicken",
-      "author": "Ina Garten",
-      "source": "https://www.foodnetwork.com/recipes/ina-garten/perfect-roast-chicken-recipe-1940592",
-      "time": "425°F • about 90 minutes roasting",
-      "ingredients": "1 whole chicken (5–6 lb)\nKosher salt and black pepper\n1 bunch thyme + 20 sprigs\n1 lemon\n1 head garlic\n2 tbsp melted butter\n1 large yellow onion\n4 carrots\n1 fennel bulb\nOlive oil",
-      "directions": "Remove giblets and pat chicken dry. Season cavity and fill with thyme, halved lemon and garlic.\nBrush skin with butter, season and tie legs.\nToss chopped vegetables with thyme, oil and seasoning; set chicken on top.\nRoast until internal temperature reaches 165°F. Rest covered for 20 minutes.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-02.jpg",
-      "yield": "8 servings",
-      "story": "Adapted from Ina Garten. See published source for the full original recipe.",
-      "category": "Chicken",
-      "theme": 8,
-      "layout": 2,
-      "alt": "Herb-roasted whole chicken with vegetables",
-      "design": [
-        "Garden Kitchen",
-        "#f5f5df",
-        "#34483a",
-        "#345c42",
-        "#8b9e60",
-        12,
-        2
-      ],
-      "thumbnail": "assets/thumbnails/food-02.webp"
-    },
-    {
-      "title": "The Chewy Chocolate Chip Cookie",
-      "author": "Alton Brown",
-      "source": "https://altonbrown.com/recipes/the-chewy-chocolate-chip-cookie/",
-      "time": "375°F • 15 minutes per batch",
-      "ingredients": "16 tbsp unsalted butter\n12 oz bread flour\n1 tsp kosher salt\n1 tsp baking soda\n2 oz granulated sugar\n8 oz light brown sugar\n1 egg + 1 yolk\n2 tbsp whole milk\n1½ tsp vanilla\n12 oz semisweet chocolate chips",
-      "directions": "Melt butter and let cool slightly. Combine flour, salt and baking soda.\nBeat butter with sugars for 2 minutes. Mix in egg, yolk, milk and vanilla.\nGradually incorporate dry ingredients and chocolate. Chill 1 hour.\nPortion into 1½ oz balls on lined pans, six per pan. Bake 15 minutes, rotating halfway. Cool.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-03.jpg",
-      "yield": "24 cookies",
-      "story": "Adapted from Alton Brown. See published source for the full original recipe.",
-      "category": "Desserts",
-      "theme": 13,
-      "layout": 4,
-      "alt": "Chocolate chip cookies on a plate",
-      "design": [
-        "Vintage Bakery",
-        "#fff1e9",
-        "#563b36",
-        "#7a403a",
-        "#c18068",
-        30,
-        3
-      ],
-      "thumbnail": "assets/thumbnails/food-03.webp"
-    },
-    {
-      "title": "Oven-Baked Chicken",
-      "category": "Chicken",
-      "theme": 7,
-      "layout": 0,
-      "ingredients": "4 chicken thighs\n2 tbsp olive oil\n1 tsp paprika\n1 tsp garlic powder\nSalt and pepper",
-      "directions": "Season chicken and arrange on a baking sheet.\nBake at 425°F until the thickest part reaches 165°F.",
-      "time": "425°F • 35–45 min",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-04.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "4 servings",
-      "alt": "Herb-seasoned baked chicken breasts",
-      "design": [
-        "Country Kitchen",
-        "#fff8e7",
-        "#453321",
-        "#76502d",
-        "#b8a077",
-        32,
-        4
-      ],
-      "thumbnail": "assets/thumbnails/food-04.webp"
-    },
-    {
-      "title": "Southern Fried Chicken",
-      "category": "Chicken",
-      "theme": 21,
-      "layout": 1,
-      "ingredients": "2 lb chicken pieces\n2 cups buttermilk\n2 cups flour\n1 tsp paprika\nSalt and pepper\nFrying oil",
-      "directions": "Marinate chicken in buttermilk in refrigerator.\nDredge in seasoned flour.\nFry in batches at 350°F until internal temperature reaches 165°F.",
-      "time": "350°F oil",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-05.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "4 servings",
-      "alt": "Crispy golden fried chicken",
-      "design": [
-        "Retro Diner",
-        "#fff5e9",
-        "#3f3932",
-        "#9a262b",
-        "#d35c54",
-        30,
-        2
-      ],
-      "thumbnail": "assets/thumbnails/food-05.webp"
-    },
-    {
-      "title": "Korean Fried Chicken",
-      "category": "Chicken",
-      "theme": 17,
-      "layout": 2,
-      "ingredients": "2 lb wings\n1 cup potato starch\nFrying oil\n3 tbsp gochujang\n2 tbsp honey\n1 tbsp soy sauce\n2 cloves garlic",
-      "directions": "Coat wings in starch.\nFry in batches until crisp and 165°F internally.\nSimmer sauce ingredients and toss with wings.",
-      "time": "350°F oil",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-06.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "4 servings",
-      "alt": "Glossy Korean-style fried chicken with sesame",
-      "design": [
-        "Night Market",
-        "#272126",
-        "#f8e9d8",
-        "#ffd9aa",
-        "#d54d4d",
-        98,
-        0
-      ],
-      "thumbnail": "assets/thumbnails/food-06.webp"
-    },
-    {
-      "title": "Orange Chicken",
-      "category": "Chicken",
-      "theme": 2,
-      "layout": 4,
-      "ingredients": "1 lb chicken breast\n½ cup cornstarch\nOil\n½ cup orange juice\n2 tbsp soy sauce\n2 tbsp sugar\n1 tbsp vinegar\n1 tsp cornstarch",
-      "directions": "Coat diced chicken in starch; fry until 165°F.\nSimmer orange juice, soy, sugar and vinegar.\nThicken with starch slurry and toss chicken.",
-      "time": "30 min",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-07.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "4 servings",
-      "alt": "Orange-glazed chicken with orange slices and rice",
-      "design": [
-        "Citrus Grove",
-        "#fff6dc",
-        "#5b3925",
-        "#a64c16",
-        "#e69532",
-        47,
-        1
-      ],
-      "thumbnail": "assets/thumbnails/food-07.webp"
-    },
-    {
-      "title": "Teriyaki Chicken",
-      "category": "Chicken",
-      "theme": 3,
-      "layout": 5,
-      "ingredients": "1 lb chicken thighs\n¼ cup soy sauce\n¼ cup mirin\n2 tbsp sugar\n1 tsp ginger",
-      "directions": "Simmer soy, mirin, sugar and ginger.\nPan-sear chicken until 165°F internally.\nGlaze with sauce.",
-      "time": "25 min",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-08.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "4 servings",
-      "alt": "Teriyaki-glazed sliced chicken over rice",
-      "design": [
-        "Ink & Wood",
-        "#f4e5d0",
-        "#593326",
-        "#593326",
-        "#aa7954",
-        31,
-        3
-      ],
-      "thumbnail": "assets/thumbnails/food-08.webp"
-    },
-    {
-      "title": "Garlic Butter Steak",
-      "category": "Beef",
-      "theme": 18,
-      "layout": 11,
-      "ingredients": "2 steaks\n2 tbsp oil\n3 tbsp butter\n3 cloves garlic\nSalt and pepper",
-      "directions": "Pat steaks dry and season.\nSear in a hot skillet.\nAdd butter and garlic; baste until 145°F.\nRest at least 3 minutes.",
-      "time": "20 min",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-09.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "2 servings",
-      "alt": "Seared steak topped with garlic butter",
-      "design": [
-        "Stamped Metal",
-        "#eee9e0",
-        "#413e39",
-        "#413e39",
-        "#777b7d",
-        37,
-        2
-      ],
-      "thumbnail": "assets/thumbnails/food-09.webp"
-    },
-    {
-      "title": "Marinated Sliced Steak",
-      "category": "Beef",
-      "theme": 17,
-      "layout": 12,
-      "ingredients": "1½ lb flank steak\n¼ cup soy sauce\n2 tbsp oil\n2 tbsp lime juice\n2 cloves garlic",
-      "directions": "Mix marinade and refrigerate steak in it for 2 hours.\nDiscard marinade and grill steak to 145°F.\nRest 3 minutes and slice across grain.",
-      "time": "2 hr marinade",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-10.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "4 servings",
-      "alt": "Sliced grilled steak on a board",
-      "design": [
-        "Dark Culinary",
-        "#242526",
-        "#efdfbd",
-        "#efdfbd",
-        "#ad8650",
-        105,
-        4
-      ],
-      "thumbnail": "assets/thumbnails/food-10.webp"
-    },
-    {
-      "title": "Grilled Kabobs",
-      "category": "Grilled",
-      "theme": 4,
-      "layout": 13,
-      "ingredients": "1 lb chicken breast\n1 bell pepper\n1 onion\n2 tbsp olive oil\n1 tbsp lemon juice\n1 tsp paprika",
-      "directions": "Cut chicken and vegetables into chunks.\nSeason and thread onto skewers.\nGrill, turning, until chicken reaches 165°F.",
-      "time": "20 min",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-11.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "4 servings",
-      "alt": "Grilled chicken and vegetable skewers",
-      "design": [
-        "Summer Grill",
-        "#fff4de",
-        "#563627",
-        "#6c3021",
-        "#bf7c35",
-        88,
-        5
-      ],
-      "thumbnail": "assets/thumbnails/food-11.webp"
-    },
-    {
-      "title": "Cherry Pie",
-      "category": "Pies",
-      "theme": 13,
-      "layout": 0,
-      "ingredients": "Double pie crust\n4 cups pitted cherries\n¾ cup sugar\n¼ cup cornstarch\n1 tbsp lemon juice",
-      "directions": "Combine filling and place in bottom crust.\nTop with second crust and vent.\nBake at 400°F until bubbling and golden; cool before slicing.",
-      "time": "400°F • 45–60 min",
-      "story": "Studio adaptation draft. Refer to the linked published recipe for tested instructions.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-12.jpg",
-      "author": "Studio sample; related published recipe",
-      "source": "https://www.kingarthurbaking.com/recipes/fresh-sweet-cherry-pie-recipe",
-      "yield": "1 pie",
-      "alt": "Lattice cherry pie with red filling",
-      "design": [
-        "Cherry Bakery",
-        "#fff0ee",
-        "#57343a",
-        "#9a2e48",
-        "#dc8a91",
-        30,
-        1
-      ],
-      "thumbnail": "assets/thumbnails/food-12.webp"
-    },
-    {
-      "title": "Old-Fashioned Water Pie",
-      "category": "Pies",
-      "theme": 5,
-      "layout": 1,
-      "ingredients": "1 unbaked pie crust\n1½ cups water\n4 tbsp flour\n1 cup sugar\n2 tsp vanilla\n5 tbsp butter",
-      "directions": "Pour water into crust.\nMix flour and sugar and sprinkle evenly without stirring.\nAdd vanilla and butter pieces.\nBake 400°F for 30 min, then 375°F for 30 min; cool and chill.",
-      "time": "400°F / 375°F",
-      "story": "Studio adaptation draft. Refer to the linked published recipe for tested instructions.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-13.jpg",
-      "author": "Studio sample; related published recipe",
-      "source": "https://www.southernplate.com/water-pie-recipe-from-the-great-depression/",
-      "yield": "1 pie",
-      "alt": "Slice of golden water pie",
-      "design": [
-        "Antique Quill",
-        "#f9efd7",
-        "#59402b",
-        "#59402b",
-        "#ab8753",
-        99,
-        4
-      ],
-      "thumbnail": "assets/thumbnails/food-13.webp"
-    },
-    {
-      "title": "Cherry Dump Cake",
-      "category": "Desserts",
-      "theme": 11,
-      "layout": 2,
-      "ingredients": "2 cans cherry pie filling\n1 box yellow cake mix\n½ cup butter",
-      "directions": "Spread filling in baking dish.\nScatter dry cake mix evenly over filling.\nTop with thin butter slices.\nBake at 350°F until golden.",
-      "time": "350°F • 45–55 min",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-14.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "1 cake",
-      "alt": "Cherry dump cake with vanilla ice cream",
-      "design": [
-        "Country Cookbook",
-        "#fef1de",
-        "#573522",
-        "#92482b",
-        "#c78f51",
-        44,
-        3
-      ],
-      "thumbnail": "assets/thumbnails/food-14.webp"
-    },
-    {
-      "title": "Ice Cream Cake",
-      "category": "Desserts",
-      "theme": 13,
-      "layout": 4,
-      "ingredients": "1 baked 8-inch cake layer\n1½ qt softened ice cream\n2 cups whipped topping",
-      "directions": "Place cooled cake in springform pan.\nSpread ice cream evenly and freeze until firm.\nCover with whipped topping and freeze again.",
-      "time": "Freeze 4 hr",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-15.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "1 cake",
-      "alt": "Layered ice cream cake with sprinkles",
-      "design": [
-        "Celebration",
-        "#fff0f5",
-        "#573657",
-        "#76518e",
-        "#d88caa",
-        100,
-        5
-      ],
-      "thumbnail": "assets/thumbnails/food-15.webp"
-    },
-    {
-      "title": "Valentine’s Cookies",
-      "category": "Desserts",
-      "theme": 14,
-      "layout": 5,
-      "ingredients": "2½ cups flour\n1 cup butter\n¾ cup sugar\n1 egg\n1 tsp vanilla\n½ tsp baking powder",
-      "directions": "Cream butter and sugar; beat in egg and vanilla.\nMix in dry ingredients and chill.\nRoll, cut hearts and bake at 350°F until edges set.",
-      "time": "350°F • 8–12 min",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-16.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "1 batch",
-      "alt": "Heart-shaped pink iced cookies",
-      "design": [
-        "Love & Roses",
-        "#fff0f3",
-        "#573246",
-        "#9d315c",
-        "#d56e96",
-        101,
-        0
-      ],
-      "thumbnail": "assets/thumbnails/food-16.webp"
-    },
-    {
-      "title": "Easter Candy Bark",
-      "category": "Desserts",
-      "theme": 9,
-      "layout": 11,
-      "ingredients": "12 oz white chocolate\n½ cup pastel candy\n¼ cup sprinkles",
-      "directions": "Melt chocolate gently.\nSpread on parchment and scatter candy and sprinkles.\nChill until firm and break into pieces.",
-      "time": "20 min + chill",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-17.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "1 batch",
-      "alt": "Pastel candy bark",
-      "design": [
-        "Easter Garden",
-        "#f4f9ec",
-        "#395443",
-        "#527361",
-        "#9bb2db",
-        55,
-        2
-      ],
-      "thumbnail": "assets/thumbnails/food-17.webp"
-    },
-    {
-      "title": "Strawberry Lemonade",
-      "category": "Beverages",
-      "theme": 4,
-      "layout": 12,
-      "ingredients": "1 cup strawberries\n1 cup lemon juice\n½ cup sugar\n4 cups water",
-      "directions": "Blend berries with some water.\nMix with lemon juice, sugar and remaining water.\nChill and serve over ice.",
-      "time": "10 min",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-18.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "4 glasses",
-      "alt": "Strawberry lemonade with lemon and ice",
-      "design": [
-        "Summer Garden",
-        "#fff8e5",
-        "#583b33",
-        "#b6484d",
-        "#80a34c",
-        48,
-        3
-      ],
-      "thumbnail": "assets/thumbnails/food-18.webp"
-    },
-    {
-      "title": "Orange Bang–Style Drink",
-      "category": "Beverages",
-      "theme": 21,
-      "layout": 13,
-      "ingredients": "1 cup orange juice\n½ cup milk\n¼ cup sugar\n½ tsp vanilla\n1 cup ice",
-      "directions": "Blend all ingredients until frothy.\nServe immediately.",
-      "time": "5 min",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-19.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "2 glasses",
-      "alt": "Frothy orange cream drink",
-      "design": [
-        "Retro Orange",
-        "#fff0d6",
-        "#683b21",
-        "#b04c12",
-        "#e58d36",
-        102,
-        4
-      ],
-      "thumbnail": "assets/thumbnails/food-19.webp"
-    },
-    {
-      "title": "Orange Julius–Style Drink",
-      "category": "Beverages",
-      "theme": 2,
-      "layout": 0,
-      "ingredients": "6 oz frozen orange juice concentrate\n1 cup milk\n1 cup water\n¼ cup sugar\n1 tsp vanilla\n1 cup ice",
-      "directions": "Blend until smooth and frothy.\nServe immediately.",
-      "time": "5 min",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-20.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "2–3 glasses",
-      "alt": "Creamy orange drink in a tall glass",
-      "design": [
-        "Soda Fountain",
-        "#fff3df",
-        "#603e27",
-        "#a74e23",
-        "#e4ac61",
-        100,
-        1
-      ],
-      "thumbnail": "assets/thumbnails/food-20.webp"
-    },
-    {
-      "title": "Eggnog",
-      "category": "Beverages",
-      "theme": 22,
-      "layout": 1,
-      "ingredients": "4 egg yolks\n⅓ cup sugar\n2 cups milk\n1 cup cream\n½ tsp nutmeg\n1 tsp vanilla",
-      "directions": "Whisk yolks and sugar.\nGradually whisk in heated milk and cream.\nCook gently, stirring, to 160°F.\nAdd vanilla and nutmeg; refrigerate promptly.",
-      "time": "20 min + chill",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-21.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "4 servings",
-      "alt": "Eggnog with nutmeg and cinnamon",
-      "design": [
-        "Christmas Holly",
-        "#f6f1de",
-        "#365a42",
-        "#365a42",
-        "#a52e37",
-        63,
-        0
-      ],
-      "thumbnail": "assets/thumbnails/food-21.webp"
-    },
-    {
-      "title": "Banana Bread",
-      "category": "Breads",
-      "theme": 7,
-      "layout": 2,
-      "ingredients": "3 ripe bananas\n⅓ cup melted butter\n¾ cup sugar\n1 egg\n1 tsp vanilla\n1 tsp baking soda\n1½ cups flour",
-      "directions": "Mash bananas and mix with butter, sugar, egg and vanilla.\nFold in flour and baking soda.\nBake in greased loaf pan at 350°F until a tester comes out clean.",
-      "time": "350°F • 50–60 min",
-      "story": "Studio adaptation draft. Refer to the linked published recipe for tested instructions.",
-      "notes": "Generated food image for illustration.",
-      "photo": "assets/food/food-22.jpg",
-      "author": "Studio sample; related published recipe",
-      "source": "https://www.kingarthurbaking.com/recipes/banana-bread-recipe",
-      "yield": "1 loaf",
-      "alt": "Sliced banana bread and bananas",
-      "design": [
-        "Rustic Farmhouse",
-        "#fbf0d9",
-        "#533e28",
-        "#76522d",
-        "#b49a65",
-        99,
-        2
-      ],
-      "thumbnail": "assets/thumbnails/food-22.webp"
-    },
-    {
-      "title": "Sweet & Savory Kielbasa with Apples",
-      "category": "Pork & sausage",
-      "theme": 11,
-      "layout": 4,
-      "ingredients": "1 lb cooked kielbasa, sliced\n2 apples, sliced\n1 onion, sliced\n1 green bell pepper, chopped\n3 cloves garlic, minced\n¼ cup brown sugar\n2 tbsp butter",
-      "directions": "Brown kielbasa in butter.\nAdd onions and green pepper; cook until tender.\nStir in garlic, apples and brown sugar.\nCook until apples are tender and glaze forms.",
-      "time": "25 min",
-      "story": "Studio sample recipe • not independently kitchen-tested.",
-      "notes": "Adjust sweetness to taste. Generated food image.",
-      "photo": "assets/food/food-23.jpg",
-      "author": "Studio sample (unverified)",
-      "source": "",
-      "yield": "4 servings",
-      "alt": "Skillet of browned sausage, apples and peppers",
-      "design": [
-        "Copper Orchard",
-        "#fff0db",
-        "#553322",
-        "#7b4229",
-        "#b87544",
-        38,
-        5
-      ],
-      "thumbnail": "assets/thumbnails/food-23.webp"
-    }
-  ]
-}
+[BINARY FILE - BASE64 ENCODED]
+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
 
 
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\about.js
 FILENAME: about.js
-SIZE_BYTES: 1266
+SIZE_BYTES: 1273
 EXTENSION: .js
 ----------------------------------------
-(()=>{const button=document.getElementById('aboutButton');if(!button)return;const d=document.createElement('dialog');d.className='studio-about';d.setAttribute('aria-labelledby','aboutTitle');d.innerHTML='<div class="about-head"><img src="assets/recipe-peace.svg" alt="Peace symbol formed by silverware" width="56" height="56"><div><h2 id="aboutTitle">Recipe Card Studio</h2><p>Created by Brian Phillips</p></div></div><h3>Create. Share. Preserve.</h3><p>Build, design, preserve and share recipes. Create editable recipe cards, add photographs and artwork, and save your projects as REC files or export them for printing. Enable double-sided mode to design a matching reverse side.</p><p>Projects are stored locally in your browser; save REC backups to keep your work. You are responsible for securing rights to imported images and text. The editor includes alternative text and light or dark display modes.</p><p>Version 13.1 · Installable & Offline Edition</p><form method="dialog"><button>Close</button></form>';document.body.append(d);button.addEventListener('click',()=>d.showModal());d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}})})();
+(()=>{const button=document.getElementById('aboutButton');if(!button)return;const d=document.createElement('dialog');d.className='studio-about';d.setAttribute('aria-labelledby','aboutTitle');d.innerHTML='<div class="about-head"><img src="assets/recipe-peace.svg" alt="Peace symbol formed by silverware" width="56" height="56"><div><h2 id="aboutTitle">Recipe Card Studio</h2><p>Created by Brian Phillips</p></div></div><h3>Create. Share. Preserve.</h3><p>Build, design, preserve and share recipes. Create editable recipe cards, add photographs and artwork, and save your projects as REC files or export them for printing. Enable double-sided mode to design a matching reverse side.</p><p>Projects are stored locally in your browser; save REC backups to keep your work. You are responsible for securing rights to imported images and text. The editor includes alternative text and light or dark display modes.</p><p>Version 13.2 · Recipe Catalogue & Templates Edition</p><form method="dialog"><button>Close</button></form>';document.body.append(d);button.addEventListener('click',()=>d.showModal());d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}})})();
 
 
 
@@ -996,7 +369,7 @@ function borderArt(c,w,h,s){let n=+s.border;if(!n)return;let {x,y,W,H,d,opacity}
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\builder.js
 FILENAME: builder.js
-SIZE_BYTES: 5054
+SIZE_BYTES: 5637
 EXTENSION: .js
 ----------------------------------------
 /* Recipe-first editing: form controls are independent of selection inspectors. */
@@ -1004,9 +377,9 @@ let recipeRole='title';
 const builderRoles=[['title','Title'],['meta','Servings & time'],['ingredients','Ingredients'],['directions','Steps'],['story','Family story'],['notes','Notes & variations'],['photo','Photo']];
 function refreshBuilder(){
  const nav=$('recipeSections'), form=$('recipeForm');nav.replaceChildren();form.replaceChildren();
- for(const [role,label] of builderRoles){let b=document.createElement('button');b.textContent=label;b.classList.toggle('active',role===recipeRole);b.onclick=()=>{recipeRole=role;refreshBuilder()};nav.append(b)}
+ const groups=[['Recipe',['title','meta','ingredients','directions']],['Personal touches',['story','notes']],['Pictures',['photo']]];for(const [name,keys] of groups){let section=document.createElement('div');section.className='recipe-group';let title=document.createElement('div');title.className='recipe-group-title';title.textContent=name;section.append(title);let list=document.createElement('div');list.className='recipe-group-buttons';section.append(list);nav.append(section);for(const [role,label] of builderRoles.filter(([key])=>keys.includes(key))){let b=document.createElement('button');b.textContent=label;b.classList.toggle('active',role===recipeRole);b.onclick=()=>{recipeRole=role;refreshBuilder()};list.append(b)}}
  let o=state.objects.find(a=>a.role===recipeRole), label=builderRoles.find(a=>a[0]===recipeRole)[1];
- let h=document.createElement('h3');h.textContent=label;form.append(h);
+ let h=document.createElement('h3');h.textContent=label;if(['ingredients','directions','photo'].includes(recipeRole)||!o)form.append(h);
  if(!o){let b=document.createElement('button');b.textContent='Add '+label.toLowerCase();b.onclick=()=>action(()=>{let a=recipeRole==='photo'?imageObj(starterImages[0],recipeRole):textObj(label,'',recipeRole);if(recipeRole==='ingredients'||recipeRole==='directions'){a.heading=label;a.list=recipeRole==='ingredients'?'bullets':'numbered'}state.objects.push(a);layoutApply(state.layout)});form.append(b);return}
  if(o.type==='image'){let b=document.createElement('button');b.textContent='Choose photograph';b.onclick=()=>{imageReplace=o.id;$('image').click()};form.append(b);let l=document.createElement('label');l.textContent='Alternative text (describe this photograph)';let t=document.createElement('textarea');t.value=o.alt||'';t.placeholder='Describe the image for screen readers';let started=false;t.onfocus=()=>started=false;t.oninput=()=>{if(!started){checkpoint();started=true}o.alt=t.value;saveLocal();if(typeof updateAccessibleCard==='function')updateAccessibleCard()};l.append(t);form.append(l);return}
  function field(value,onChange,caption,area=true){let l=document.createElement('label');l.textContent=caption;let e=document.createElement(area?'textarea':'input');e.value=value;let started=false;e.onfocus=()=>{started=false;if(selection.length!==1||selection[0]!==o.id){setSelect([o.id]);if(typeof syncObjectFly==='function')syncObjectFly(true)}if(typeof syncContext==='function')syncContext()};e.oninput=()=>{if(!started){checkpoint();started=true}onChange(e.value);if(typeof fitTextBox==='function')fitTextBox(o,true);draw();saveLocal();};l.append(e);return l}
@@ -1200,7 +573,7 @@ async function buildEditablePDF(pages,dpi=300){
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\editor.js
 FILENAME: editor.js
-SIZE_BYTES: 33541
+SIZE_BYTES: 33778
 EXTENSION: .js
 ----------------------------------------
 const $=id=>document.getElementById(id), canvas=$('card'), ctx=canvas.getContext('2d');let state, selection=[],history=[],future=[],clipboard=[],drag=null,zoom=1,base=96,serial=0;const hundredth=v=>Math.round(v*100)/100;const fontSize=v=>hundredth(Math.max(1,Math.min(200,Number(v)||1)));const clone=x=>JSON.parse(JSON.stringify(x)),id=()=>Date.now().toString(36)+'-'+(++serial);const roles=['title','photo','ingredients','directions','story','notes','meta'];const names=['Title','Photo','Ingredients','Directions','Family story','Notes / variations','Serving information'];
@@ -1241,7 +614,7 @@ function resizePaper(w,h){for(const page of [state,state.duplex?.other].filter(B
 $('paper').onchange=()=>{let p=Object.values(papers)[+$('paper').value];if(p)action(()=>{let [w,h]=p;if($('orientation').value==='Landscape')[w,h]=[h,w];resizePaper(w,h)})};$('orientation').onchange=()=>action(()=>{let w=state.width,h=state.height;if((w>h)!==($('orientation').value==='Landscape'))resizePaper(h,w)});for(let k of ['width','height'])$(k).onchange=()=>action(()=>resizePaper(k==='width'?Math.max(2,Math.min(24,+$(k).value||5)):state.width,k==='height'?Math.max(2,Math.min(24,+$(k).value||7)):state.height));
 function add(o){action(()=>{if(o.type==='text')fitTextBox(o,true);state.objects.push(o);selection=[o.id]})}
 let imageReplace=null;for(let name of ['Text','Ingredients','Directions','Family story','Notes','Photo','Kindness','Made with love'].sort(catalogSort)){let b=document.createElement('button');b.textContent=name;b.onclick=()=>{if(name==='Photo'){imageReplace=null;$('image').click();return}let text=({Heart:'♥',Flower:'✿',Kindness:'Kindness is always in season', 'Made with love':'Made with Love'})[name]||'Type here';let o=textObj(name,text);if(name==='Ingredients'||name==='Directions'){o.role=name.toLowerCase();o.heading=name;o.list=name==='Ingredients'?'bullets':'numbered'}if(name==='Heart'||name==='Flower'){o.size=48;o.color='#ad4b63'}add(o)};$('addButtons').append(b)}
-$('image').onchange=async()=>{const picker=$('image'),f=picker.files[0],target=state,replaceId=imageReplace;imageReplace=null;picker.value='';if(!f)return;try{if(!['image/jpeg','image/png','image/webp','image/gif','image/bmp','image/avif'].includes(f.type))throw Error('Choose a JPEG, PNG, WebP, GIF, BMP or AVIF picture.');if(f.size>24*1024*1024)throw Error('Picture exceeds the 24 MiB import limit. Resize it first.');const data=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(f)});const im=new Image();im.src=data;await im.decode();if(!im.naturalWidth||im.naturalWidth*im.naturalHeight>64e6)throw Error('Picture exceeds the 64 megapixel import limit. Resize it first.');if(state!==target)throw Error('The current card changed while the picture was loading. Select the picture again.');if(replaceId){const o=state.objects.find(o=>o.id===replaceId&&o.type==='image'&&!o.locked);if(!o)throw Error('The selected picture is no longer available.');action(()=>{o.src=data;o.alt=''})}else{const o=imageObj(data);o.name=f.name;o.w=Math.min(.45,.45*state.height/state.width*im.naturalWidth/im.naturalHeight);o.h=o.w*state.width/state.height*im.naturalHeight/im.naturalWidth;o.x=(1-o.w)/2;o.y=(1-o.h)/2;add(o)}$('status').textContent='Picture embedded in project. Save a REC backup to keep it.'}catch(e){$('status').textContent='Could not import picture: '+(e.message||'Invalid image.')}};
+$('image').onchange=async()=>{const picker=$('image'),f=picker.files[0],target=state,replaceId=imageReplace;imageReplace=null;picker.value='';if(!f)return;try{if(!['image/jpeg','image/png','image/webp','image/gif','image/bmp','image/avif'].includes(f.type))throw Error('Choose a JPEG, PNG, WebP, GIF, BMP or AVIF picture.');if(f.size>24*1024*1024)throw Error('Picture exceeds the 24 MiB import limit. Resize it first.');const data=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(f)});const im=new Image();im.src=data;await im.decode();if(!im.naturalWidth||im.naturalWidth*im.naturalHeight>64e6)throw Error('Picture exceeds the 64 megapixel import limit. Resize it first.');if(state!==target)throw Error('The current card changed while the picture was loading. Select the picture again.');if(replaceId){const o=state.objects.find(o=>o.id===replaceId&&o.type==='image'&&!o.locked);if(!o)throw Error('The selected picture is no longer available.');action(()=>{o.src=data;o.alt='';o.name=f.name;if(o.role==='photo'){o.fit='crop';const caption=state.objects.find(x=>x.role==='notes'&&x.type==='text');if(caption&&/^(Your photograph here\.|Generated food image for illustration\.)$/.test(caption.text))caption.text='';}})}else{const o=imageObj(data);o.name=f.name;o.w=Math.min(.45,.45*state.height/state.width*im.naturalWidth/im.naturalHeight);o.h=o.w*state.width/state.height*im.naturalHeight/im.naturalWidth;o.x=(1-o.w)/2;o.y=(1-o.h)/2;add(o)}$('status').textContent='Picture embedded in project. Save a REC backup to keep it.'}catch(e){$('status').textContent='Could not import picture: '+(e.message||'Invalid image.')}};
 $('search').onclick=()=>window.open('https://commons.wikimedia.org/w/index.php?search='+encodeURIComponent($('query').value+' clipart')+'&title=Special:MediaSearch&type=image','_blank','noopener');$('fontFile').onchange=async()=>{let f=$('fontFile').files[0];if(!f)return;try{let name=f.name.replace(/\.[^.]+$/,'');let face=new FontFace(name,await f.arrayBuffer());await face.load();document.fonts.add(face);fonts.push(name);inspector();draw()}catch(e){alert('Font could not be loaded.')}};
 function remove(){action(()=>{state.objects=state.objects.filter(o=>!selection.includes(o.id));selection=[]})}function copy(){clipboard=clone(selected())}function paste(){if(!clipboard.length)return;action(()=>{let arr=clone(clipboard).map(o=>({...o,id:id(),x:o.x+.025,y:o.y+.025}));state.objects.push(...arr);selection=arr.map(o=>o.id)})}function duplicate(){copy();paste()}function reorder(front){action(()=>{let a=selected(),b=state.objects.filter(o=>!selection.includes(o.id));state.objects=front?[...b,...a]:[...a,...b]})}
 $('all').onclick=()=>setSelect(state.objects.filter(o=>!o.hidden).map(o=>o.id));$('copy').onclick=copy;$('paste').onclick=paste;$('duplicate').onclick=duplicate;$('delete').onclick=remove;$('undo').onclick=undo;$('redo').onclick=redo;
@@ -1272,13 +645,14 @@ let activePanel='recipePanel';function openPanel(id){activePanel=id;document.que
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\gallery-integration.js
 FILENAME: gallery-integration.js
-SIZE_BYTES: 1439
+SIZE_BYTES: 1957
 EXTENSION: .js
 ----------------------------------------
 /* Gallery links are explicit actions, never replace a saved draft on refresh. */
 function updateAccessibleCard(){let summary=document.getElementById('accessibleCard');if(!summary)return;let parts=state.objects.filter(o=>!o.hidden).map(o=>o.type==='image'?(o.alt?'Image: '+o.alt:'Image (description not provided)'):[o.heading,o.text].filter(Boolean).join(': '));let text=parts.join('\n');if(summary.textContent!==text)summary.textContent=text;}
 const acc=document.createElement('div');acc.id='accessibleCard';acc.className='sr-only';canvas.after(acc);canvas.setAttribute('aria-describedby',acc.id);updateAccessibleCard();
-const requestedSample=new URLSearchParams(location.search).get('sample');if(requestedSample!==null){let i=Number(requestedSample);if(Number.isInteger(i)&&samples[i]){if(confirm('Open this gallery sample? Save your current recipe first if needed.')){window.recipeV13ExplicitSample=true;action(()=>{state=sampleProject(samples[i]);selection=[]});$('sampleSource').href=samples[i].source||'';$('sampleSource').hidden=!samples[i].source;$('sampleSource').textContent='Published reference: '+samples[i].author;}}try{window.history.replaceState(null,'',location.pathname+location.hash)}catch(e){}}
+const requestedSample=new URLSearchParams(location.search).get('sample');
+if(requestedSample!==null){const i=Number(requestedSample),mode=new URLSearchParams(location.search).get('mode')||'recipe';if(Number.isInteger(i)&&samples[i]){const load=()=>{if(!window.recipeRecoveryReady&&typeof indexedDB!=='undefined'){setTimeout(load,50);return}const preserve=mode==='design'||mode==='format';if(confirm(preserve?'Apply this design to the current recipe? Your content and pictures will be retained.':'Open this '+(mode==='blank'?'blank template':'gallery sample')+'? Save your current recipe first if needed.')){window.recipeV13ExplicitSample=true;action(()=>{state=preserve?applySampleDesign(state,samples[i],mode==='format'):mode==='blank'?blankSampleProject(samples[i]):sampleProject(samples[i]);selection=[]});$('sampleSource').href=mode==='recipe'?samples[i].source||'':'';$('sampleSource').hidden=mode!=='recipe'||!samples[i].source;$('sampleSource').textContent='Published reference: '+samples[i].author;}try{window.history.replaceState(null,'',location.pathname+location.hash)}catch{}};setTimeout(load,0)}}
 $('samplesMenu').onclick=()=>{location.href='gallery.html'};
 for(const o of state.objects){if(o.type==='image'&&o.alt===undefined){let r=samples.find(r=>r.photo===o.src);o.alt=r?.alt||''}}
 updateAccessibleCard();saveLocal();
@@ -1288,13 +662,21 @@ updateAccessibleCard();saveLocal();
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\gallery-page.js
 FILENAME: gallery-page.js
-SIZE_BYTES: 3252
+SIZE_BYTES: 4368
 EXTENSION: .js
 ----------------------------------------
-/* Gallery uses the print renderer rather than approximating the card with HTML. */
-const $=id=>document.getElementById(id),projects=new Map();let displayed=[],current=-1;const visible=new Set();const observer=typeof IntersectionObserver!=="undefined"?new IntersectionObserver(entries=>{for(const e of entries){const i=Number(e.target.dataset.sampleIndex);if(e.isIntersecting){visible.add(i);paintProject(e.target,i)}else{visible.delete(i)} }},{rootMargin:"250px"}):null;const canvases=new Map();function paintProject(canvas,i){const c=canvas.getContext('2d');c.setTransform(canvas.width/480,0,0,canvas.height/672,0,0);if(!projects.has(i))projects.set(i,sampleProject(samples[i]));paint(c,480,672,projects.get(i));}function draw(){for(const [i,canvas] of canvases)if(!observer||visible.has(i))paintProject(canvas,i);if(current>=0&&$('modal').open)paintProject($('large'),current)}
-for(const category of [...new Set(samples.map(r=>r.category))].sort())$('category').add(new Option(category,category));function makeTile(i){let r=samples[i],article=document.createElement('article');article.className='tile';let button=document.createElement('button');button.className='preview';button.setAttribute('aria-label','Preview '+r.title);let c=document.createElement('canvas');c.width=480;c.height=672;c.setAttribute('role','img');c.setAttribute('aria-label',r.title+' recipe card. '+r.alt);button.append(c);button.onclick=()=>show(i);article.append(button);let caption=document.createElement('div');caption.className='caption';let title=document.createElement('strong');title.textContent=r.title;let small=document.createElement('small');small.textContent=r.design[0]+' · 5 × 7 in';caption.append(title,small);article.append(caption);c.dataset.sampleIndex=i;canvases.set(i,c);if(observer)observer.observe(c);return article}function render(){let q=$('search').value.toLowerCase().trim(),cat=$('category').value;displayed=samples.map((r,i)=>({r,i})).filter(({r})=>(!cat||r.category===cat)&&[r.title,r.category,r.design[0]].join(' ').toLowerCase().includes(q)).sort((a,b)=>a.r.category.localeCompare(b.r.category)||a.r.title.localeCompare(b.r.title)).map(({i})=>i);if(observer)observer.disconnect();visible.clear();canvases.clear();$('gallery').replaceChildren(...displayed.map(makeTile));$('count').textContent=displayed.length+' designs';draw()}
-function show(i){current=i;let r=samples[i];$('modalTitle').textContent=r.title;$('large').setAttribute('aria-label',r.title+' recipe card. '+r.alt);$('use').href='index.html?sample='+i;$('credit').textContent=r.story+' ';if(r.source){let a=document.createElement('a');a.href=r.source;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Published recipe reference';$('credit').append(a)}for(let [id,key] of [['ingredients','ingredients'],['directions','directions']])$(id).replaceChildren(...r[key].split('\n').filter(Boolean).map(v=>{let li=document.createElement('li');li.textContent=v;return li}));$('description').textContent='Image description: '+r.alt+' (generated illustrative image).';$('modal').showModal();paintProject($('large'),i)}$('search').oninput=render;$('category').onchange=render;$('close').onclick=()=>$('modal').close();$('modal').addEventListener('close',()=>current=-1);render();
+/* Paginated gallery. Canvas previews load only near the viewport. */
+const $=id=>document.getElementById(id),projects=new Map(),canvases=new Map(),visible=new Set();let displayed=[],current=-1,page=0;const pageSize=18;
+const isBlank=()=>$('collection').value==='blank';
+function project(i){if(!projects.has(i))projects.set(i,isBlank()?blankSampleProject(samples[i]):sampleProject(samples[i]));return projects.get(i)}
+function paintProject(canvas,i){const c=canvas.getContext('2d');c.setTransform(canvas.width/480,0,0,canvas.height/672,0,0);paint(c,480,672,project(i))}
+const observer=typeof IntersectionObserver!=='undefined'?new IntersectionObserver(entries=>{for(const e of entries){const i=Number(e.target.dataset.sampleIndex);if(!canvases.has(i)||canvases.get(i)!==e.target)continue;if(e.isIntersecting){visible.add(i);paintProject(e.target,i)}else visible.delete(i)}},{rootMargin:'180px'}):null;
+function draw(){for(const [i,c] of canvases)if(!observer||visible.has(i))paintProject(c,i);if(current>=0&&$('modal').open)paintProject($('large'),current)}
+for(const category of [...new Set(samples.map(r=>r.category))].sort())$('category').add(new Option(category,category));
+function makeTile(i){const r=samples[i],article=document.createElement('article'),button=document.createElement('button'),c=document.createElement('canvas');article.className='tile';button.className='preview';button.setAttribute('aria-label','Preview '+r.title);c.width=360;c.height=504;c.setAttribute('role','img');c.setAttribute('aria-label',r.title+' card');button.append(c);button.onclick=()=>show(i);article.append(button);const caption=document.createElement('div'),title=document.createElement('strong'),small=document.createElement('small');caption.className='caption';title.textContent=isBlank()?r.design[0]+' template':r.title;small.textContent=(isBlank()?r.title:r.design[0])+' · 5 × 7 in'+(!isBlank()&&r.placeholder?' · Add your photo':'');caption.append(title,small);article.append(caption);c.dataset.sampleIndex=i;canvases.set(i,c);if(observer)observer.observe(c);return article}
+function render(reset=true){if(reset)page=0;const q=$('search').value.toLowerCase().trim(),cat=$('category').value;displayed=samples.map((r,i)=>({r,i})).filter(({r})=>(!cat||r.category===cat)&&[r.title,r.category,r.design[0],r.ingredients].join(' ').toLowerCase().includes(q)).sort((a,b)=>a.r.category.localeCompare(b.r.category)||a.r.title.localeCompare(b.r.title)).map(({i})=>i);const total=Math.max(1,Math.ceil(displayed.length/pageSize));page=Math.max(0,Math.min(page,total-1));if(observer)observer.disconnect();visible.clear();canvases.clear();projects.clear();$('gallery').replaceChildren(...displayed.slice(page*pageSize,(page+1)*pageSize).map(makeTile));$('count').textContent=displayed.length+(isBlank()?(displayed.length===1?' template':' templates'):(displayed.length===1?' recipe':' recipes'));$('pageNumber').textContent=`Page ${page+1} of ${total}`;$('prevPage').disabled=page===0;$('nextPage').disabled=page+1===total;draw()}
+function show(i){current=i;const r=samples[i];$('modalTitle').textContent=isBlank()?r.design[0]+' template':r.title;$('large').setAttribute('aria-label',r.title+' card');for(const [id,mode] of [['use','recipe'],['useBlank','blank'],['useDesign','design'],['useFormat','format']])$(id).href='index.html?sample='+i+'&mode='+mode;$('credit').textContent=isBlank()?'Reusable template with placeholder content.':r.story+' ';if(!isBlank()&&r.source){let a=document.createElement('a');a.href=r.source;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Published recipe reference';$('credit').append(a)}for(const [id,key] of [['ingredients','ingredients'],['directions','directions']])$(id).replaceChildren(...(isBlank()?templateText[key]:r[key]).split('\n').filter(Boolean).map(v=>{let li=document.createElement('li');li.textContent=v;return li}));$('description').textContent=isBlank()||r.placeholder?'Editable photo placeholder.':'Image description: '+r.alt+' (generated illustration).';$('modal').showModal();paintProject($('large'),i)}
+$('search').oninput=()=>render();$('category').onchange=()=>render();$('collection').onchange=()=>render();$('prevPage').onclick=()=>{page--;render(false)};$('nextPage').onclick=()=>{page++;render(false)};$('close').onclick=()=>$('modal').close();$('modal').addEventListener('close',()=>current=-1);render();
 
 
 
@@ -1383,7 +765,7 @@ function customRotation(direction){const value=prompt(direction===0?"Absolute ro
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\offline.js
 FILENAME: offline.js
-SIZE_BYTES: 5436
+SIZE_BYTES: 5552
 EXTENSION: .js
 ----------------------------------------
 /* Installable app and application-level menu. No project contents are cached by the worker. */
@@ -1395,7 +777,7 @@ EXTENSION: .js
  const close=()=>{menu.open=false};
  function move(el){if(!el)return;body.append(el);el.addEventListener('click',close)}
  const button=(label,fn)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',()=>{close();fn()});body.append(b);return b};
- const section=label=>{const h=document.createElement('strong');h.className='app-menu-section';h.textContent=label;body.append(h)};section('Recipe Catalogue');move($id('samplesMenu'));move(document.querySelector('.gallery-link'));move($id('referenceNotes'));section('Application');
+ const section=label=>{const h=document.createElement('strong');h.className='app-menu-section';h.textContent=label;body.append(h)};if($id('samplesMenu')){section('Recipe Catalogue');move($id('samplesMenu'));const galleryLink=document.querySelector('.gallery-link');if(galleryLink)galleryLink.hidden=true;move($id('referenceNotes'));body.append(document.createElement('hr'))}section('Application');
  const tools=document.querySelector('.v12-more-body');if(tools){for(const b of [...tools.querySelectorAll('button')])if(/^(Interface preferences|Help & shortcuts)/.test(b.textContent.trim()))move(b)}
  const install=button('Install app',installApp), update=button('Apply available update',applyUpdate);update.hidden=true;
  const status=document.createElement('small');status.setAttribute('role','status');body.append(status);body.append(document.createElement('hr'));move($id('darkToggle'));move($id('aboutButton'));
@@ -1419,7 +801,7 @@ EXTENSION: .js
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\pictures-v13.js
 FILENAME: pictures-v13.js
-SIZE_BYTES: 5152
+SIZE_BYTES: 6313
 EXTENSION: .js
 ----------------------------------------
 /* V13 picture library. Thumbnails are lazy; only inserted images become project data. */
@@ -1431,17 +813,17 @@ const row=document.createElement('div');row.className='picture-actions';root.app
 function button(label,fn,parent=row){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;parent.append(b);return b}
 button('Upload picture',()=>{imageReplace=null;$('image').click()});
 const replace=button('Replace selected picture',()=>{const o=selected()[0];if(selected().length===1&&o?.type==='image'&&!o.locked){imageReplace=o.id;$('image').click()}});
-let mode='sample';const modes=document.createElement('select');modes.setAttribute('aria-label','Picture collection');for(const [v,n] of [['sample','Sample food photographs'],['general','General food photographs'],['mine','Pictures in this project']])modes.add(new Option(n,v));root.append(modes);
+const destination=document.createElement('select');destination.setAttribute('aria-label','Picture placement');destination.add(new Option('Add a new picture','add'));destination.add(new Option('Replace recipe picture','recipe'));destination.add(new Option('Replace selected picture','selected'));root.append(destination);let mode='sample';const modes=document.createElement('select');modes.setAttribute('aria-label','Picture collection');for(const [v,n] of [['sample','Sample food photographs'],['general','General food photographs'],['mine','Pictures in this project']])modes.add(new Option(n,v));root.append(modes);
 const cat=document.createElement('select');cat.setAttribute('aria-label','Picture category');root.append(cat);const search=document.createElement('input');search.type='search';search.placeholder='Find a picture';search.setAttribute('aria-label','Find a picture');root.append(search);
 const grid=document.createElement('div');grid.className='picture-grid';root.append(grid);const more=button('Show more pictures',()=>{limit+=24;render(false)},root);let limit=24;
 const generalNames=['Burrito plate','Apple pie','Roast chicken','Cookies','Baked chicken','Fried chicken','Korean chicken','Orange chicken','Teriyaki chicken','Steak','Marinated steak','Kabobs','Cherry pie','Water pie','Dump cake','Ice cream cake','Valentine cookies','Easter candy','Lemonade','Orange drink','Orange vanilla drink','Eggnog','Banana bread','Sausage and apples'];
-function items(){if(mode==='mine'){const found=new Map();for(const p of [state,state.duplex?.other].filter(Boolean))for(const o of p.objects)if(o.type==='image'&&!found.has(o.src))found.set(o.src,{name:o.name||'Picture',src:o.src,alt:o.alt||'',category:o.artwork?'Artwork':'Photographs'});return [...found.values()]};return samples.filter(r=>r.photo).map((r,i)=>({name:mode==='general'?(generalNames[i]||r.title):r.title,src:r.photo,thumbnail:r.thumbnail,alt:r.alt,category:r.category}));}
-function insert(p){const target=state;const o=imageObj(p.src);o.name=p.name;o.alt=p.alt||p.name;const im=new Image();im.onload=()=>{if(state!==target)return;const ratio=im.naturalWidth/im.naturalHeight;const maxW=.45,maxH=.45;o.w=Math.min(maxW,maxH*state.height/state.width*ratio);o.h=o.w*state.width/state.height/ratio;o.x=(1-o.w)/2;o.y=(1-o.h)/2;add(o);if(typeof closeFly==='function')closeFly();canvas.focus({preventScroll:true})};im.onerror=()=>{$('status').textContent='Picture could not be loaded.'};im.src=p.src}
+function items(){if(mode==='mine'){const found=new Map();for(const p of [state,state.duplex?.other].filter(Boolean))for(const o of p.objects)if(o.type==='image'&&!found.has(o.src))found.set(o.src,{name:o.name||'Picture',src:o.src,alt:o.alt||'',category:o.artwork?'Artwork':'Photographs'});return [...found.values()]};return samples.filter(r=>r.photo&&!r.placeholder).map((r,i)=>({name:mode==='general'?(generalNames[i]||r.title):r.title,src:r.photo,thumbnail:r.thumbnail,alt:r.alt,category:r.category}));}
+function insert(p){const target=state;const o=imageObj(p.src);o.name=p.name;o.alt=p.alt||p.name;const im=new Image();im.onload=()=>{if(state!==target)return;if(destination.value!=='add'){const existing=destination.value==='recipe'?state.objects.find(x=>x.role==='photo'&&x.type==='image'):selected().length===1&&selected()[0].type==='image'?selected()[0]:null;if(existing&&!existing.locked){action(()=>{existing.src=p.src;existing.alt=p.alt||p.name;existing.name=p.name;existing.fit='crop';if(existing.role==='photo'){const caption=state.objects.find(x=>x.role==='notes'&&x.type==='text');if(caption&&/^(Your photograph here\.|Generated food image for illustration\.)$/.test(caption.text))caption.text=mode==='mine'?'':'Generated food image for illustration.'}selection=[existing.id]});closeFly();return}if(destination.value==='selected'||existing?.locked){$('status').textContent='Select an unlocked picture before replacing it.';return}o.role='photo'}const ratio=im.naturalWidth/im.naturalHeight;const maxW=.45,maxH=.45;o.w=Math.min(maxW,maxH*state.height/state.width*ratio);o.h=o.w*state.width/state.height/ratio;o.x=(1-o.w)/2;o.y=(1-o.h)/2;add(o);if(typeof closeFly==='function')closeFly();canvas.focus({preventScroll:true})};im.onerror=()=>{$('status').textContent='Picture could not be loaded.'};im.src=p.src}
 function render(reset=true){if(reset)limit=24;const list=items(),old=cat.value;cat.replaceChildren(new Option('All categories',''));for(const v of [...new Set(list.map(p=>p.category))].sort())cat.add(new Option(v,v));cat.value=[...cat.options].some(o=>o.value===old)?old:'';const q=search.value.toLowerCase();const filtered=list.filter(p=>(!cat.value||p.category===cat.value)&&[p.name,p.alt,p.category].join(' ').toLowerCase().includes(q)).sort((a,b)=>a.name.localeCompare(b.name));grid.replaceChildren();for(const p of filtered.slice(0,limit)){let b=button('',()=>insert(p),grid);b.className='picture-tile';b.title='Add '+p.name;let im=new Image();im.loading='lazy';im.decoding='async';im.alt=p.alt||p.name;im.src=p.thumbnail||p.src;let label=document.createElement('span');label.textContent=p.name;b.append(im,label)}more.hidden=filtered.length<=limit;replace.disabled=!(selected().length===1&&selected()[0]?.type==='image'&&!selected()[0].locked);if(!filtered.length)grid.textContent='No matching pictures.'}
 modes.onchange=()=>{mode=modes.value;cat.value='';render()};cat.onchange=()=>render();search.oninput=()=>render();
 const launch=document.querySelector('#rightRail button[data-target=addPanel]')||button('Pictures & artwork',()=>{},$('rightRail'));launch.textContent='▧ Pictures & artwork';launch.title='Pictures & artwork';launch.setAttribute('aria-label','Pictures & artwork');launch.onclick=()=>{if(typeof showFly==='function'){if(movedPanel?.id!=='addPanel')showFly('addPanel','Pictures & artwork')}else openPanel('addPanel');render();$('flyBody').scrollTop=0;};launch.classList.add('v13-picture-launch');
 // Also expose the gallery from the existing recipe photo form, without replacing upload.
-const oldBuilder=refreshBuilder;refreshBuilder=function(){oldBuilder();if(recipeRole==='photo'&&!$('recipeForm').querySelector('.browse-pictures')){const b=button('Browse picture library',()=>launch.click(),$('recipeForm'));b.className='browse-pictures'}};
+const oldBuilder=refreshBuilder;refreshBuilder=function(){oldBuilder();if(recipeRole==='photo'&&!$('recipeForm').querySelector('.browse-pictures')){const b=button('Browse picture library',()=>{destination.value='recipe';launch.click()},$('recipeForm'));b.className='browse-pictures'}};
 const oldSelect=setSelect;setSelect=function(ids){oldSelect(ids);replace.disabled=!(selected().length===1&&selected()[0]?.type==='image'&&!selected()[0].locked)};
 render();
 })();
@@ -1544,7 +926,7 @@ EXTENSION: .js
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\presets.js
 FILENAME: presets.js
-SIZE_BYTES: 10645
+SIZE_BYTES: 11795
 EXTENSION: .js
 ----------------------------------------
 /* Shared sample designs: gallery and editor render exactly the same project. */
@@ -1562,7 +944,7 @@ function sampleProject(r){
  const make=(role,text,size,more={})=>({id:'sample-'+i+'-'+role,name:role==='directions'?'Directions':role[0].toUpperCase()+role.slice(1),role,type:'text',text,heading:'',x:0,y:0,w:1,h:.1,size,font:'Georgia',color:ink,accent,align:'left',valign:'middle',autoFit:false,columns:1,list:'plain',spacing:1.16,opacity:1,rotation:0,...more});
  const titleFont=['Georgia','Georgia','Garamond','Georgia','Palatino Linotype','Trebuchet MS','Arial','Trebuchet MS','Garamond','Georgia','Georgia','Trebuchet MS','Georgia','Times New Roman','Georgia','Trebuchet MS','Georgia','Palatino Linotype','Georgia','Trebuchet MS','Trebuchet MS','Georgia','Palatino Linotype','Georgia'][i]||'Georgia';
  const t=make('title',r.title,32,{font:titleFont,bold:true,color:accent,align:'center',spacing:1.04}),me=make('meta',r.yield+'  •  '+r.time,12.5,{align:'center',color:accent}),ing=make('ingredients',r.ingredients,18,{heading:'Ingredients',list:'bullets'}),dir=make('directions',r.directions,18,{heading:'Directions',list:'numbered'}),story=make('story',r.story,12.5,{italic:true,align:'center'}),notes=make('notes',r.notes,11.5,{align:'center'});
- const p={id:'sample-'+i+'-photo',name:'Photo',role:'photo',type:'image',src:r.photo,alt:r.alt,fit:'crop',shape:'rect',opacity:1,rotation:0};
+ const p={id:'sample-'+i+'-photo',name:'Photo',role:'photo',type:'image',src:r.photo,alt:r.alt,fit:r.placeholder?'contain':'crop',shape:'rect',opacity:1,rotation:0};
  const box=(o,x,y,ww,hh)=>Object.assign(o,{x:x/w,y:y/h,w:ww/w,h:hh/h});
  const measure=(o,ww,size=o.size)=>textPlan(c,{...o,size,autoFit:false},ww,Infinity).needed+1;
  function choose(o,ww,maxH,maxSize=o.size,minSize=9){let z=maxSize;while(z>minSize&&measure(o,ww,z)>maxH)z-=.25;o.size=Math.max(minSize,z);return measure(o,ww)}
@@ -1585,7 +967,10 @@ function sampleProject(r){
  }else{ // top or bottom image with two text columns.
    bodyStart=T+header(L,T,C)+gap;let avail=end-bodyStart,[a,b]=chooseBody(half,half,avail-145-gap,'columns'),th=Math.max(a,b),ph=avail-th-gap;if(layout===3){pair(L,bodyStart,C,a,b);box(p,L,bodyStart+th+gap,C,ph)}else{box(p,L,bodyStart,C,ph);pair(L,bodyStart+ph+gap,C,a,b)}
  }
- notes.text='Generated food image for illustration.';notes.size=11;let cw=p.w*w,ch=measure(notes,cw),oldH=p.h*h; p.h=Math.max(20,oldH-ch-4)/h;text(notes,p.x*w,(p.y+p.h)*h+3,cw,ch);s.objects=[t,p,me,ing,dir,story,notes];return s;
+ notes.text=r.placeholder?'Your photograph here.':'Generated food image for illustration.';notes.size=11;let cw=p.w*w,ch=measure(notes,cw),oldH=p.h*h; p.h=Math.max(20,oldH-ch-4)/h;text(notes,p.x*w,(p.y+p.h)*h+3,cw,ch);s.objects=[t,p,me,ing,dir,story,notes];
+ // A narrow, editable ornamental divider in the reserved footer gap.
+ const dc=document.createElement('canvas');dc.width=320;dc.height=20;const dg=dc.getContext('2d');dg.fillStyle=dg.strokeStyle=accent;dg.lineWidth=2;dg.beginPath();dg.moveTo(0,10);dg.lineTo(145,10);dg.moveTo(175,10);dg.lineTo(320,10);dg.stroke();dg.beginPath();dg.moveTo(160,1);dg.lineTo(170,10);dg.lineTo(160,19);dg.lineTo(150,10);dg.closePath();dg.fill();
+ const decoration=(suffix,x,y,ww,hh)=>box({id:'sample-'+i+'-ornament-'+suffix,name:'Decorative rule',role:'extra',type:'image',src:dc.toDataURL(),alt:'Decorative diamond divider',artwork:true,divider:{kind:'diamond',orientation:'horizontal',color:accent,weight:2},fit:'contain',shape:'rect',opacity:1,rotation:0},x,y,ww,hh);s.objects.push(decoration('footer',L+C*.25,end+2,C*.5,gap-4));if(Math.abs(ing.y-dir.y)<.002&&Math.abs(ing.h-dir.h)*h>32){const short=ing.h<dir.h?ing:dir;const long=short===ing?dir:ing;const blank=(long.h-short.h)*h;s.objects.push(decoration('column',short.x*w+short.w*w*.13,(short.y+short.h)*h+Math.min(20,blank*.35),short.w*w*.74,9));}return s;
 }
 
 /* V9.7: solid material frame patterns; appended IDs preserve REC files. */
@@ -1822,13 +1207,13 @@ EXTENSION: .js
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\sample.js
 FILENAME: sample.js
-SIZE_BYTES: 19456
+SIZE_BYTES: 44365
 EXTENSION: .js
 ----------------------------------------
-/* Catalogue metadata only; photographs load on demand. */
-const samples=[{"title":"Crispy Carnitas Burritos","author":"Rick Bayless (carnitas inspiration)","source":"https://www.rickbayless.com/recipe/home-style-pork-carnitas/","time":"425°F • 10–15 min assembly bake","ingredients":"3 cups cooked pork carnitas\n6 large flour tortillas\n1½ cups cooked rice\n1½ cups refried beans\n1 cup shredded cheese\n½ cup salsa\nOil for brushing","directions":"Warm tortillas until flexible.\nDivide warm carnitas, rice, beans and cheese among tortillas. Add salsa.\nFold sides inward and roll tightly. Place seam-side down on a baking sheet.\nBrush lightly with oil and bake at 425°F until golden, 10–15 minutes. Serve hot.","story":"Burrito assembly inspired by Rick Bayless’s published pork carnitas recipe.","notes":"Generated food image for illustration.","photo":"assets/food/food-00.jpg","yield":"6 burritos","category":"Pork & sausage","theme":0,"layout":0,"alt":"Oven-browned burrito served with rice and beans","design":["Southwestern Adobe","#fff0d8","#412c24","#9b3920","#137a77",97,0],"thumbnail":"assets/thumbnails/food-00.webp"},{"title":"Old-Fashioned Apple Pie","author":"Martha Stewart","source":"https://www.marthastewart.com/344255/old-fashioned-apple-pie","time":"375°F • about 1 hour baking","ingredients":"Double pie pastry\n12 Granny Smith apples\n2 tbsp flour, plus dusting\n¾ cup sugar, plus topping\n1 lemon (juice and zest)\n1½ tsp cinnamon\n½ tsp nutmeg\nPinch of cloves\n2 tbsp unsalted butter\n1 large egg, beaten","directions":"Roll two pastry rounds for an 11-inch pie plate; chill 30 minutes.\nPeel, core and slice apples; combine with flour, sugar, lemon and spices.\nFill pastry shell, add butter, cover with second crust and seal. Cut vents; apply egg and sugar.\nBake until golden and bubbling, about 1 hour. Cool completely.","notes":"Generated food image for illustration.","photo":"assets/food/food-01.jpg","yield":"12 servings","story":"Adapted from Martha Stewart. See published source for the full original recipe.","category":"Pies","theme":11,"layout":11,"alt":"Golden lattice apple pie","design":["Autumn Farmhouse","#fff6e5","#513721","#8e3e24","#b58034",16,1],"thumbnail":"assets/thumbnails/food-01.webp"},{"title":"Perfect Roast Chicken","author":"Ina Garten","source":"https://www.foodnetwork.com/recipes/ina-garten/perfect-roast-chicken-recipe-1940592","time":"425°F • about 90 minutes roasting","ingredients":"1 whole chicken (5–6 lb)\nKosher salt and black pepper\n1 bunch thyme + 20 sprigs\n1 lemon\n1 head garlic\n2 tbsp melted butter\n1 large yellow onion\n4 carrots\n1 fennel bulb\nOlive oil","directions":"Remove giblets and pat chicken dry. Season cavity and fill with thyme, halved lemon and garlic.\nBrush skin with butter, season and tie legs.\nToss chopped vegetables with thyme, oil and seasoning; set chicken on top.\nRoast until internal temperature reaches 165°F. Rest covered for 20 minutes.","notes":"Generated food image for illustration.","photo":"assets/food/food-02.jpg","yield":"8 servings","story":"Adapted from Ina Garten. See published source for the full original recipe.","category":"Chicken","theme":8,"layout":2,"alt":"Herb-roasted whole chicken with vegetables","design":["Garden Kitchen","#f5f5df","#34483a","#345c42","#8b9e60",12,2],"thumbnail":"assets/thumbnails/food-02.webp"},{"title":"The Chewy Chocolate Chip Cookie","author":"Alton Brown","source":"https://altonbrown.com/recipes/the-chewy-chocolate-chip-cookie/","time":"375°F • 15 minutes per batch","ingredients":"16 tbsp unsalted butter\n12 oz bread flour\n1 tsp kosher salt\n1 tsp baking soda\n2 oz granulated sugar\n8 oz light brown sugar\n1 egg + 1 yolk\n2 tbsp whole milk\n1½ tsp vanilla\n12 oz semisweet chocolate chips","directions":"Melt butter and let cool slightly. Combine flour, salt and baking soda.\nBeat butter with sugars for 2 minutes. Mix in egg, yolk, milk and vanilla.\nGradually incorporate dry ingredients and chocolate. Chill 1 hour.\nPortion into 1½ oz balls on lined pans, six per pan. Bake 15 minutes, rotating halfway. Cool.","notes":"Generated food image for illustration.","photo":"assets/food/food-03.jpg","yield":"24 cookies","story":"Adapted from Alton Brown. See published source for the full original recipe.","category":"Desserts","theme":13,"layout":4,"alt":"Chocolate chip cookies on a plate","design":["Vintage Bakery","#fff1e9","#563b36","#7a403a","#c18068",30,3],"thumbnail":"assets/thumbnails/food-03.webp"},{"title":"Oven-Baked Chicken","category":"Chicken","theme":7,"layout":0,"ingredients":"4 chicken thighs\n2 tbsp olive oil\n1 tsp paprika\n1 tsp garlic powder\nSalt and pepper","directions":"Season chicken and arrange on a baking sheet.\nBake at 425°F until the thickest part reaches 165°F.","time":"425°F • 35–45 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-04.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Herb-seasoned baked chicken breasts","design":["Country Kitchen","#fff8e7","#453321","#76502d","#b8a077",32,4],"thumbnail":"assets/thumbnails/food-04.webp"},{"title":"Southern Fried Chicken","category":"Chicken","theme":21,"layout":1,"ingredients":"2 lb chicken pieces\n2 cups buttermilk\n2 cups flour\n1 tsp paprika\nSalt and pepper\nFrying oil","directions":"Marinate chicken in buttermilk in refrigerator.\nDredge in seasoned flour.\nFry in batches at 350°F until internal temperature reaches 165°F.","time":"350°F oil","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-05.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Crispy golden fried chicken","design":["Retro Diner","#fff5e9","#3f3932","#9a262b","#d35c54",30,2],"thumbnail":"assets/thumbnails/food-05.webp"},{"title":"Korean Fried Chicken","category":"Chicken","theme":17,"layout":2,"ingredients":"2 lb wings\n1 cup potato starch\nFrying oil\n3 tbsp gochujang\n2 tbsp honey\n1 tbsp soy sauce\n2 cloves garlic","directions":"Coat wings in starch.\nFry in batches until crisp and 165°F internally.\nSimmer sauce ingredients and toss with wings.","time":"350°F oil","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-06.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Glossy Korean-style fried chicken with sesame","design":["Night Market","#272126","#f8e9d8","#ffd9aa","#d54d4d",98,0],"thumbnail":"assets/thumbnails/food-06.webp"},{"title":"Orange Chicken","category":"Chicken","theme":2,"layout":4,"ingredients":"1 lb chicken breast\n½ cup cornstarch\nOil\n½ cup orange juice\n2 tbsp soy sauce\n2 tbsp sugar\n1 tbsp vinegar\n1 tsp cornstarch","directions":"Coat diced chicken in starch; fry until 165°F.\nSimmer orange juice, soy, sugar and vinegar.\nThicken with starch slurry and toss chicken.","time":"30 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-07.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Orange-glazed chicken with orange slices and rice","design":["Citrus Grove","#fff6dc","#5b3925","#a64c16","#e69532",47,1],"thumbnail":"assets/thumbnails/food-07.webp"},{"title":"Teriyaki Chicken","category":"Chicken","theme":3,"layout":5,"ingredients":"1 lb chicken thighs\n¼ cup soy sauce\n¼ cup mirin\n2 tbsp sugar\n1 tsp ginger","directions":"Simmer soy, mirin, sugar and ginger.\nPan-sear chicken until 165°F internally.\nGlaze with sauce.","time":"25 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-08.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Teriyaki-glazed sliced chicken over rice","design":["Ink & Wood","#f4e5d0","#593326","#593326","#aa7954",31,3],"thumbnail":"assets/thumbnails/food-08.webp"},{"title":"Garlic Butter Steak","category":"Beef","theme":18,"layout":11,"ingredients":"2 steaks\n2 tbsp oil\n3 tbsp butter\n3 cloves garlic\nSalt and pepper","directions":"Pat steaks dry and season.\nSear in a hot skillet.\nAdd butter and garlic; baste until 145°F.\nRest at least 3 minutes.","time":"20 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-09.jpg","author":"Studio sample (unverified)","source":"","yield":"2 servings","alt":"Seared steak topped with garlic butter","design":["Stamped Metal","#eee9e0","#413e39","#413e39","#777b7d",37,2],"thumbnail":"assets/thumbnails/food-09.webp"},{"title":"Marinated Sliced Steak","category":"Beef","theme":17,"layout":12,"ingredients":"1½ lb flank steak\n¼ cup soy sauce\n2 tbsp oil\n2 tbsp lime juice\n2 cloves garlic","directions":"Mix marinade and refrigerate steak in it for 2 hours.\nDiscard marinade and grill steak to 145°F.\nRest 3 minutes and slice across grain.","time":"2 hr marinade","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-10.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Sliced grilled steak on a board","design":["Dark Culinary","#242526","#efdfbd","#efdfbd","#ad8650",105,4],"thumbnail":"assets/thumbnails/food-10.webp"},{"title":"Grilled Kabobs","category":"Grilled","theme":4,"layout":13,"ingredients":"1 lb chicken breast\n1 bell pepper\n1 onion\n2 tbsp olive oil\n1 tbsp lemon juice\n1 tsp paprika","directions":"Cut chicken and vegetables into chunks.\nSeason and thread onto skewers.\nGrill, turning, until chicken reaches 165°F.","time":"20 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-11.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Grilled chicken and vegetable skewers","design":["Summer Grill","#fff4de","#563627","#6c3021","#bf7c35",88,5],"thumbnail":"assets/thumbnails/food-11.webp"},{"title":"Cherry Pie","category":"Pies","theme":13,"layout":0,"ingredients":"Double pie crust\n4 cups pitted cherries\n¾ cup sugar\n¼ cup cornstarch\n1 tbsp lemon juice","directions":"Combine filling and place in bottom crust.\nTop with second crust and vent.\nBake at 400°F until bubbling and golden; cool before slicing.","time":"400°F • 45–60 min","story":"Studio adaptation draft. Refer to the linked published recipe for tested instructions.","notes":"Generated food image for illustration.","photo":"assets/food/food-12.jpg","author":"Studio sample; related published recipe","source":"https://www.kingarthurbaking.com/recipes/fresh-sweet-cherry-pie-recipe","yield":"1 pie","alt":"Lattice cherry pie with red filling","design":["Cherry Bakery","#fff0ee","#57343a","#9a2e48","#dc8a91",30,1],"thumbnail":"assets/thumbnails/food-12.webp"},{"title":"Old-Fashioned Water Pie","category":"Pies","theme":5,"layout":1,"ingredients":"1 unbaked pie crust\n1½ cups water\n4 tbsp flour\n1 cup sugar\n2 tsp vanilla\n5 tbsp butter","directions":"Pour water into crust.\nMix flour and sugar and sprinkle evenly without stirring.\nAdd vanilla and butter pieces.\nBake 400°F for 30 min, then 375°F for 30 min; cool and chill.","time":"400°F / 375°F","story":"Studio adaptation draft. Refer to the linked published recipe for tested instructions.","notes":"Generated food image for illustration.","photo":"assets/food/food-13.jpg","author":"Studio sample; related published recipe","source":"https://www.southernplate.com/water-pie-recipe-from-the-great-depression/","yield":"1 pie","alt":"Slice of golden water pie","design":["Antique Quill","#f9efd7","#59402b","#59402b","#ab8753",99,4],"thumbnail":"assets/thumbnails/food-13.webp"},{"title":"Cherry Dump Cake","category":"Desserts","theme":11,"layout":2,"ingredients":"2 cans cherry pie filling\n1 box yellow cake mix\n½ cup butter","directions":"Spread filling in baking dish.\nScatter dry cake mix evenly over filling.\nTop with thin butter slices.\nBake at 350°F until golden.","time":"350°F • 45–55 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-14.jpg","author":"Studio sample (unverified)","source":"","yield":"1 cake","alt":"Cherry dump cake with vanilla ice cream","design":["Country Cookbook","#fef1de","#573522","#92482b","#c78f51",44,3],"thumbnail":"assets/thumbnails/food-14.webp"},{"title":"Ice Cream Cake","category":"Desserts","theme":13,"layout":4,"ingredients":"1 baked 8-inch cake layer\n1½ qt softened ice cream\n2 cups whipped topping","directions":"Place cooled cake in springform pan.\nSpread ice cream evenly and freeze until firm.\nCover with whipped topping and freeze again.","time":"Freeze 4 hr","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-15.jpg","author":"Studio sample (unverified)","source":"","yield":"1 cake","alt":"Layered ice cream cake with sprinkles","design":["Celebration","#fff0f5","#573657","#76518e","#d88caa",100,5],"thumbnail":"assets/thumbnails/food-15.webp"},{"title":"Valentine’s Cookies","category":"Desserts","theme":14,"layout":5,"ingredients":"2½ cups flour\n1 cup butter\n¾ cup sugar\n1 egg\n1 tsp vanilla\n½ tsp baking powder","directions":"Cream butter and sugar; beat in egg and vanilla.\nMix in dry ingredients and chill.\nRoll, cut hearts and bake at 350°F until edges set.","time":"350°F • 8–12 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-16.jpg","author":"Studio sample (unverified)","source":"","yield":"1 batch","alt":"Heart-shaped pink iced cookies","design":["Love & Roses","#fff0f3","#573246","#9d315c","#d56e96",101,0],"thumbnail":"assets/thumbnails/food-16.webp"},{"title":"Easter Candy Bark","category":"Desserts","theme":9,"layout":11,"ingredients":"12 oz white chocolate\n½ cup pastel candy\n¼ cup sprinkles","directions":"Melt chocolate gently.\nSpread on parchment and scatter candy and sprinkles.\nChill until firm and break into pieces.","time":"20 min + chill","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-17.jpg","author":"Studio sample (unverified)","source":"","yield":"1 batch","alt":"Pastel candy bark","design":["Easter Garden","#f4f9ec","#395443","#527361","#9bb2db",55,2],"thumbnail":"assets/thumbnails/food-17.webp"},{"title":"Strawberry Lemonade","category":"Beverages","theme":4,"layout":12,"ingredients":"1 cup strawberries\n1 cup lemon juice\n½ cup sugar\n4 cups water","directions":"Blend berries with some water.\nMix with lemon juice, sugar and remaining water.\nChill and serve over ice.","time":"10 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-18.jpg","author":"Studio sample (unverified)","source":"","yield":"4 glasses","alt":"Strawberry lemonade with lemon and ice","design":["Summer Garden","#fff8e5","#583b33","#b6484d","#80a34c",48,3],"thumbnail":"assets/thumbnails/food-18.webp"},{"title":"Orange Bang–Style Drink","category":"Beverages","theme":21,"layout":13,"ingredients":"1 cup orange juice\n½ cup milk\n¼ cup sugar\n½ tsp vanilla\n1 cup ice","directions":"Blend all ingredients until frothy.\nServe immediately.","time":"5 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-19.jpg","author":"Studio sample (unverified)","source":"","yield":"2 glasses","alt":"Frothy orange cream drink","design":["Retro Orange","#fff0d6","#683b21","#b04c12","#e58d36",102,4],"thumbnail":"assets/thumbnails/food-19.webp"},{"title":"Orange Julius–Style Drink","category":"Beverages","theme":2,"layout":0,"ingredients":"6 oz frozen orange juice concentrate\n1 cup milk\n1 cup water\n¼ cup sugar\n1 tsp vanilla\n1 cup ice","directions":"Blend until smooth and frothy.\nServe immediately.","time":"5 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-20.jpg","author":"Studio sample (unverified)","source":"","yield":"2–3 glasses","alt":"Creamy orange drink in a tall glass","design":["Soda Fountain","#fff3df","#603e27","#a74e23","#e4ac61",100,1],"thumbnail":"assets/thumbnails/food-20.webp"},{"title":"Eggnog","category":"Beverages","theme":22,"layout":1,"ingredients":"4 egg yolks\n⅓ cup sugar\n2 cups milk\n1 cup cream\n½ tsp nutmeg\n1 tsp vanilla","directions":"Whisk yolks and sugar.\nGradually whisk in heated milk and cream.\nCook gently, stirring, to 160°F.\nAdd vanilla and nutmeg; refrigerate promptly.","time":"20 min + chill","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-21.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Eggnog with nutmeg and cinnamon","design":["Christmas Holly","#f6f1de","#365a42","#365a42","#a52e37",63,0],"thumbnail":"assets/thumbnails/food-21.webp"},{"title":"Banana Bread","category":"Breads","theme":7,"layout":2,"ingredients":"3 ripe bananas\n⅓ cup melted butter\n¾ cup sugar\n1 egg\n1 tsp vanilla\n1 tsp baking soda\n1½ cups flour","directions":"Mash bananas and mix with butter, sugar, egg and vanilla.\nFold in flour and baking soda.\nBake in greased loaf pan at 350°F until a tester comes out clean.","time":"350°F • 50–60 min","story":"Studio adaptation draft. Refer to the linked published recipe for tested instructions.","notes":"Generated food image for illustration.","photo":"assets/food/food-22.jpg","author":"Studio sample; related published recipe","source":"https://www.kingarthurbaking.com/recipes/banana-bread-recipe","yield":"1 loaf","alt":"Sliced banana bread and bananas","design":["Rustic Farmhouse","#fbf0d9","#533e28","#76522d","#b49a65",99,2],"thumbnail":"assets/thumbnails/food-22.webp"},{"title":"Sweet & Savory Kielbasa with Apples","category":"Pork & sausage","theme":11,"layout":4,"ingredients":"1 lb cooked kielbasa, sliced\n2 apples, sliced\n1 onion, sliced\n1 green bell pepper, chopped\n3 cloves garlic, minced\n¼ cup brown sugar\n2 tbsp butter","directions":"Brown kielbasa in butter.\nAdd onions and green pepper; cook until tender.\nStir in garlic, apples and brown sugar.\nCook until apples are tender and glaze forms.","time":"25 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Adjust sweetness to taste. Generated food image.","photo":"assets/food/food-23.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Skillet of browned sausage, apples and peppers","design":["Copper Orchard","#fff0db","#553322","#7b4229","#b87544",38,5],"thumbnail":"assets/thumbnails/food-23.webp"}];
+/* Authoritative catalogue metadata; photographs load on demand. */
+const samples=[{"title":"Crispy Carnitas Burritos","author":"Rick Bayless (carnitas inspiration)","source":"https://www.rickbayless.com/recipe/home-style-pork-carnitas/","time":"425°F • 10–15 min assembly bake","ingredients":"3 cups cooked pork carnitas\n6 large flour tortillas\n1½ cups cooked rice\n1½ cups refried beans\n1 cup shredded cheese\n½ cup salsa\nOil for brushing","directions":"Warm tortillas until flexible.\nDivide warm carnitas, rice, beans and cheese among tortillas. Add salsa.\nFold sides inward and roll tightly. Place seam-side down on a baking sheet.\nBrush lightly with oil and bake at 425°F until golden, 10–15 minutes. Serve hot.","story":"Burrito assembly inspired by Rick Bayless’s published pork carnitas recipe.","notes":"Generated food image for illustration.","photo":"assets/food/food-00.jpg","yield":"6 burritos","category":"Pork & sausage","theme":0,"layout":0,"alt":"Oven-browned burrito served with rice and beans","design":["Southwestern Adobe","#fff0d8","#412c24","#9b3920","#137a77",97,0],"thumbnail":"assets/thumbnails/food-00.webp"},{"title":"Old-Fashioned Apple Pie","author":"Martha Stewart","source":"https://www.marthastewart.com/344255/old-fashioned-apple-pie","time":"375°F • about 1 hour baking","ingredients":"Double pie pastry\n12 Granny Smith apples\n2 tbsp flour, plus dusting\n¾ cup sugar, plus topping\n1 lemon (juice and zest)\n1½ tsp cinnamon\n½ tsp nutmeg\nPinch of cloves\n2 tbsp unsalted butter\n1 large egg, beaten","directions":"Roll two pastry rounds for an 11-inch pie plate; chill 30 minutes.\nPeel, core and slice apples; combine with flour, sugar, lemon and spices.\nFill pastry shell, add butter, cover with second crust and seal. Cut vents; apply egg and sugar.\nBake until golden and bubbling, about 1 hour. Cool completely.","notes":"Generated food image for illustration.","photo":"assets/food/food-01.jpg","yield":"12 servings","story":"Adapted from Martha Stewart. See published source for the full original recipe.","category":"Pies","theme":11,"layout":11,"alt":"Golden lattice apple pie","design":["Autumn Farmhouse","#fff6e5","#513721","#8e3e24","#b58034",16,1],"thumbnail":"assets/thumbnails/food-01.webp"},{"title":"Perfect Roast Chicken","author":"Ina Garten","source":"https://www.foodnetwork.com/recipes/ina-garten/perfect-roast-chicken-recipe-1940592","time":"425°F • about 90 minutes roasting","ingredients":"1 whole chicken (5–6 lb)\nKosher salt and black pepper\n1 bunch thyme + 20 sprigs\n1 lemon\n1 head garlic\n2 tbsp melted butter\n1 large yellow onion\n4 carrots\n1 fennel bulb\nOlive oil","directions":"Remove giblets and pat chicken dry. Season cavity and fill with thyme, halved lemon and garlic.\nBrush skin with butter, season and tie legs.\nToss chopped vegetables with thyme, oil and seasoning; set chicken on top.\nRoast until internal temperature reaches 165°F. Rest covered for 20 minutes.","notes":"Generated food image for illustration.","photo":"assets/food/food-02.jpg","yield":"8 servings","story":"Adapted from Ina Garten. See published source for the full original recipe.","category":"Chicken","theme":8,"layout":2,"alt":"Herb-roasted whole chicken with vegetables","design":["Garden Kitchen","#f5f5df","#34483a","#345c42","#8b9e60",12,2],"thumbnail":"assets/thumbnails/food-02.webp"},{"title":"The Chewy Chocolate Chip Cookie","author":"Alton Brown","source":"https://altonbrown.com/recipes/the-chewy-chocolate-chip-cookie/","time":"375°F • 15 minutes per batch","ingredients":"16 tbsp unsalted butter\n12 oz bread flour\n1 tsp kosher salt\n1 tsp baking soda\n2 oz granulated sugar\n8 oz light brown sugar\n1 egg + 1 yolk\n2 tbsp whole milk\n1½ tsp vanilla\n12 oz semisweet chocolate chips","directions":"Melt butter and let cool slightly. Combine flour, salt and baking soda.\nBeat butter with sugars for 2 minutes. Mix in egg, yolk, milk and vanilla.\nGradually incorporate dry ingredients and chocolate. Chill 1 hour.\nPortion into 1½ oz balls on lined pans, six per pan. Bake 15 minutes, rotating halfway. Cool.","notes":"Generated food image for illustration.","photo":"assets/food/food-03.jpg","yield":"24 cookies","story":"Adapted from Alton Brown. See published source for the full original recipe.","category":"Desserts","theme":13,"layout":4,"alt":"Chocolate chip cookies on a plate","design":["Vintage Bakery","#fff1e9","#563b36","#7a403a","#c18068",30,3],"thumbnail":"assets/thumbnails/food-03.webp"},{"title":"Oven-Baked Chicken","category":"Chicken","theme":7,"layout":0,"ingredients":"4 chicken thighs\n2 tbsp olive oil\n1 tsp paprika\n1 tsp garlic powder\nSalt and pepper","directions":"Season chicken and arrange on a baking sheet.\nBake at 425°F until the thickest part reaches 165°F.","time":"425°F • 35–45 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-04.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Herb-seasoned baked chicken breasts","design":["Country Kitchen","#fff8e7","#453321","#76502d","#b8a077",32,4],"thumbnail":"assets/thumbnails/food-04.webp"},{"title":"Southern Fried Chicken","category":"Chicken","theme":21,"layout":1,"ingredients":"2 lb chicken pieces\n2 cups buttermilk\n2 cups flour\n1 tsp paprika\nSalt and pepper\nFrying oil","directions":"Marinate chicken in buttermilk in refrigerator.\nDredge in seasoned flour.\nFry in batches at 350°F until internal temperature reaches 165°F.","time":"350°F oil","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-05.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Crispy golden fried chicken","design":["Retro Diner","#fff5e9","#3f3932","#9a262b","#d35c54",30,2],"thumbnail":"assets/thumbnails/food-05.webp"},{"title":"Korean Fried Chicken","category":"Chicken","theme":17,"layout":2,"ingredients":"2 lb wings\n1 cup potato starch\nFrying oil\n3 tbsp gochujang\n2 tbsp honey\n1 tbsp soy sauce\n2 cloves garlic","directions":"Coat wings in starch.\nFry in batches until crisp and 165°F internally.\nSimmer sauce ingredients and toss with wings.","time":"350°F oil","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-06.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Glossy Korean-style fried chicken with sesame","design":["Night Market","#272126","#f8e9d8","#ffd9aa","#d54d4d",98,0],"thumbnail":"assets/thumbnails/food-06.webp"},{"title":"Orange Chicken","category":"Chicken","theme":2,"layout":4,"ingredients":"1 lb chicken breast\n½ cup cornstarch\nOil\n½ cup orange juice\n2 tbsp soy sauce\n2 tbsp sugar\n1 tbsp vinegar\n1 tsp cornstarch","directions":"Coat diced chicken in starch; fry until 165°F.\nSimmer orange juice, soy, sugar and vinegar.\nThicken with starch slurry and toss chicken.","time":"30 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-07.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Orange-glazed chicken with orange slices and rice","design":["Citrus Grove","#fff6dc","#5b3925","#a64c16","#e69532",47,1],"thumbnail":"assets/thumbnails/food-07.webp"},{"title":"Teriyaki Chicken","category":"Chicken","theme":3,"layout":5,"ingredients":"1 lb chicken thighs\n¼ cup soy sauce\n¼ cup mirin\n2 tbsp sugar\n1 tsp ginger","directions":"Simmer soy, mirin, sugar and ginger.\nPan-sear chicken until 165°F internally.\nGlaze with sauce.","time":"25 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-08.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Teriyaki-glazed sliced chicken over rice","design":["Ink & Wood","#f4e5d0","#593326","#593326","#aa7954",31,3],"thumbnail":"assets/thumbnails/food-08.webp"},{"title":"Garlic Butter Steak","category":"Beef","theme":18,"layout":11,"ingredients":"2 steaks\n2 tbsp oil\n3 tbsp butter\n3 cloves garlic\nSalt and pepper","directions":"Pat steaks dry and season.\nSear in a hot skillet.\nAdd butter and garlic; baste until 145°F.\nRest at least 3 minutes.","time":"20 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-09.jpg","author":"Studio sample (unverified)","source":"","yield":"2 servings","alt":"Seared steak topped with garlic butter","design":["Stamped Metal","#eee9e0","#413e39","#413e39","#777b7d",37,2],"thumbnail":"assets/thumbnails/food-09.webp"},{"title":"Marinated Sliced Steak","category":"Beef","theme":17,"layout":12,"ingredients":"1½ lb flank steak\n¼ cup soy sauce\n2 tbsp oil\n2 tbsp lime juice\n2 cloves garlic","directions":"Mix marinade and refrigerate steak in it for 2 hours.\nDiscard marinade and grill steak to 145°F.\nRest 3 minutes and slice across grain.","time":"2 hr marinade","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-10.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Sliced grilled steak on a board","design":["Dark Culinary","#242526","#efdfbd","#efdfbd","#ad8650",105,4],"thumbnail":"assets/thumbnails/food-10.webp"},{"title":"Grilled Kabobs","category":"Grilled","theme":4,"layout":13,"ingredients":"1 lb chicken breast\n1 bell pepper\n1 onion\n2 tbsp olive oil\n1 tbsp lemon juice\n1 tsp paprika","directions":"Cut chicken and vegetables into chunks.\nSeason and thread onto skewers.\nGrill, turning, until chicken reaches 165°F.","time":"20 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-11.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Grilled chicken and vegetable skewers","design":["Summer Grill","#fff4de","#563627","#6c3021","#bf7c35",88,5],"thumbnail":"assets/thumbnails/food-11.webp"},{"title":"Cherry Pie","category":"Pies","theme":13,"layout":0,"ingredients":"Double pie crust\n4 cups pitted cherries\n¾ cup sugar\n¼ cup cornstarch\n1 tbsp lemon juice","directions":"Combine filling and place in bottom crust.\nTop with second crust and vent.\nBake at 400°F until bubbling and golden; cool before slicing.","time":"400°F • 45–60 min","story":"Studio adaptation draft. Refer to the linked published recipe for tested instructions.","notes":"Generated food image for illustration.","photo":"assets/food/food-12.jpg","author":"Studio sample; related published recipe","source":"https://www.kingarthurbaking.com/recipes/fresh-sweet-cherry-pie-recipe","yield":"1 pie","alt":"Lattice cherry pie with red filling","design":["Cherry Bakery","#fff0ee","#57343a","#9a2e48","#dc8a91",30,1],"thumbnail":"assets/thumbnails/food-12.webp"},{"title":"Old-Fashioned Water Pie","category":"Pies","theme":5,"layout":1,"ingredients":"1 unbaked pie crust\n1½ cups water\n4 tbsp flour\n1 cup sugar\n2 tsp vanilla\n5 tbsp butter","directions":"Pour water into crust.\nMix flour and sugar and sprinkle evenly without stirring.\nAdd vanilla and butter pieces.\nBake 400°F for 30 min, then 375°F for 30 min; cool and chill.","time":"400°F / 375°F","story":"Studio adaptation draft. Refer to the linked published recipe for tested instructions.","notes":"Generated food image for illustration.","photo":"assets/food/food-13.jpg","author":"Studio sample; related published recipe","source":"https://www.southernplate.com/water-pie-recipe-from-the-great-depression/","yield":"1 pie","alt":"Slice of golden water pie","design":["Antique Quill","#f9efd7","#59402b","#59402b","#ab8753",99,4],"thumbnail":"assets/thumbnails/food-13.webp"},{"title":"Cherry Dump Cake","category":"Desserts","theme":11,"layout":2,"ingredients":"2 cans cherry pie filling\n1 box yellow cake mix\n½ cup butter","directions":"Spread filling in baking dish.\nScatter dry cake mix evenly over filling.\nTop with thin butter slices.\nBake at 350°F until golden.","time":"350°F • 45–55 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-14.jpg","author":"Studio sample (unverified)","source":"","yield":"1 cake","alt":"Cherry dump cake with vanilla ice cream","design":["Country Cookbook","#fef1de","#573522","#92482b","#c78f51",44,3],"thumbnail":"assets/thumbnails/food-14.webp"},{"title":"Ice Cream Cake","category":"Desserts","theme":13,"layout":4,"ingredients":"1 baked 8-inch cake layer\n1½ qt softened ice cream\n2 cups whipped topping","directions":"Place cooled cake in springform pan.\nSpread ice cream evenly and freeze until firm.\nCover with whipped topping and freeze again.","time":"Freeze 4 hr","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-15.jpg","author":"Studio sample (unverified)","source":"","yield":"1 cake","alt":"Layered ice cream cake with sprinkles","design":["Celebration","#fff0f5","#573657","#76518e","#d88caa",100,5],"thumbnail":"assets/thumbnails/food-15.webp"},{"title":"Valentine’s Cookies","category":"Desserts","theme":14,"layout":5,"ingredients":"2½ cups flour\n1 cup butter\n¾ cup sugar\n1 egg\n1 tsp vanilla\n½ tsp baking powder","directions":"Cream butter and sugar; beat in egg and vanilla.\nMix in dry ingredients and chill.\nRoll, cut hearts and bake at 350°F until edges set.","time":"350°F • 8–12 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-16.jpg","author":"Studio sample (unverified)","source":"","yield":"1 batch","alt":"Heart-shaped pink iced cookies","design":["Love & Roses","#fff0f3","#573246","#9d315c","#d56e96",101,0],"thumbnail":"assets/thumbnails/food-16.webp"},{"title":"Easter Candy Bark","category":"Desserts","theme":9,"layout":11,"ingredients":"12 oz white chocolate\n½ cup pastel candy\n¼ cup sprinkles","directions":"Melt chocolate gently.\nSpread on parchment and scatter candy and sprinkles.\nChill until firm and break into pieces.","time":"20 min + chill","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-17.jpg","author":"Studio sample (unverified)","source":"","yield":"1 batch","alt":"Pastel candy bark","design":["Easter Garden","#f4f9ec","#395443","#527361","#9bb2db",55,2],"thumbnail":"assets/thumbnails/food-17.webp"},{"title":"Strawberry Lemonade","category":"Beverages","theme":4,"layout":12,"ingredients":"1 cup strawberries\n1 cup lemon juice\n½ cup sugar\n4 cups water","directions":"Blend berries with some water.\nMix with lemon juice, sugar and remaining water.\nChill and serve over ice.","time":"10 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-18.jpg","author":"Studio sample (unverified)","source":"","yield":"4 glasses","alt":"Strawberry lemonade with lemon and ice","design":["Summer Garden","#fff8e5","#583b33","#b6484d","#80a34c",48,3],"thumbnail":"assets/thumbnails/food-18.webp"},{"title":"Orange Bang–Style Drink","category":"Beverages","theme":21,"layout":13,"ingredients":"1 cup orange juice\n½ cup milk\n¼ cup sugar\n½ tsp vanilla\n1 cup ice","directions":"Blend all ingredients until frothy.\nServe immediately.","time":"5 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-19.jpg","author":"Studio sample (unverified)","source":"","yield":"2 glasses","alt":"Frothy orange cream drink","design":["Retro Orange","#fff0d6","#683b21","#b04c12","#e58d36",102,4],"thumbnail":"assets/thumbnails/food-19.webp"},{"title":"Orange Julius–Style Drink","category":"Beverages","theme":2,"layout":0,"ingredients":"6 oz frozen orange juice concentrate\n1 cup milk\n1 cup water\n¼ cup sugar\n1 tsp vanilla\n1 cup ice","directions":"Blend until smooth and frothy.\nServe immediately.","time":"5 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-20.jpg","author":"Studio sample (unverified)","source":"","yield":"2–3 glasses","alt":"Creamy orange drink in a tall glass","design":["Soda Fountain","#fff3df","#603e27","#a74e23","#e4ac61",100,1],"thumbnail":"assets/thumbnails/food-20.webp"},{"title":"Eggnog","category":"Beverages","theme":22,"layout":1,"ingredients":"4 egg yolks\n⅓ cup sugar\n2 cups milk\n1 cup cream\n½ tsp nutmeg\n1 tsp vanilla","directions":"Whisk yolks and sugar.\nGradually whisk in heated milk and cream.\nCook gently, stirring, to 160°F.\nAdd vanilla and nutmeg; refrigerate promptly.","time":"20 min + chill","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Generated food image for illustration.","photo":"assets/food/food-21.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Eggnog with nutmeg and cinnamon","design":["Christmas Holly","#f6f1de","#365a42","#365a42","#a52e37",63,0],"thumbnail":"assets/thumbnails/food-21.webp"},{"title":"Banana Bread","category":"Breads","theme":7,"layout":2,"ingredients":"3 ripe bananas\n⅓ cup melted butter\n¾ cup sugar\n1 egg\n1 tsp vanilla\n1 tsp baking soda\n1½ cups flour","directions":"Mash bananas and mix with butter, sugar, egg and vanilla.\nFold in flour and baking soda.\nBake in greased loaf pan at 350°F until a tester comes out clean.","time":"350°F • 50–60 min","story":"Studio adaptation draft. Refer to the linked published recipe for tested instructions.","notes":"Generated food image for illustration.","photo":"assets/food/food-22.jpg","author":"Studio sample; related published recipe","source":"https://www.kingarthurbaking.com/recipes/banana-bread-recipe","yield":"1 loaf","alt":"Sliced banana bread and bananas","design":["Rustic Farmhouse","#fbf0d9","#533e28","#76522d","#b49a65",99,2],"thumbnail":"assets/thumbnails/food-22.webp"},{"title":"Sweet & Savory Kielbasa with Apples","category":"Pork & sausage","theme":11,"layout":4,"ingredients":"1 lb cooked kielbasa, sliced\n2 apples, sliced\n1 onion, sliced\n1 green bell pepper, chopped\n3 cloves garlic, minced\n¼ cup brown sugar\n2 tbsp butter","directions":"Brown kielbasa in butter.\nAdd onions and green pepper; cook until tender.\nStir in garlic, apples and brown sugar.\nCook until apples are tender and glaze forms.","time":"25 min","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Adjust sweetness to taste. Generated food image.","photo":"assets/food/food-23.jpg","author":"Studio sample (unverified)","source":"","yield":"4 servings","alt":"Skillet of browned sausage, apples and peppers","design":["Copper Orchard","#fff0db","#553322","#7b4229","#b87544",38,5],"thumbnail":"assets/thumbnails/food-23.webp"},{"title":"Banana Cream Pie","category":"Pies","author":"Recipe Card Studio","source":"","time":"Chill 4 hours","ingredients":"1 baked 9-inch pie shell\n3 ripe bananas\n2 cups whole milk\n½ cup sugar\n¼ cup cornstarch\n3 egg yolks\n2 tbsp butter\n1 tsp vanilla","directions":"Whisk milk, sugar, starch and yolks in a saucepan. Cook over medium heat, whisking until thick and bubbling.\nRemove from heat\n stir in butter and vanilla. Cool briefly.\nLayer sliced bananas in shell, cover with custard and chill until set.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":0,"design":["Bakery parchment","#fff3d9","#553b28","#92532c","#c89b53",99,0],"yield":"8 slices"},{"title":"Chocolate Pudding Pops","category":"Frozen desserts","author":"Recipe Card Studio","source":"","time":"Freeze 6 hours","ingredients":"2 cups whole milk\n¼ cup sugar\n3 tbsp cocoa\n2 tbsp cornstarch\n1 tsp vanilla","directions":"Whisk milk, sugar, cocoa and starch in a saucepan.\nCook over medium heat, whisking until bubbling and thick. Stir in vanilla.\nCool, pour into molds, insert sticks and freeze solid.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":1,"design":["Cool pastel","#eff8fa","#304854","#356777","#77a5b2",100,1],"yield":"8 pops"},{"title":"Vanilla Pudding Pops","category":"Frozen desserts","author":"Recipe Card Studio","source":"","time":"Freeze 6 hours","ingredients":"2 cups whole milk\n⅓ cup sugar\n3 tbsp cornstarch\n1 tsp vanilla\n1 tbsp butter","directions":"Whisk milk, sugar and starch in a saucepan. Cook until thick and bubbling.\nRemove from heat and stir in vanilla and butter.\nCool, fill molds, add sticks and freeze solid.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":2,"design":["Cool pastel","#eff8fa","#304854","#356777","#77a5b2",100,2],"yield":"8 pops"},{"title":"Lemon Bars","category":"Bars & cookies","author":"Recipe Card Studio","source":"","time":"350°F • 45 min","ingredients":"1 cup flour\n½ cup butter\n¼ cup powdered sugar\n2 eggs\n¾ cup sugar\n2 tbsp flour\n¼ cup lemon juice\n1 tsp lemon zest","directions":"Mix first three ingredients and press into an 8-inch square pan. Bake 18 minutes.\nWhisk remaining ingredients. Pour over warm crust.\nBake 20–25 minutes until set. Cool, chill and cut into squares.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":3,"design":["Golden bakery","#fff5dc","#543c28","#906313","#d1a32f",30,3],"yield":"16 bars"},{"title":"Chicken Enchiladas","category":"Mexican","author":"Recipe Card Studio","source":"","time":"375°F • 25 min","ingredients":"2 cups cooked shredded chicken\n8 corn tortillas\n2 cups enchilada sauce\n1½ cups shredded cheese\n¼ cup diced onion","directions":"Warm tortillas and fill with chicken, onion and half the cheese.\nRoll into a sauced baking dish. Cover with remaining sauce and cheese.\nBake until bubbling and heated through to 165°F.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":4,"design":["Southwestern mosaic","#fff0d8","#412c24","#9b3920","#137a77",97,4],"yield":"6 servings"},{"title":"Pico de Gallo","category":"Mexican","author":"Recipe Card Studio","source":"","time":"15 min","ingredients":"3 tomatoes\n½ white onion\n1 jalapeño\n¼ cup cilantro\n1 lime\nSalt to taste","directions":"Dice tomatoes, onion and jalapeño. Chop cilantro.\nToss with lime juice and salt.\nRest 10 minutes and serve chilled.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":5,"design":["Southwestern mosaic","#fff0d8","#412c24","#9b3920","#137a77",97,5],"yield":"2 cups"},{"title":"Mexican Rice","category":"Mexican","author":"Recipe Card Studio","source":"","time":"30 min","ingredients":"1 cup long-grain rice\n2 tbsp oil\n½ cup tomato sauce\n1½ cups chicken broth\n1 clove garlic\n¼ onion","directions":"Toast rice in oil until lightly golden.\nAdd minced onion and garlic, then tomato sauce and broth.\nCover and simmer 18–20 minutes. Rest 5 minutes and fluff.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":0,"design":["Southwestern mosaic","#fff0d8","#412c24","#9b3920","#137a77",97,0],"yield":"4 servings"},{"title":"Egg Foo Young","category":"Chinese-inspired","author":"Recipe Card Studio","source":"","time":"25 min","ingredients":"6 eggs\n1 cup bean sprouts\n½ cup shredded cabbage\n2 scallions\n1 cup cooked shrimp or chicken\n2 tbsp oil\n1 cup broth\n1 tbsp cornstarch\n1 tbsp soy sauce","directions":"Beat eggs with vegetables and cooked meat. Fry small patties in oil until fully set.\nWhisk broth, starch and soy sauce in a separate pan.\nSimmer gravy until thickened and spoon over patties.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":1,"design":["Red and gold","#fff4e1","#49362a","#9a3426","#b9823e",98,1],"yield":"4 servings"},{"title":"Chicken Fried Rice","category":"Chinese-inspired","author":"Recipe Card Studio","source":"","time":"20 min","ingredients":"3 cups chilled cooked rice\n2 eggs\n1 cup cooked chicken\n1 cup peas and carrots\n2 tbsp soy sauce\n2 tbsp oil\n2 scallions","directions":"Scramble eggs in a hot oiled skillet and set aside.\nStir-fry vegetables, rice and chicken until steaming hot (165°F).\nAdd egg, soy sauce and scallions\n toss and serve.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":2,"design":["Red and gold","#fff4e1","#49362a","#9a3426","#b9823e",98,2],"yield":"4 servings"},{"title":"Beef and Broccoli","category":"Chinese-inspired","author":"Recipe Card Studio","source":"","time":"25 min","ingredients":"1 lb thinly sliced beef\n3 cups broccoli\n¼ cup soy sauce\n½ cup broth\n1 tbsp cornstarch\n1 tsp ginger\n2 tbsp oil","directions":"Whisk broth, soy sauce and starch. Steam broccoli until crisp-tender.\nSear beef in batches, add ginger and broccoli.\nAdd sauce and simmer until thick and beef is cooked through.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":3,"design":["Red and gold","#fff4e1","#49362a","#9a3426","#b9823e",98,3],"yield":"4 servings"},{"title":"Bulgogi","category":"Korean","author":"Recipe Card Studio","source":"","time":"30 min + marinade","ingredients":"1 lb thinly sliced beef\n¼ cup soy sauce\n2 tbsp brown sugar\n1 tbsp sesame oil\n2 cloves garlic\n½ grated pear\n2 scallions","directions":"Mix soy sauce, sugar, sesame oil, garlic and pear.\nRefrigerate beef in marinade for 30 minutes or longer.\nCook in a hot skillet in batches until cooked through. Garnish with scallions.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":4,"design":["Ink and vermilion","#282126","#f8e9d8","#ffd9aa","#d54d4d",98,4],"yield":"4 servings"},{"title":"Bibimbap","category":"Korean","author":"Recipe Card Studio","source":"","time":"35 min","ingredients":"4 cups cooked rice\n2 cups spinach\n1 carrot\n1 zucchini\n4 eggs\n1 cup cooked beef\nGochujang and sesame oil","directions":"Sauté vegetables separately with a little oil.\nFry eggs until whites and yolks are set.\nArrange vegetables, beef and eggs over hot rice. Serve with gochujang and sesame oil.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":5,"design":["Ink and vermilion","#282126","#f8e9d8","#ffd9aa","#d54d4d",98,5],"yield":"4 bowls"},{"title":"Greek Lemon Potatoes","category":"Greek","author":"Recipe Card Studio","source":"","time":"425°F • 50 min","ingredients":"2 lb potatoes\n¼ cup olive oil\n¼ cup lemon juice\n½ cup broth\n2 cloves garlic\n1 tsp oregano","directions":"Cut potatoes into wedges and toss with remaining ingredients.\nRoast in a shallow pan for 35 minutes.\nTurn and roast until tender and browned, about 15 minutes more.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":0,"design":["Aegean blue","#f4f9ff","#263e57","#285f91","#4f8ac1",105,0],"yield":"4 servings"},{"title":"Greek Chicken Souvlaki","category":"Greek","author":"Recipe Card Studio","source":"","time":"25 min + marinade","ingredients":"1 lb chicken breast\n¼ cup olive oil\n2 tbsp lemon juice\n2 cloves garlic\n1 tsp oregano\nSalt and pepper","directions":"Cube chicken and refrigerate in oil, lemon, garlic and oregano for 30 minutes.\nThread onto skewers and grill or broil, turning frequently.\nCook to 165°F internally. Serve with pita and vegetables.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":1,"design":["Aegean blue","#f4f9ff","#263e57","#285f91","#4f8ac1",105,1],"yield":"4 servings"},{"title":"Tzatziki","category":"Greek","author":"Recipe Card Studio","source":"","time":"15 min","ingredients":"1½ cups Greek yogurt\n1 cucumber\n1 clove garlic\n1 tbsp lemon juice\n1 tbsp dill\nSalt to taste","directions":"Grate cucumber and squeeze out moisture.\nStir into yogurt with garlic, lemon and dill.\nChill before serving.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":2,"design":["Aegean blue","#f4f9ff","#263e57","#285f91","#4f8ac1",105,2],"yield":"2 cups"},{"title":"Classic Meatloaf","category":"American comfort food","author":"Recipe Card Studio","source":"","time":"350°F • 60 min","ingredients":"1½ lb ground beef\n1 egg\n¾ cup breadcrumbs\n½ cup milk\n½ onion, minced\n¼ cup ketchup\n1 tbsp Worcestershire sauce","directions":"Mix beef, egg, crumbs, milk, onion and Worcestershire gently.\nShape into a loaf and spread ketchup over top.\nBake until center reaches 160°F\n rest 10 minutes before slicing.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":3,"design":["Diner kitchen","#fff4e4","#44332d","#9a3838","#ba6660",30,3],"yield":"6 servings"},{"title":"Sloppy Joes","category":"American comfort food","author":"Recipe Card Studio","source":"","time":"25 min","ingredients":"1 lb ground beef\n½ onion\n½ bell pepper\n¾ cup tomato sauce\n2 tbsp ketchup\n1 tbsp brown sugar\n1 tsp mustard\n6 buns","directions":"Brown beef with diced onion and pepper to 160°F. Drain excess fat.\nStir in sauce, ketchup, sugar and mustard. Simmer 10 minutes.\nSpoon onto toasted buns.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":4,"design":["Diner kitchen","#fff4e4","#44332d","#9a3838","#ba6660",30,4],"yield":"6 sandwiches"},{"title":"Imitation Lobster Rolls","category":"Seafood","author":"Recipe Card Studio","source":"","time":"15 min","ingredients":"12 oz imitation lobster or crab\n¼ cup mayonnaise\n1 celery stalk\n1 tbsp lemon juice\n1 tbsp chopped chives\n4 split-top buns\n1 tbsp butter","directions":"Chop chilled imitation seafood and celery.\nToss with mayonnaise, lemon and chives. Keep chilled.\nButter and toast buns\n fill just before serving.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":5,"design":["Coastal blue","#e9f7f5","#254b55","#246b75","#66a4a2",103,5],"yield":"4 rolls"},{"title":"Pigs in a Blanket","category":"Appetizers","author":"Recipe Card Studio","source":"","time":"375°F • 12–15 min","ingredients":"1 tube refrigerated crescent dough\n24 fully cooked cocktail sausages\nMustard for dipping","directions":"Separate dough into triangles and cut each into three strips.\nWrap each sausage and place seam-side down on a baking sheet.\nBake until dough is golden and sausages are hot\n serve with mustard.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":0,"design":["Party table","#fff5e6","#51362b","#875233","#d69d60",102,0],"yield":"24 pieces"},{"title":"Dutch Oven Smoke-Flavored Chicken","category":"Chicken","author":"Recipe Card Studio","source":"","time":"375°F • 60–90 min","ingredients":"1 whole chicken (3–4 lb)\n4 cups water\n3 tbsp kosher salt\n1 tbsp sugar\n1 tsp food-grade liquid smoke\n1 tbsp oil","directions":"Dissolve salt and sugar in water\n add liquid smoke. Brine chicken covered in refrigerator 4–6 hours.\nDiscard brine, pat chicken dry (do not rinse), rub with oil and place in Dutch oven.\nRoast covered 45 minutes, then uncover until thickest breast and thigh reach 165°F. Rest before carving.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":1,"design":["Dutch oven","#f6eddd","#423b31","#74563c","#aa7954",31,1],"yield":"4–6 servings"},{"title":"Ratatouille","category":"French","author":"Recipe Card Studio","source":"","time":"45 min","ingredients":"1 eggplant\n1 zucchini\n1 bell pepper\n1 onion\n2 tomatoes\n2 cloves garlic\n3 tbsp olive oil\n1 tsp thyme","directions":"Dice vegetables. Sauté onion and garlic in oil.\nAdd eggplant, pepper and zucchini\n cook 10 minutes.\nAdd tomatoes and thyme\n cover and simmer until tender.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":2,"design":["Bistro linen","#fff9e8","#3b413d","#4b6758","#a38a61",106,2],"yield":"4 servings"},{"title":"French Crêpes","category":"French","author":"Recipe Card Studio","source":"","time":"30 min","ingredients":"1 cup flour\n2 eggs\n1¼ cups milk\n2 tbsp melted butter\nPinch of salt","directions":"Whisk ingredients into a smooth thin batter. Rest 15 minutes.\nPour a thin layer into a lightly buttered skillet and swirl.\nCook until set, flip briefly, then fill as desired.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":3,"design":["Bistro linen","#fff9e8","#3b413d","#4b6758","#a38a61",106,3],"yield":"8 crêpes"},{"title":"French Onion Soup","category":"French","author":"Recipe Card Studio","source":"","time":"60 min","ingredients":"4 onions\n2 tbsp butter\n4 cups beef broth\n1 tsp thyme\n4 bread slices\n1 cup grated Gruyère","directions":"Slowly caramelize sliced onions in butter, about 35 minutes.\nAdd broth and thyme\n simmer 15 minutes.\nLadle into broiler-safe bowls, top with bread and cheese, and broil until melted.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":4,"design":["Bistro linen","#fff9e8","#3b413d","#4b6758","#a38a61",106,4],"yield":"4 servings"},{"title":"Spaghetti Pomodoro","category":"Italian","author":"Recipe Card Studio","source":"","time":"30 min","ingredients":"12 oz spaghetti\n28 oz crushed tomatoes\n3 cloves garlic\n2 tbsp olive oil\n¼ cup basil\nSalt to taste","directions":"Cook spaghetti according to package directions.\nSauté garlic in oil, add tomatoes and simmer 15 minutes.\nToss pasta with sauce and basil\n season and serve.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":5,"design":["Tuscan kitchen","#fff2de","#453b2e","#6b4c24","#8b9e60",12,5],"yield":"4 servings"},{"title":"Chicken Piccata","category":"Italian-inspired","author":"Recipe Card Studio","source":"","time":"30 min","ingredients":"1 lb chicken cutlets\n¼ cup flour\n2 tbsp olive oil\n2 tbsp butter\n½ cup broth\n¼ cup lemon juice\n2 tbsp capers","directions":"Dredge chicken in flour. Sauté until cooked to 165°F\n remove.\nAdd broth, lemon and capers to skillet\n simmer briefly.\nSwirl in butter, return chicken and spoon sauce over it.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":0,"design":["Lemon grove","#fff8dc","#47412c","#79702d","#b49a65",47,0],"yield":"4 servings"},{"title":"Tiramisu Cups","category":"Italian","author":"Recipe Card Studio","source":"","time":"Chill 4 hours","ingredients":"8 oz mascarpone\n1 cup heavy cream\n¼ cup sugar\n1 cup cooled espresso\n18 ladyfingers\nCocoa powder","directions":"Whip cream and sugar\n fold into mascarpone.\nBriefly dip ladyfingers in coffee and layer with cream in cups.\nDust with cocoa and refrigerate until serving.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":1,"design":["Tuscan kitchen","#fff2de","#453b2e","#6b4c24","#8b9e60",12,1],"yield":"6 cups"},{"title":"Chocolate Layer Cake","category":"Cakes","author":"Recipe Card Studio","source":"","time":"350°F • 30–35 min","ingredients":"1¾ cups flour\n¾ cup cocoa\n1½ cups sugar\n1½ tsp baking powder\n1 tsp baking soda\n2 eggs\n1 cup milk\n½ cup oil\n1 cup hot water\nFrosting","directions":"Whisk dry ingredients, add eggs, milk and oil, then hot water.\nDivide between two greased 8-inch pans\n bake until tester comes out clean.\nCool completely and frost.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":2,"design":["Chocolate celebration","#fff1e9","#563b36","#7a403a","#c18068",100,2],"yield":"12 slices"},{"title":"Peanut Butter Cookies","category":"Bars & cookies","author":"Recipe Card Studio","source":"","time":"350°F • 10–12 min","ingredients":"1 cup peanut butter\n¾ cup sugar\n1 egg\n½ tsp vanilla","directions":"Mix ingredients until a dough forms.\nRoll into small balls, place on lined sheet and press with fork.\nBake until edges set\n cool on sheet before moving.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":3,"design":["Golden bakery","#fff5dc","#543c28","#906313","#d1a32f",30,3],"yield":"24 cookies"},{"title":"Horchata","category":"Beverages","author":"Recipe Card Studio","source":"","time":"Chill 4 hours","ingredients":"1 cup long-grain rice\n4 cups water\n1 cinnamon stick\n1 cup milk\n⅓ cup sugar\n1 tsp vanilla","directions":"Rinse rice\n soak with cinnamon and water in refrigerator 4 hours.\nBlend well and strain through fine cloth.\nStir in milk, sugar and vanilla. Serve cold.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":4,"design":["Cinnamon cream","#fff4df","#603e27","#a74e23","#e4ac61",102,4],"yield":"6 servings"},{"title":"Classic Cheeseburger","category":"American comfort food","author":"Recipe Card Studio","source":"","time":"20 min","ingredients":"1 lb ground beef\n4 burger buns\n4 cheese slices\nLettuce and tomato\nSalt and pepper","directions":"Divide beef into four patties and season.\nGrill or pan-fry to 160°F. Top with cheese to melt.\nServe on toasted buns with vegetables.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":5,"design":["Diner kitchen","#fff4e4","#44332d","#9a3838","#ba6660",30,5],"yield":"4 burgers"},{"title":"Bánh Mì–Inspired Wrap","category":"Vietnamese-inspired","author":"Recipe Card Studio","source":"","time":"25 min","ingredients":"4 flour tortillas\n2 cups cooked sliced pork\n1 carrot\n½ cucumber\n¼ cup rice vinegar\n1 tbsp sugar\nCilantro and mayonnaise","directions":"Julienne carrot and cucumber\n toss carrot with vinegar and sugar.\nWarm tortillas and spread with mayonnaise.\nFill with hot pork, vegetables and cilantro\n roll tightly.","story":"Studio sample recipe • not independently kitchen-tested.","notes":"Add your own photograph.","photo":"assets/recipe-photo-placeholder.png","thumbnail":"assets/recipe-photo-placeholder.png","alt":"Editable picture placeholder","placeholder":true,"theme":0,"layout":0,"design":["Fresh herbs","#f4f9ec","#395443","#527361","#9bb2a0",12,0],"yield":"4 wraps"}];
 window.sample=samples[0];
-const starterImages=samples.map(r=>r.photo);
+const starterImages=samples.filter(r=>!r.placeholder).map(r=>r.photo);
 
 
 
@@ -1846,9 +1231,9 @@ const key='recipe-studio-v1', stampKey='recipe-v13-local-stamp';
 window.recipeRecoveryReady=false;
 function warn(){const el=$('status');if(el)el.textContent='Recovery storage unavailable. Save a REC backup.';}
 function smallBackup(){try{const raw=JSON.stringify(state);if(raw.length>2*1024*1024)return false;localStorage.setItem(key,raw);localStorage.setItem(stampKey,String(Date.now()));localStorage.setItem('recipe-studio-v8','1');localStorage.setItem('recipe-studio-v98','1');return true}catch{return false}}
-function flush(){clearTimeout(timer);if(!ready||!dirty)return Promise.resolve(false);if(failed||!db){dirty=false;fallback();return Promise.resolve(false)}dirty=false;const snapshot=clone(state),stamp=Date.now();return new Promise(resolve=>{try{const tx=db.transaction('draft','readwrite');tx.objectStore('draft').put({snapshot,stamp},'active');tx.oncomplete=()=>{resolve(true)};tx.onabort=tx.onerror=()=>{failed=true;fallback();warn();resolve(false)}}catch{failed=true;fallback();warn();resolve(false)}})}
+function flush(){clearTimeout(timer);if(!ready||!dirty)return Promise.resolve(false);if(failed||!db){dirty=false;fallback();return Promise.resolve(false)}dirty=false;smallBackup();const snapshot=clone(state),stamp=Date.now();return new Promise(resolve=>{try{const tx=db.transaction('draft','readwrite');tx.objectStore('draft').put({snapshot,stamp},'active');tx.oncomplete=()=>{resolve(true)};tx.onabort=tx.onerror=()=>{failed=true;fallback();warn();resolve(false)}}catch{failed=true;fallback();warn();resolve(false)}})}
 window.recipeFlushRecovery=flush;
-saveLocal=function(){sequence++;dirty=true;smallBackup();if(!ready)return;if(failed){dirty=false;fallback();return}clearTimeout(timer);timer=setTimeout(flush,150)};
+saveLocal=function(){sequence++;dirty=true;if(!ready)return;if(failed){dirty=false;fallback();return}clearTimeout(timer);timer=setTimeout(flush,150)};
 function unavailable(){if(ready)return;ready=true;failed=true;window.recipeRecoveryReady=true;if(dirty)fallback()}
 if(!globalThis.indexedDB){unavailable();return}
 let open;try{open=indexedDB.open('recipe-card-studio-v13',1)}catch{unavailable();return}
@@ -1891,7 +1276,7 @@ refresh();
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\studio-v11.js
 FILENAME: studio-v11.js
-SIZE_BYTES: 9143
+SIZE_BYTES: 9163
 EXTENSION: .js
 ----------------------------------------
 /* Build 11: contextual workspace, group selection and REC2 envelope. */
@@ -1930,8 +1315,8 @@ const preview=document.createElement('dialog');preview.className='v11-preview';p
 async function previewDraw(){const p=pages[pageIndex];if(!p||!preview.open)return;await Promise.all(p.objects.filter(o=>o.type==='image'&&!o.hidden).map(o=>photo(o.src).decode().catch(()=>{})));if(!preview.open||p!==pages[pageIndex])return;const w=p.width*96,h=p.height*96;if(mode!=='manual')scale=Math[mode==='fill'?'max':'min']((ps.clientWidth-24)/w,(ps.clientHeight-24)/h);scale=Math.max(.05,scale);const dpr=Math.min(devicePixelRatio||1,2);pc.width=Math.max(1,Math.round(w*scale*dpr));pc.height=Math.max(1,Math.round(h*scale*dpr));pc.style.width=w*scale+'px';pc.style.height=h*scale+'px';const c=pc.getContext('2d');c.scale(pc.width/w,pc.height/h);paint(c,w,h,p,[],false);slider.value=Math.round(scale*100);preview.querySelector('[data-view=side]').textContent=pageIndex?'Show front':'Show back';}
 const pb=document.createElement('button');pb.id='previewButton';pb.textContent='Preview';iconize(pb,'Preview');$('exportMenu').before(pb);pb.onclick=()=>{closeFly();pages=exportPages().map(clone);pageIndex=state.duplex?.active==='back'?1:0;mode='fit';preview.querySelector('[data-view=side]').hidden=pages.length<2;preview.showModal();requestAnimationFrame(previewDraw)};preview.querySelector('[data-view=close]').onclick=()=>preview.close();preview.querySelector('[data-view=fit]').onclick=()=>{mode='fit';previewDraw()};preview.querySelector('[data-view=fill]').onclick=()=>{mode='fill';previewDraw()};preview.querySelector('[data-view=side]').onclick=()=>{pageIndex=1-pageIndex;previewDraw()};preview.querySelector('[data-view=print]').onclick=()=>{preview.close();$('nativePrint').click()};slider.oninput=()=>{mode='manual';scale=+slider.value/100;previewDraw()};new ResizeObserver(()=>{if(preview.open&&mode!=='manual')previewDraw()}).observe(ps);
 const responsiveContext=matchMedia('(min-width:850px)');const wrapper=rail.parentElement;
-function placeContext(){if(responsiveContext.matches){wrapper.prepend(quick);main.style.setProperty('--v11-fly-top',(quick.offsetHeight+40)+'px')}else{rail.prepend(quick);main.style.removeProperty('--v11-fly-top')}}
-responsiveContext.addEventListener('change',placeContext);new ResizeObserver(()=>{if(responsiveContext.matches)main.style.setProperty('--v11-fly-top',(quick.offsetHeight+40)+'px')}).observe(quick);placeContext();
+function placeContext(){if(responsiveContext.matches){wrapper.prepend(quick);main.style.setProperty('--v11-fly-top',(Math.max(40,quick.offsetHeight))+'px')}else{rail.prepend(quick);main.style.removeProperty('--v11-fly-top')}}
+responsiveContext.addEventListener('change',placeContext);new ResizeObserver(()=>{if(responsiveContext.matches)main.style.setProperty('--v11-fly-top',(Math.max(40,quick.offsetHeight))+'px')}).observe(quick);placeContext();
 updateQuick();
 })();
 
@@ -1940,7 +1325,7 @@ updateQuick();
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\studio-v12.js
 FILENAME: studio-v12.js
-SIZE_BYTES: 22116
+SIZE_BYTES: 22106
 EXTENSION: .js
 ----------------------------------------
 /* Version 12: compact command surface and integrated editing tools. */
@@ -2003,8 +1388,8 @@ const previousInspector=inspector;const openSections=new Map();inspector=functio
 function photoPalette(o){let im=photo(o.src);if(!im.naturalWidth){notify('Wait for the photo to load.');return}let c=document.createElement('canvas');c.width=c.height=48;let g=c.getContext('2d');g.drawImage(im,0,0,48,48);let data;try{data=g.getImageData(0,0,48,48).data}catch{notify('Cannot sample this image.');return}let map=new Map();for(let i=0;i<data.length;i+=4){if(data[i+3]<128)continue;let k=[data[i],data[i+1],data[i+2]].map(v=>Math.min(255,Math.round(v/32)*32));let hex='#'+k.map(v=>v.toString(16).padStart(2,'0')).join('');map.set(hex,(map.get(hex)||0)+1)}let {d,body}=dialog('Photo color palette');para(body,'Choose a color for the card background. The photograph is unchanged.');for(let [hex] of [...map].sort((a,b)=>b[1]-a[1]).slice(0,12)){let b=button(body,hex,()=>{action(()=>state.background=hex);d.close()});b.style.borderLeft='24px solid '+hex}}
 // Desktop rail: retain a compact list on phones, and collapsible tool families on larger screens.
 const rail=$('rightRail'),railButtons=[...rail.querySelectorAll(':scope > button')],railMedia=matchMedia('(min-width:850px)'),railGroups=[];
-const railFamilies={'Card design':['design','borderPanel','paperPanel'],'Artwork & content':['addPanel','dividerPanel'],'Arrange & guides':['layerPanel','arrangePanel','precisionPanel'],'Object properties':['fontPanel','objectPanel']};
-function groupRail(){for(const b of railButtons)rail.append(b);for(const d of railGroups)d.remove();railGroups.length=0;if(!railMedia.matches)return;for(const [name,targets] of Object.entries(railFamilies)){const bs=railButtons.filter(b=>targets.includes(b.dataset.target));if(!bs.length||bs.every(b=>b.hidden))continue;let d=document.createElement('details');d.className='v12-tool-group';let summary=document.createElement('summary');summary.textContent=name;d.append(summary);d.open=prefs.rail?.[name]??(name==='Card design');d.ontoggle=()=>{(prefs.rail??={})[name]=d.open;remember()};rail.append(d);for(let b of bs)d.append(b);railGroups.push(d)}}railMedia.addEventListener('change',groupRail);groupRail();
+const railFamilies={'Page & layout':['design','borderPanel','paperPanel'],'Pictures & decoration':['addPanel','dividerPanel'],'Layers & alignment':['layerPanel','arrangePanel','precisionPanel'],'Object properties':['fontPanel','objectPanel']};
+function groupRail(){for(const b of railButtons)rail.append(b);for(const d of railGroups)d.remove();railGroups.length=0;if(!railMedia.matches)return;for(const [name,targets] of Object.entries(railFamilies)){const bs=railButtons.filter(b=>targets.includes(b.dataset.target));if(!bs.length||bs.every(b=>b.hidden))continue;let d=document.createElement('details');d.className='v12-tool-group';let summary=document.createElement('summary');summary.textContent=name;d.append(summary);d.open=prefs.rail?.[name]??true;d.ontoggle=()=>{(prefs.rail??={})[name]=d.open;remember()};rail.append(d);for(let b of bs)d.append(b);railGroups.push(d)}}railMedia.addEventListener('change',groupRail);groupRail();
 // Close the tool menu on outside interaction; keep all actual controls in their original modules.
 document.addEventListener('pointerdown',e=>{if(more.open&&!more.contains(e.target))more.open=false});
 applyPrefs();
@@ -2113,6 +1498,20 @@ for(const [panel,button,side] of [['tools','collapseTools','left'],['rightRail',
 
 
 ========================================
+FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\templates-v132.js
+FILENAME: templates-v132.js
+SIZE_BYTES: 2219
+EXTENSION: .js
+----------------------------------------
+/* Shared template operations. No personal content is imported from sample recipes. */
+const templateText={title:'Your recipe title',meta:'Servings • Preparation time',ingredients:'Ingredient one\nIngredient two\nIngredient three',directions:'Write your first step.\nWrite your next step.\nAdd finishing instructions.',story:'Your recipe story or serving suggestion.',notes:'Your photograph here.'};
+function blankSampleProject(r){const p=sampleProject(r);delete p.sampleIndex;for(const o of p.objects){if(o.type==='text'&&Object.hasOwn(templateText,o.role)){o.text=templateText[o.role];o.autoFit=true;delete o.richRuns;delete o.richSource;}else if(o.role==='photo'){o.src='assets/recipe-photo-placeholder.png';o.alt='Editable picture placeholder';o.fit='contain'}}return p}
+// Keep arbitrary extra objects, original dimensions, and any hidden reverse side.
+function applySampleDesign(current,r,formatOnly=false){const p=blankSampleProject(r),out=structuredClone(current),pageKeys=['style','border','borderWidth','borderInset','borderDepth','borderOpacity','borderColor','background'];for(const k of pageKeys)out[k]=p[k];if(!formatOnly)out.layout=sampleProject(r).layout;const geometry=['x','y','w','h','rotation'];const typography=['font','size','color','accent','bold','italic','align','valign','spacing','columns','list'];const appearance=['shape','frame','frameColor','frameWidth','frameOpacity','opacity'];const used=new Set();const scale=Math.min(current.width/p.width,current.height/p.height);for(const t of p.objects){if(t.role==='extra'){if(!formatOnly&&!out.objects.some(o=>o.role==='extra'&&o.templateSlot===t.id)){const a=structuredClone(t);a.templateSlot=t.id;a.id=globalThis.crypto?.randomUUID?.()||'ornament-'+Date.now()+'-'+Math.random();out.objects.push(a)}continue}const o=out.objects.find(x=>x.role===t.role&&x.type===t.type&&!used.has(x.id));if(!o||o.locked)continue;used.add(o.id);for(const k of (o.type==='text'?typography:appearance)){if(t[k]!==undefined)o[k]=t[k];else if(['bold','italic'].includes(k))delete o[k]}if(o.type==='text'){o.size=Math.max(1,t.size*scale);o.autoFit=true;/* keep text and character-level formatting */}if(!formatOnly)for(const k of geometry)o[k]=t[k]??0;}return out}
+
+
+
+========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\textures.js
 FILENAME: textures.js
 SIZE_BYTES: 5722
@@ -2169,14 +1568,35 @@ function addAdvancedTypography(box,arr){if(arr.length!==1)return;const o=arr[0];
 
 
 ========================================
+FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\js\workspace-v132.js
+FILENAME: workspace-v132.js
+SIZE_BYTES: 3289
+EXTENSION: .js
+----------------------------------------
+/* Compact sidebars. Move existing controls rather than cloning handlers. */
+(()=>{const panel=$('recipePanel'),picker=$('samplePicker'),source=$('sampleSource');const pickerLabel=picker.closest('label'),category=pickerLabel.previousElementSibling;const chooser=document.createElement('div');chooser.className='recipe-catalogue-chooser';const browse=document.createElement('button');browse.type='button';browse.textContent='Browse catalogue';browse.onclick=()=>{location.href='gallery.html'};const toggle=document.createElement('button');toggle.type='button';toggle.textContent='Quick sample ▾';toggle.setAttribute('aria-expanded','false');const fields=document.createElement('div');fields.className='recipe-catalogue-fields';fields.hidden=true;toggle.onclick=()=>{fields.hidden=!fields.hidden;toggle.setAttribute('aria-expanded',String(!fields.hidden));toggle.textContent=fields.hidden?'Quick sample ▾':'Quick sample ▴'};panel.insertBefore(chooser,category);chooser.append(browse,toggle,fields);fields.append(category,pickerLabel,source);picker.addEventListener('change',()=>{fields.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.textContent='Quick sample ▾'});
+const quick=$('v11Quick'),main=$('rightRail').closest('main');const sync=()=>{if(matchMedia('(min-width:850px)').matches)main.style.setProperty('--v11-fly-top',Math.max(38,quick.offsetHeight)+'px')};new ResizeObserver(sync).observe(quick);window.addEventListener('resize',sync);sync();
+// Keep the heading at the collapse button's height, without duplicate title or empty row.
+const right=$('rightRail');
+// Reuse the commands already wired to their original controls.
+const shortcut=(name,click)=>{const b=document.createElement('button');b.type='button';b.textContent=name;b.onclick=click;return b};const tool=(prefix)=>[...document.querySelectorAll('.v12-more-body button')].find(b=>b.textContent.startsWith(prefix));const draw=$('drawArtwork'),designCheck=tool('Check design'),recipeUtilities=tool('Recipe utilities'),findCommand=tool('Find command');
+const shortcuts=document.createElement('div');shortcuts.className='recipe-utility-shortcuts';if(recipeUtilities)shortcuts.append(shortcut('Recipe utilities',()=>recipeUtilities.click()));if($('referenceNotes'))shortcuts.append(shortcut('Reference notes',()=>$('referenceNotes').click()));panel.append(shortcuts);
+// Add direct tools to the right menu; the original buttons remain for keyboard shortcuts.
+const media=matchMedia('(min-width:850px)');function addRightShortcuts(){for(const b of right.querySelectorAll('.workspace-shortcut'))b.remove();const append=(title,b)=>{if(!b)return;b.classList.add('workspace-shortcut');const g=[...right.querySelectorAll('.v12-tool-group')].find(d=>d.firstElementChild?.textContent===title);(g||right).append(b)};if(draw)append('Pictures & decoration',shortcut('Draw artwork',()=>draw.click()));if(designCheck)append('Page & layout',shortcut('Check design',()=>designCheck.click()));if(findCommand)append('Layers & alignment',shortcut('Find a command',()=>findCommand.click()));}media.addEventListener('change',addRightShortcuts);addRightShortcuts();
+const mo=new MutationObserver(()=>{if(!right.classList.contains('collapsed'))sync()});mo.observe(right,{attributes:true,attributeFilter:['class']});
+})();
+
+
+
+========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\sw.js
 FILENAME: sw.js
-SIZE_BYTES: 2747
+SIZE_BYTES: 2848
 EXTENSION: .js
 ----------------------------------------
 /* Cache only the versioned application shell, not projects or external requests. */
-const CACHE='recipe-studio-static-v13.1';
-const ASSETS=["./", "assets/icon-192.png", "assets/icon-512.png", "assets/photo0.jpg", "assets/photo1.jpg", "assets/recipe-peace.svg", "css/app-menu.css?v=13.1", "css/editor.css?v=13.1", "css/gallery.css?v=13.1", "gallery.html", "index.html", "js/about.js?v=13.1", "js/border-art.js?v=13.1", "js/builder.js?v=13.1", "js/catalog.js?v=13.1", "js/decorations.js?v=13.1", "js/designs.js?v=13.1", "js/drawing.js?v=13.1", "js/duplex.js?v=13.1", "js/editable-pdf.js?v=13.1", "js/editor.js?v=13.1", "js/gallery-integration.js?v=13.1", "js/gallery-page.js?v=13.1", "js/library.js?v=13.1", "js/object-tools.js?v=13.1", "js/offline.js?v=13.1", "js/pictures-v13.js?v=13.1", "js/precision-guides.js?v=13.1", "js/preferences.js?v=13.1", "js/presets.js?v=13.1", "js/rec-v2.js?v=13.1", "js/reference-import.js?v=13.1", "js/reference-notes.js?v=13.1", "js/render.js?v=13.1", "js/responsive.js?v=13.1", "js/sample.js?v=13.1", "js/storage-v13.js?v=13.1", "js/studio-v101.js?v=13.1", "js/studio-v11.js?v=13.1", "js/studio-v12.js?v=13.1", "js/studio-v8.js?v=13.1", "js/studio-v9.js?v=13.1", "js/studio-v912.js?v=13.1", "js/textures.js?v=13.1", "js/typography.js?v=13.1", "manifest.webmanifest"];
+const CACHE='recipe-studio-static-v13.2';
+const ASSETS=["./", "assets/icon-192.png", "assets/icon-512.png", "assets/photo0.jpg", "assets/photo1.jpg", "assets/recipe-peace.svg", "assets/recipe-photo-placeholder.png", "css/app-menu.css?v=13.2", "css/editor.css?v=13.2", "css/gallery.css?v=13.2", "gallery.html", "index.html", "js/about.js?v=13.2", "js/border-art.js?v=13.2", "js/builder.js?v=13.2", "js/catalog.js?v=13.2", "js/decorations.js?v=13.2", "js/designs.js?v=13.2", "js/drawing.js?v=13.2", "js/duplex.js?v=13.2", "js/editable-pdf.js?v=13.2", "js/editor.js?v=13.2", "js/gallery-integration.js?v=13.2", "js/gallery-page.js?v=13.2", "js/library.js?v=13.2", "js/object-tools.js?v=13.2", "js/offline.js?v=13.2", "js/pictures-v13.js?v=13.2", "js/precision-guides.js?v=13.2", "js/preferences.js?v=13.2", "js/presets.js?v=13.2", "js/rec-v2.js?v=13.2", "js/reference-import.js?v=13.2", "js/reference-notes.js?v=13.2", "js/render.js?v=13.2", "js/responsive.js?v=13.2", "js/sample.js?v=13.2", "js/storage-v13.js?v=13.2", "js/studio-v101.js?v=13.2", "js/studio-v11.js?v=13.2", "js/studio-v12.js?v=13.2", "js/studio-v8.js?v=13.2", "js/studio-v9.js?v=13.2", "js/studio-v912.js?v=13.2", "js/templates-v132.js?v=13.2", "js/textures.js?v=13.2", "js/typography.js?v=13.2", "js/workspace-v132.js?v=13.2", "manifest.webmanifest"];
 const scope=new URL(self.registration.scope), allowed=new Set(ASSETS.map(x=>new URL(x,scope).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(x=>new Request(new URL(x,scope),{cache:'reload'}))))));
 self.addEventListener('message',e=>{if(e.data?.type==='ACTIVATE_UPDATE')self.skipWaiting()});
@@ -3168,7 +2588,21 @@ print('PASS app menu, 3 viewport sizes, theme, install instructions, gallery, ma
 ========================================
 FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\tests\test_v13.py
 FILENAME: test_v13.py
-SIZE_BYTES: 6227
+SIZE_BYTES: 228
+EXTENSION: .py
+----------------------------------------
+"""Compatibility entry point for the current V13 integration regression."""
+from pathlib import Path
+import runpy
+if __name__ == "__main__":
+    runpy.run_path(str(Path(__file__).with_name("test_v132.py")), run_name="__main__")
+
+
+
+========================================
+FILE PATH: C:\Users\Atdtu\source\repos\RecipeCard\tests\test_v132.py
+FILENAME: test_v132.py
+SIZE_BYTES: 9468
 EXTENSION: .py
 ----------------------------------------
 """V13 integration test with embedded application resources and simulated storage.
@@ -3184,15 +2618,25 @@ html=(ROOT/'index.html').read_text()
 html=re.sub(r'<script src="([^"?]+)\?[^" ]+"></script>',lambda m:'<script>'+(ROOT/m[1]).read_text()+'</script>',html)
 html=re.sub(r'<link rel="stylesheet" href="([^"?]+)\?[^" ]+">',lambda m:'<style>'+(ROOT/m[1]).read_text()+'</style>',html)
 html=html.replace('assets/recipe-peace.svg','data:image/svg+xml;base64,'+base64.b64encode((ROOT/'assets/recipe-peace.svg').read_bytes()).decode())
+for path in (ROOT/'assets').rglob('*'):
+ if path.suffix in ('.png','.jpg','.webp'):
+  mime={'.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp'}[path.suffix];html=html.replace(path.relative_to(ROOT).as_posix(),'data:'+mime+';base64,'+base64.b64encode(path.read_bytes()).decode())
 html=html.replace('<body>','<body><script>Object.defineProperty(window,"localStorage",{value:{data:{},getItem(k){return this.data[k]??null},setItem(k,v){this.data[k]=String(v)},removeItem(k){delete this.data[k]}}});</script>',1)
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);page=b.new_page(viewport={'width':1440,'height':900});errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('dialog',lambda d:d.accept());page.set_content(html);page.wait_for_function('window.recipeRecoveryReady');page.wait_for_timeout(250)
- assert page.evaluate('samples.length')==24
+ assert page.evaluate('samples.length')==55
  assert page.evaluate('samples.every(r=>sampleProject(r).borderInset===0)')
  assert page.evaluate('state.borderInset')==0
  report=page.evaluate('''samples.map(r=>{let s=sampleProject(r),c=document.createElement('canvas').getContext('2d');return {title:r.title,warning:paint(c,480,672,s),bad:s.objects.filter(o=>o.x<0||o.y<0||o.x+o.w>1||o.y+o.h>1||o.w<=0||o.h<=0||o.type==='text'&&(o.autoFit||Math.abs(textPlan(c,o,o.w*480,o.h*672).needed-o.h*672)>2)).map(o=>o.role),overlap:s.objects.flatMap((a,i)=>s.objects.slice(i+1).filter(b=>Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x)>.001&&Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y)>.001).map(b=>[a.role,b.role]))}})''')
  assert all(not (x['warning'] or x['bad'] or x['overlap']) for x in report),report
  assert page.evaluate('samples.every(r=>sampleProject(r).objects.every(o=>Number.isFinite(o.x)&&Number.isFinite(o.y)&&o.w>0&&o.h>0))')
+ assert page.evaluate('''()=>{const p=blankSampleProject(samples[24]);return p.objects.find(o=>o.role==='title').text==='Your recipe title'&&p.objects.find(o=>o.role==='photo').alt==='Editable picture placeholder'&&p.objects.some(o=>o.name==='Decorative rule')}''')
+ assert page.evaluate('''()=>{const original=sampleProject(samples[0]),out=applySampleDesign(original,samples[24]),format=applySampleDesign(original,samples[25],true);return original.objects.every(o=>out.objects.some(n=>n.id===o.id&&n.text===o.text&&n.src===o.src))&&original.objects.every(o=>format.objects.some(n=>n.id===o.id&&n.x===o.x&&n.y===o.y&&n.w===o.w&&n.h===o.h))}''')
+ assert page.locator('#recipeSections .recipe-group').count()==3
+ assert page.locator('#rightRail .v12-tool-group').count()>=3
+ assert page.locator('#recipePanel .hint').count()==0
+ assert page.evaluate('Math.abs(document.querySelector(".v11-context-label").getBoundingClientRect().top-document.querySelector("#toggleRight").getBoundingClientRect().top)<12')
+ # Optional screenshot: page.screenshot(path='workspace-preview.png')
  page.locator('.v13-picture-launch').evaluate('b=>b.click()');assert page.locator('.picture-library').is_visible();assert page.locator('.picture-tile').count()==24
  page.get_by_label('Picture category',exact=True).select_option('Chicken');assert page.locator('.picture-tile').count()==6
  page.get_by_label('Find a picture',exact=True).fill('orange');assert page.locator('.picture-tile').count()==1
@@ -3218,7 +2662,16 @@ with sync_playwright() as p:
  print('PASS actual REC save/open, PDF page size and PNG 300 DPI metadata')
  for w,h in [(1440,900),(768,1024),(390,844),(320,568)]:
   page.set_viewport_size({'width':w,'height':h});page.wait_for_timeout(100);assert page.evaluate('document.body.scrollWidth<=innerWidth+1')
- assert not errors,errors;print('PASS 24 zero-inset samples, picture category/search, insert, actual PNG upload, duplex embedded REC round-trip, blob embedding, fallback storage and 4 viewports');b.close()
+ assert not errors,errors;print('PASS 55 zero-inset samples, picture category/search, insert, actual PNG upload, duplex embedded REC round-trip, blob embedding, fallback storage and 4 viewports')
+ # Actual gallery DOM, pagination, searching and all four reuse links.
+ gallery=(ROOT/'gallery.html').read_text()
+ gallery=re.sub(r'<script src="([^"?]+)\?[^" ]+"></script>',lambda m:'<script>'+(ROOT/m[1]).read_text()+'</script>',gallery)
+ gallery=re.sub(r'<link rel="stylesheet" href="([^"?]+)\?[^" ]+">',lambda m:'<style>'+(ROOT/m[1]).read_text()+'</style>',gallery)
+ for path in (ROOT/'assets').rglob('*'):
+  if path.suffix in ('.png','.jpg','.webp'):
+   mime={'.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp'}[path.suffix];gallery=gallery.replace(path.relative_to(ROOT).as_posix(),'data:'+mime+';base64,'+base64.b64encode(path.read_bytes()).decode())
+ gallery=gallery.replace('<body>','<body><script>Object.defineProperty(window,"localStorage",{value:{data:{},getItem(k){return this.data[k]??null},setItem(k,v){this.data[k]=String(v)}}});</script>',1)
+ gp=b.new_page(viewport={'width':1440,'height':900});gp.on('pageerror',lambda e:errors.append(str(e)));gp.set_content(gallery);assert gp.locator('#count').inner_text()=='55 recipes';assert gp.locator('.tile').count()==18;gp.locator('#nextPage').click();assert gp.locator('#pageNumber').inner_text()=='Page 2 of 4';gp.locator('#search').fill('lemon bars');assert gp.locator('#count').inner_text()=='1 recipe';gp.locator('.preview').click();assert gp.locator('#useBlank').get_attribute('href').endswith('mode=blank');assert gp.locator('#useDesign').get_attribute('href').endswith('mode=design');assert gp.locator('#useFormat').get_attribute('href').endswith('mode=format');gp.locator('#close').click();gp.locator('#collection').select_option('blank');assert gp.locator('#count').inner_text()=='1 template';gp.locator('.preview').click();assert gp.locator('#ingredients').inner_text().startswith('Ingredient one');assert not errors,errors;print('PASS gallery search, paging, blank template and design reuse links');b.close()
 
 
 
