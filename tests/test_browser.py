@@ -36,6 +36,7 @@ with sync_playwright() as p:
  page.locator('[data-property=text]').fill('Mix.\nBake.');assert page.evaluate("selected()[0].text")== 'Mix.\nBake.'
  page.click('#fit');page.evaluate('setSelect([])');page.screenshot(path=str(root/'tests'/'preview.png'))
  page.on('dialog',lambda d:d.accept())
+ page.locator('#exportMenu summary').click()
  with page.expect_download() as d:page.click('#png')
  assert d.value.suggested_filename=='recipe-card.png'
  with page.expect_download() as d:page.click('#save')
