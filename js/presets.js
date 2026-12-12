@@ -11,13 +11,14 @@ function sampleProject(r){
  const s={version:1,width:5,height:7,style:sampleStyleStart+i,layout:[0,11,2,4,7,5][layout],border,borderWidth:4,borderInset:.045,borderDepth:.155,borderOpacity:1,borderColor:edge,background:bg,columns:1,objects:[],sampleIndex:i};
  const c=document.createElement('canvas').getContext('2d'),margin=borderSafe(s)+9,L=margin,R=w-margin,C=R-L,T=margin,B=h-margin,gap=12;
  const make=(role,text,size,more={})=>({id:'sample-'+i+'-'+role,name:role==='directions'?'Directions':role[0].toUpperCase()+role.slice(1),role,type:'text',text,heading:'',x:0,y:0,w:1,h:.1,size,font:'Georgia',color:ink,accent,align:'left',valign:'middle',autoFit:false,columns:1,list:'plain',spacing:1.16,opacity:1,rotation:0,...more});
- const t=make('title',r.title,32,{bold:true,color:accent,align:'center',spacing:1.04}),me=make('meta',r.yield+'  •  '+r.time,12.5,{align:'center',color:accent}),ing=make('ingredients',r.ingredients,18,{heading:'Ingredients',list:'bullets'}),dir=make('directions',r.directions,18,{heading:'Directions',list:'numbered'}),story=make('story',r.story,10.7,{italic:true,align:'center'}),notes=make('notes',r.notes,9.6,{align:'center'});
+ const titleFont=['Georgia','Georgia','Garamond','Georgia','Palatino Linotype','Trebuchet MS','Arial','Trebuchet MS','Garamond','Georgia','Georgia','Trebuchet MS','Georgia','Times New Roman','Georgia','Trebuchet MS','Georgia','Palatino Linotype','Georgia','Trebuchet MS','Trebuchet MS','Georgia','Palatino Linotype','Georgia'][i]||'Georgia';
+ const t=make('title',r.title,32,{font:titleFont,bold:true,color:accent,align:'center',spacing:1.04}),me=make('meta',r.yield+'  •  '+r.time,12.5,{align:'center',color:accent}),ing=make('ingredients',r.ingredients,18,{heading:'Ingredients',list:'bullets'}),dir=make('directions',r.directions,18,{heading:'Directions',list:'numbered'}),story=make('story',r.story,12.5,{italic:true,align:'center'}),notes=make('notes',r.notes,11.5,{align:'center'});
  const p={id:'sample-'+i+'-photo',name:'Photo',role:'photo',type:'image',src:r.photo,alt:r.alt,fit:'crop',shape:'rect',opacity:1,rotation:0};
  const box=(o,x,y,ww,hh)=>Object.assign(o,{x:x/w,y:y/h,w:ww/w,h:hh/h});
  const measure=(o,ww,size=o.size)=>textPlan(c,{...o,size,autoFit:false},ww,Infinity).needed+1;
  function choose(o,ww,maxH,maxSize=o.size,minSize=9){let z=maxSize;while(z>minSize&&measure(o,ww,z)>maxH)z-=.25;o.size=Math.max(minSize,z);return measure(o,ww)}
  function text(o,x,y,ww,hh=measure(o,ww)){box(o,x,y,ww,hh);return hh}
- let nh=choose(notes,C,30),sh=choose(story,C,44);text(notes,L,B-nh,C,nh);text(story,L,B-nh-5-sh,C,sh);let end=B-nh-sh-5-gap;
+ let sh=choose(story,C,44,12.5,11);text(story,L,B-sh,C,sh);let end=B-sh-gap;
  let bodyStart=T,bodyGap=14,half=(C-bodyGap)/2;
  // Body type is sized as a pair; the photo takes the remaining space.
  // All selected text rectangles retain the exact measured height, not the entire layout cell.
@@ -26,8 +27,8 @@ function sampleProject(r){
  function pair(x,y,ww,a,b){let hw=(ww-bodyGap)/2;box(ing,x,y,hw,a);box(dir,x+hw+bodyGap,y,hw,b)}
  if(layout===2){ // title and photo share the header; compact text columns below.
    let leftW=C*.49,photoW=C-leftW-bodyGap;let hh=header(L,T,leftW,125);let minRow=Math.max(126,hh);let [a,b]=chooseBody(half,half,end-T-minRow-gap,'columns');let rowH=end-T-Math.max(a,b)-gap;rowH=Math.max(minRow,rowH);t.y+=(rowH-hh)/2/h;me.y+=(rowH-hh)/2/h;box(p,L+leftW+bodyGap,T,photoW,rowH);pair(L,T+rowH+gap,C,a,b);
- }else if(layout===4){ // full-height right photo, stacked recipe on the left.
-   bodyStart=T+header(L,T,C)+gap;let leftW=C*.59,photoW=C-leftW-bodyGap,avail=end-bodyStart;let [a,b]=chooseBody(leftW,leftW,avail,'stack');let spare=Math.max(0,avail-a-b-bodyGap);text(ing,L,bodyStart+spare*.18,leftW,a);text(dir,L,bodyStart+spare*.18+a+bodyGap+spare*.40,leftW,b);box(p,L+leftW+bodyGap,bodyStart,photoW,avail);
+ }else if(layout===4){ // ingredients at left, balanced photo at right, directions below.
+   bodyStart=T+header(L,T,C)+gap;let leftW=C*.52,photoW=C-leftW-bodyGap,avail=end-bodyStart;let [a,b]=chooseBody(leftW,C,avail,'inset',155);let rowH=avail-b-bodyGap; text(ing,L,bodyStart+(rowH-a)/2,leftW,a);box(p,L+leftW+bodyGap,bodyStart,photoW,rowH);text(dir,L,bodyStart+rowH+bodyGap,C,b);
  }else if(layout===1){ // photo and ingredients side by side, full-width directions below.
    bodyStart=T+header(L,T,C)+gap;let photoW=C*.44,iw=C-photoW-bodyGap,avail=end-bodyStart;let minPhoto=145;let [a,b]=chooseBody(iw,C,avail,'inset',minPhoto);let rowH=avail-b-bodyGap;box(p,L,bodyStart,photoW,rowH);text(ing,L+photoW+bodyGap,bodyStart+(rowH-a)/2,iw,a);text(dir,L,bodyStart+rowH+bodyGap,C,b);
  }else if(layout===5){ // image first, then title and two columns.
@@ -35,7 +36,7 @@ function sampleProject(r){
  }else{ // top or bottom image with two text columns.
    bodyStart=T+header(L,T,C)+gap;let avail=end-bodyStart,[a,b]=chooseBody(half,half,avail-145-gap,'columns'),th=Math.max(a,b),ph=avail-th-gap;if(layout===3){pair(L,bodyStart,C,a,b);box(p,L,bodyStart+th+gap,C,ph)}else{box(p,L,bodyStart,C,ph);pair(L,bodyStart+ph+gap,C,a,b)}
  }
- s.objects=[t,p,me,ing,dir,story,notes];return s;
+ notes.text='Generated food image for illustration.';notes.size=11;let cw=p.w*w,ch=measure(notes,cw),oldH=p.h*h; p.h=Math.max(20,oldH-ch-4)/h;text(notes,p.x*w,(p.y+p.h)*h+3,cw,ch);s.objects=[t,p,me,ing,dir,story,notes];return s;
 }
 
 /* V9.7: solid material frame patterns; appended IDs preserve REC files. */

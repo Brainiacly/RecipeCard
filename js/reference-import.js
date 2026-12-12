@@ -1,0 +1,23 @@
+/* Read only document text. No embedded HTML, scripts, macros, external relationships or formulas are executed. */
+async function readReferenceDocument(file){
+ const ext=file.name.split('.').pop().toLowerCase();if(file.size>8000000)throw Error('File exceeds the 8 MB reference limit.');
+ if(['txt','csv','md','tsv','log'].includes(ext))return file.text();
+ if(ext==='pdf'){
+   // Load the parser only on explicit PDF import. The document bytes stay in the browser.
+   const pdfjs=await import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs');
+   pdfjs.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+   const task=pdfjs.getDocument({data:new Uint8Array(await file.arrayBuffer()),isEvalSupported:false,disableFontFace:true,useSystemFonts:false});
+   const doc=await task.promise;try{if(doc.numPages>250)throw Error('PDF exceeds 250 pages.');let out=[];for(let n=1;n<=doc.numPages;n++){const page=await doc.getPage(n),content=await page.getTextContent();out.push('Page '+n+'\n'+content.items.map(i=>i.str+(i.hasEOL?'\n':' ')).join(''));page.cleanup()}return out.join('\n\n')}finally{await task.destroy()}
+ }
+ if(!['docx','xlsx','pptx'].includes(ext))throw Error('Use TXT, CSV, DOCX, XLSX, PPTX or PDF. Legacy and macro-enabled files are not supported.');
+ const data=new Uint8Array(await file.arrayBuffer()),dv=new DataView(data.buffer),decoder=new TextDecoder();let end=-1;
+ for(let p=data.length-22;p>=Math.max(0,data.length-65557);p--)if(dv.getUint32(p,true)===0x06054b50){end=p;break}if(end<0)throw Error('Invalid Office document.');
+ const count=dv.getUint16(end+10,true),entries=new Map();let p=dv.getUint32(end+16,true);if(count>5000)throw Error('Too many archive entries.');
+ for(let j=0;j<count;j++){if(p+46>data.length||dv.getUint32(p,true)!==0x02014b50)throw Error('Invalid archive directory.');let flags=dv.getUint16(p+8,true),method=dv.getUint16(p+10,true),packed=dv.getUint32(p+20,true),size=dv.getUint32(p+24,true),n=dv.getUint16(p+28,true),extra=dv.getUint16(p+30,true),comment=dv.getUint16(p+32,true),local=dv.getUint32(p+42,true);if(p+46+n+extra+comment>data.length)throw Error('Invalid archive entry.');let name=decoder.decode(data.subarray(p+46,p+46+n));entries.set(name,{flags,method,packed,size,local});p+=46+n+extra+comment;}
+ let total=0;async function xml(name){let e=entries.get(name);if(!e)return null;if(e.flags&1||e.size>10000000||total+e.size>20000000||e.local+30>data.length||dv.getUint32(e.local,true)!==0x04034b50)throw Error('Unsupported or oversized archive entry.');total+=e.size;let start=e.local+30+dv.getUint16(e.local+26,true)+dv.getUint16(e.local+28,true);if(start+e.packed>data.length)throw Error('Invalid entry length.');let bytes=data.subarray(start,start+e.packed);if(e.method===8){const reader=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();let chunks=[],length=0;try{while(true){let r=await reader.read();if(r.done)break;length+=r.value.length;if(length>e.size||length>10000000)throw Error('Archive expansion limit exceeded.');chunks.push(r.value)}}finally{await reader.cancel()}bytes=new Uint8Array(await new Blob(chunks).arrayBuffer())}else if(e.method!==0)throw Error('Unsupported archive compression.');if(bytes.length!==e.size)throw Error('Invalid expanded length.');const t=decoder.decode(bytes);if(/<!DOCTYPE|<!ENTITY/i.test(t))throw Error('XML declarations not allowed.');const d=new DOMParser().parseFromString(t,'application/xml');if(d.querySelector('parsererror'))throw Error('Invalid document XML.');return d}
+ const all=(node,name)=>node?[...node.getElementsByTagNameNS('*',name)]:[],text=(node)=>all(node,'t').map(n=>n.textContent).join(''),ordered=(re)=>[...entries.keys()].filter(k=>re.test(k)).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));let result=[];
+ if(ext==='docx'){let d=await xml('word/document.xml');if(!d)throw Error('Missing Word document body.');result=all(d,'p').map(text)}
+ if(ext==='pptx'){for(let name of ordered(/^ppt\/slides\/slide\d+\.xml$/)){let d=await xml(name);result.push('Slide '+name.match(/(\d+)\.xml/)[1],...all(d,'p').map(text),'')}}
+ if(ext==='xlsx'){let shared=all(await xml('xl/sharedStrings.xml'),'si').map(text);for(let name of ordered(/^xl\/worksheets\/sheet\d+\.xml$/)){let d=await xml(name);result.push('Sheet '+name.match(/(\d+)\.xml/)[1]);for(let row of all(d,'row'))result.push(all(row,'c').map(c=>{let v=all(c,'v')[0]?.textContent??'';return c.getAttribute('t')==='s'?shared[+v]??'':c.getAttribute('t')==='inlineStr'?text(c):v}).join('\t'));result.push('')}}
+ return result.join('\n');
+}
