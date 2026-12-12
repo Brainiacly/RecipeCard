@@ -29,7 +29,8 @@ with sync_playwright() as p:
  page.evaluate("setSelect([state.objects.find(o=>o.type==='text').id])")
  assert page.locator('#flyTitle').inner_text()=='Text options'
  assert page.locator('#inspector [data-property=text]').is_visible()
- assert page.locator('#inspector [data-property=frameBorder]').count()==0
+ assert page.locator('#inspector [data-property=frameBorder]').is_visible()
+ assert page.get_by_label('Section border',exact=True).count()==1
  page.evaluate("setSelect([state.objects.find(o=>o.type==='image').id])")
  assert page.locator('#flyTitle').inner_text()=='Picture options & border'
  assert page.locator('#inspector [data-property=frameBorder]').is_visible()

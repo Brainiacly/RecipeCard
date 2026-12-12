@@ -1,8 +1,8 @@
-# Recipe Card Studio — V9.8 update
+# Recipe Card Studio — Version 10.0
 
 Created by Brian Phillips.
 
-Overlay this update on V9.6; retain the unchanged application files and the repository's .git folder. Open index.html or deploy to GitHub Pages. The Design gallery link opens gallery.html; choosing a design requires confirmation before replacing the current draft.
+Overlay the Version 10 update on V9.15 or V9.15.1; retain the unchanged application files and the repository's .git folder. Open index.html or deploy to GitHub Pages. The Design gallery link opens gallery.html; choosing a design requires confirmation before replacing the current draft.
 
 ## V9.8 (includes V9.7)
 
@@ -12,9 +12,9 @@ Overlay this update on V9.6; retain the unchanged application files and the repo
 - Night mode is the initial default. Light mode uses muted, low-glare surfaces and dark text; existing explicit theme preferences are honored. Card colors and exports remain unchanged.
 - About dialog and original SVG silverware peace symbol in the editor, gallery and browser tab.
 
-## Double-sided beta
+## Double-sided cards
 
-Select **Double-sided Beta** above the card preview to create a matching blank reverse. Use **Front · 1** or **Back · 2** to edit each side independently. Both sides share paper dimensions; objects, designs and layer order are independent. The reverse inherits the front's starting border and background. Turning the beta off returns to the front without deleting the reverse draft. The REC file and autosave retain both sides and the active side, including when the reverse is temporarily disabled. New Recipe or choosing a sample replaces the whole project after confirmation. Save a backup before doing so. Older single-sided REC projects still work.
+Select **Double-sided** in the bottom toolbar to create a matching blank reverse. Use **Front · 1** or **Back · 2** to edit each side independently. Both sides share paper dimensions; objects, designs and layer order are independent. The reverse inherits the front's starting border and background. Turning double-sided mode off returns to the front without deleting the reverse draft. The REC file and autosave retain both sides and the active side, including when the reverse is temporarily disabled. New Recipe or choosing a sample replaces the whole project after confirmation. Save a backup before doing so. Older single-sided REC projects still work.
 
 PDF downloads contain one page for ordinary cards or two same-size pages in front-then-back order when double-sided mode is enabled. Select the desired side to download a JPG or PNG; the filename identifies the side. For physical duplex printing, select your printer's two-sided printing and correct flip edge; test orientation and alignment on plain paper first. Print offsets and front/back registration depend on the printer. Existing raster-export limitations apply.
 
@@ -62,3 +62,12 @@ Additional regression tests passed: `test_frames_v911.py` (118 nonempty distinct
 - Open Themes & layouts → Layered background textures. Set up to two independent texture layers, each with a category, preview, opacity and scale. Select None to remove a layer. Textures are procedural, local, repeatable and printable; no external image service is required.
 - Existing REC and autosave serialization preserves the new properties. Existing cards without these properties render as before.
 - Tested using Chromium: section border and removal, divider category filtering and insertion, both texture layers and all texture renderers; V9.14 frame regression test also passed. Physical printing and comprehensive mobile regression have not been tested for this update.
+
+## Version 10.0 — Integrated editing and print release
+
+- The white side handles resize the box without changing the font size. Blue corner handles proportionally scale the object and its text; if needed, text height grows to avoid clipping. **Fit text box** uses the current font size and measured content, including headings, frames and advanced formatting. The Font panel supports top, middle and bottom vertical alignment, with middle as the default. Explicit optional shrink-to-fit remains available.
+- All 24 sample cards use measured compact text boxes and six adaptive compositions that allocate remaining space to imagery. Existing saved projects are not overwritten; reopen a sample to use its revised composition. Changing paper size proportionally scales and centers objects to fit, rather than stretching them. Custom arrangements may need repositioning after changes.
+- Double-sided mode is optional, off by default, with its toggle in the footer and the side controls visible only when enabled. Both sides retain their content when switched off.
+- Save As includes direct PDF, PNG, JPEG, REC and **Print card**. Print card and Ctrl/Cmd+P use a dedicated document with clean 300-dpi rendered images at the selected physical dimensions, not the zoomed editor or selection handles. PDF includes both sides in front/back order when enabled; image exports use the active side and carry 300-dpi resolution metadata. Content-rights acknowledgments remain required. The status and export confirmation flag text overflow, possible text-box overlap and objects outside the page. Overlap warnings are conservative bounding-box checks; intentional overlap may be allowed.
+- Testing: `python tests/test_v10_integration.py` (Playwright, Chromium, Pillow, PyMuPDF). Tested the 24 measured sample layouts, all 105 themes, 119 borders, 18 layouts, nine standard paper sizes in both orientations on the default recipe, actual side/corner drags, mixed typography, combined frames/textures/dividers, REC download/reopen, simulated restart, one- and two-page PDF downloads, PNG/JPEG dimensions and DPI metadata, Chromium printing of the dedicated print document, and seven viewport sizes. Nine current feature regression scripts also passed: test_decorations_v915, test_effects_v910, test_frames_v911, test_frames_v914, test_object_tools_v95, test_space_v911, test_v912, test_v913, test_v97. Older tests may reflect superseded controls or pre-acknowledgment exports.
+- Limits: Chromium navigation was blocked in the QA environment, so browser tests inline the same local resources, and persistence uses simulated storage. Native printer dialogs, physical duplex registration, actual mobile devices, Safari, live external services, all possible feature combinations, and custom-font persistence have not been certified. Rotated selections still have rectangular editing handles. Advanced typography retains its plain single-column restriction. The sample recipes retain their prior sourcing and kitchen-test disclosures.
