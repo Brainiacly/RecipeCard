@@ -52,3 +52,8 @@ html[data-theme=dark] #rightRail button[aria-pressed=true]{background:var(--acce
 #panelbody,#flyBody{padding-bottom:24px;scroll-padding-bottom:24px}
 #actionFooter{flex:none}#actionFooter nav{min-width:0}#rightRail button{flex-shrink:0}
 @media(max-width:849px){#rightRail{min-height:42px;overflow-x:auto;overflow-y:hidden}header .file-actions{overflow:visible}#actionFooter nav{padding-bottom:max(4px,env(safe-area-inset-bottom))}}
+
+/* V9.2: right-align file actions; keep formatting on its own stable row. */
+header .file-actions{margin-inline-start:auto;justify-content:flex-end;min-width:0;max-width:100%;flex-wrap:wrap;overflow:visible}
+header #contextTools{flex:0 0 100%;width:100%;min-width:0}
+@media(max-width:849px){header .file-actions{flex:1 1 100%;justify-content:flex-end;margin-inline-start:0}}
