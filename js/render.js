@@ -42,7 +42,7 @@ function pictureFrameGeometry(w,h,o){
  const m=Math.min(w,h),depth=Math.max(.25,Math.min(m*.20,Math.max(.015,Number(o.frameDepth??.08))*96));
  const placement=o.framePlacement||'inside',outside=placement==='outside'?depth:placement==='center'?depth/2:0;
  const inset=Math.max(0,Math.min(m*.25,(Number(o.frameInset)||0)*96));
- const offset=outside-inset;return {x:-offset,y:-offset,w:w+2*offset,h:h+2*offset,depth,outside:Math.max(0,offset)};
+ const offset=outside-inset;return {x:-offset,y:-offset,w:w+2*offset,h:h+2*offset,depth,outside:Math.max(0,offset),strokeOutside:outside,placement};
 }
 function frameContrast(color){const hex=/^#[0-9a-f]{6}$/i.test(color)?color:'#776348';const rgb=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16));const target=(.2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2])>150?18:245;return '#'+rgb.map(n=>Math.round(n*.26+target*.74).toString(16).padStart(2,'0')).join('')}
 // Distinguish the artwork families that share a procedural drawing routine.
@@ -52,7 +52,7 @@ const frameArtCache=new Map();let frameCachePixels=0;
 function pictureFrame(c,w,h,o,s){
  const f=pictureFrameGeometry(w,h,o);if(!f)return;const {x,y,w:W,h:H,depth:d}=f;if(W<=2*d||H<=2*d)return;
  const id=Number(o.frameBorder),color=o.frameColor||s.borderColor||'#776348',name=borders[id],shape=o.shape||'rect',back=frameContrast(color),accent=frameAccents[id]||styles.find(t=>t[6]===id)?.[3]||back;
- const resolution=Math.min(3,2048/Math.max(W,H));const key=JSON.stringify([id,W,H,d,shape,color,accent,o.frameSolid!==false,s.borderWidth,o.frameFinish,o.frameFinishStrength,resolution]);
+ const resolution=Math.min(3,2048/Math.max(W,H));const key=JSON.stringify([id,W,H,d,shape,color,accent,o.frameSolid!==false,s.borderWidth,o.frameFinish,o.frameFinishStrength,resolution,f.placement,f.strokeOutside]);
  if(frameArtCache.has(key)){const cached=frameArtCache.get(key);frameArtCache.delete(key);frameArtCache.set(key,cached);c.drawImage(cached,x,y,W,H);return;}
  const material=typeof materialPalette==='function'?materialPalette(name):null;
  const palette=material||(/wood/i.test(name)?['#70492b','#d0a06b','#8b5c36']:/copper/i.test(name)?['#7b482c','#f0bc93','#a65b36']:/metal|iron|silver|steel/i.test(name)?['#4c5760','#d5dce2','#7a8993']:null);
@@ -72,14 +72,19 @@ function pictureFrame(c,w,h,o,s){
    borderArt(ac,aw,ah,{...fs,width:aw/96,height:ah/96});
    tc.drawImage(art,0,0,art.width,d*art.height/ah,0,0,tw,th);
    const pattern=rc.createPattern(tile,'repeat');if(pattern){pattern.setTransform(new DOMMatrix().scale(tw/tile.width,th/tile.height));rc.fillStyle=pattern;rc.fillRect(0,0,W,H)}
-   // The shaped outlines retain the frame's silhouette and improve visibility
-   // for styles made solely of corner ornaments or thin lines.
-   rc.strokeStyle=palette?palette[0]:color;rc.lineWidth=Math.max(.5,d*.10);shapePath(rc,W-d*.12,H-d*.12,shape,d*.06,d*.06);rc.stroke();
-   if([6,7,8,9,10,24,25,26,28,29,42,89,96,106,107].includes(id)){const k=[24,29].includes(id)?.30:[6,25,28].includes(id)?.84:.58;rc.strokeStyle=accent;rc.lineWidth=Math.max(.5,d*.09);shapePath(rc,W-2*d*k,H-2*d*k,shape,d*k,d*k);rc.stroke();}
+   // Draw on the actual image contour. Scaling a second star/heart inward
+   // is not a constant-width inset and can erase or disconnect concave edges.
+   const q=f.strokeOutside,sw=W-2*q,sh=H-2*q;
+   rc.strokeStyle=palette?palette[0]:color;rc.lineJoin='round';rc.lineCap='round';rc.lineWidth=Math.max(1,d*.32);shapePath(rc,sw,sh,shape,q,q);rc.stroke();
+   if([6,7,8,9,10,24,25,26,28,29,42,89,96,106,107].includes(id)){rc.strokeStyle=accent;rc.lineWidth=Math.max(.5,d*.09);rc.setLineDash([Math.max(1,d*.6),Math.max(1,d*.35)]);shapePath(rc,sw,sh,shape,q,q);rc.stroke();rc.setLineDash([]);}
+
  }
  surfacePaint(rc,W,H,o.frameFinish,Number(o.frameFinishStrength??.65));
  // Mask the complete artwork to the frame, leaving the photograph untouched in the opening.
- const mask=document.createElement('canvas');mask.width=layer.width;mask.height=layer.height;const mc=mask.getContext('2d');mc.scale(mask.width/W,mask.height/H);mc.fillStyle='#fff';shapePath(mc,W,H,shape);mc.fill();mc.globalCompositeOperation='destination-out';shapePath(mc,W-2*d,H-2*d,shape,d,d);mc.fill();
+ const mask=document.createElement('canvas');mask.width=layer.width;mask.height=layer.height;const mc=mask.getContext('2d');mc.scale(mask.width/W,mask.height/H);mc.fillStyle='#fff';mc.strokeStyle='#fff';
+ if(shape==='rect'){shapePath(mc,W,H,shape);mc.fill();mc.globalCompositeOperation='destination-out';shapePath(mc,W-2*d,H-2*d,shape,d,d);mc.fill();}
+ else {const q=f.strokeOutside,sw=W-2*q,sh=H-2*q;mc.lineJoin='round';mc.lineCap='round';mc.lineWidth=f.placement==='center'?d:2*d;shapePath(mc,sw,sh,shape,q,q);mc.stroke();if(f.placement!=='center'){mc.globalCompositeOperation=f.placement==='outside'?'destination-out':'destination-in';shapePath(mc,sw,sh,shape,q,q);mc.fill();}}
+
  rc.save();rc.setTransform(1,0,0,1,0,0);rc.globalCompositeOperation='destination-in';rc.drawImage(mask,0,0);rc.restore();c.drawImage(layer,x,y,W,H);
  const pixels=layer.width*layer.height;
  if(pixels<=4000000){while(frameArtCache.size>=24||frameCachePixels+pixels>6000000){const first=frameArtCache.keys().next().value;if(first===undefined)break;const old=frameArtCache.get(first);frameCachePixels-=old.width*old.height;frameArtCache.delete(first)}frameArtCache.set(key,layer);frameCachePixels+=pixels;}

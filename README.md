@@ -46,3 +46,11 @@ Tests: python tests/test_duplex_v98.py, python tests/test_v97.py, python tests/t
 - Checks run: `python tests/test_v913.py` and `python tests/test_v912.py` using headless Chromium. The tests cover drawing insertion, undo/redo, eyedropper sampling, REC round-trip, layer inclusion, advanced text layout, rotation, flips, frame material, paste, consent, About and viewport controls. This is not a complete regression audit or a physical print/device test.
 
 Additional regression tests passed: `test_frames_v911.py` (118 nonempty distinct frame renderings across eight shapes, with and without solid backing) and `test_space_v911.py` (new shapes and artwork).
+
+## V9.14 picture border correction (install over V9.13)
+
+- Picture properties provide **None — remove border** and **Remove picture border**, even when a category is active. Removal also clears the independent frame finish, without altering the photograph or its surface finish.
+- The category selector filters the actual available border choices; None stays available as a removal command. If the current border belongs to another category, the applied frame stays unchanged until you choose another one. The picture inspector shows the applied border name.
+- Page border categories are filtered as well. Changing a filter is not a design change.
+- Nonrectangular picture frames use a stroked shape contour and compositing mask, rather than subtracting two differently scaled shapes. This keeps concave outlines such as stars, crescents and hearts visible and supports inside, centered and outside placement. Original rectangular artwork remains available; curved frames adapt the artwork to the shape.
+- Browser regression coverage: `tests/test_frames_v914.py` and `tests/test_frames_v911.py`. The tests require Python, Playwright and Chromium; the app itself does not.
