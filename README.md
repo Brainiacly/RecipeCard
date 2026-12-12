@@ -54,3 +54,11 @@ Additional regression tests passed: `test_frames_v911.py` (118 nonempty distinct
 - Page border categories are filtered as well. Changing a filter is not a design change.
 - Nonrectangular picture frames use a stroked shape contour and compositing mask, rather than subtracting two differently scaled shapes. This keeps concave outlines such as stars, crescents and hearts visible and supports inside, centered and outside placement. Original rectangular artwork remains available; curved frames adapt the artwork to the shape.
 - Browser regression coverage: `tests/test_frames_v914.py` and `tests/test_frames_v911.py`. The tests require Python, Playwright and Chromium; the app itself does not.
+
+## V9.15 — Section frames, divider artwork and texture layers
+
+- Select a text box, open Object content, then Section border. The existing categorized frame library supports inside, centered and outside placement, depth, inset, backing, finish and removal. Border padding is included in both standard and advanced text measurement.
+- Open Dividers in the design toolbar (or Add content). Choose a visual thumbnail, orientation, color and stroke weight. Add the artwork or update a selected divider. The divider is an image layer, with the usual move, resize, rotate, duplicate, delete and export support. Egyptian-inspired pictograms are decorative, not a historical translation.
+- Open Themes & layouts → Layered background textures. Set up to two independent texture layers, each with a category, preview, opacity and scale. Select None to remove a layer. Textures are procedural, local, repeatable and printable; no external image service is required.
+- Existing REC and autosave serialization preserves the new properties. Existing cards without these properties render as before.
+- Tested using Chromium: section border and removal, divider category filtering and insertion, both texture layers and all texture renderers; V9.14 frame regression test also passed. Physical printing and comprehensive mobile regression have not been tested for this update.
