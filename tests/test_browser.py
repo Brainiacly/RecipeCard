@@ -15,19 +15,24 @@ with sync_playwright() as p:
  html=html.replace('<link rel="stylesheet" href="css/editor.css">','<style>'+ (root/'css/editor.css').read_text()+'</style>')
  page.set_content(html);page.wait_for_function("photo(starterImages[0]).naturalWidth>0")
  assert page.locator('#layout option').count()==18
- assert page.locator('#style option').count()==24
+ assert page.locator('#style option').count()==81
  for i in range(18):page.select_option('#layout',str(i))
- for i in range(24):page.select_option('#style',str(i))
- for i in range(37):page.select_option('#border',str(i))
+ for i in range(81):page.select_option('#style',str(i))
+ page.click('[data-panel=borderPanel]')
+ for i in range(97):page.select_option('#border',str(i))
+ page.locator('#borderInset').fill('0.2');page.locator('#borderInset').press('Tab');assert page.evaluate('state.borderInset')==.2
+ page.locator('#borderDepth').fill('0.24');page.locator('#borderDepth').press('Tab');assert page.evaluate('state.borderDepth')==.24
+ page.click('#fitBorder');assert page.evaluate('bounds(state.objects.filter(o=>!o.hidden)).x >= borderSafe(state)/(state.width*96)-.0001')
+ page.click('[data-panel=paperPanel]')
  for i in range(9):page.select_option('#paper',str(i))
- page.select_option('#paper','2');page.select_option('#style','0');page.select_option('#layout','0');page.select_option('#columns','2');assert page.evaluate("state.objects.find(o=>o.role==='ingredients').columns")==2
+ page.select_option('#paper','2');page.click('[data-panel=design]');page.select_option('#style','0');page.select_option('#layout','0');page.select_option('#columns','2');assert page.evaluate("state.objects.find(o=>o.role==='ingredients').columns")==2
  page.click('#all');assert page.evaluate('selection.length')==7
  page.click('#copy');page.click('#paste');assert page.evaluate('state.objects.length')==14
  page.click('#delete');assert page.evaluate('state.objects.length')==7
  page.click('#undo');assert page.evaluate('state.objects.length')==14
  page.click('#redo');assert page.evaluate('state.objects.length')==7
- page.click('#all'); before=page.evaluate('state.objects[0].w');page.locator('#inspector input[type=number]').first.fill('90');page.get_by_role('button',name='Apply scale').click();assert abs(page.evaluate('state.objects[0].w')-before*.9)<.001
- page.click('#undo');page.evaluate("setSelect([state.objects.find(o=>o.role==='directions').id])");page.get_by_role('button',name='Add step').click();assert page.evaluate("selected()[0].text.endsWith('New entry')")
+ page.click('#all'); before=page.evaluate('state.objects[0].w');page.click('[data-panel=arrangePanel]');page.locator('#arrangeInspector input[type=number]').first.fill('90');page.get_by_role('button',name='Apply scale').click();assert abs(page.evaluate('state.objects[0].w')-before*.9)<.001
+ page.click('#undo');page.evaluate("setSelect([state.objects.find(o=>o.role==='directions').id])");page.click('[data-panel=objectPanel]');page.get_by_role('button',name='Add step').click();assert page.evaluate("selected()[0].text.endsWith('New entry')")
  page.locator('[data-property=text]').fill('Mix.\nBake.');assert page.evaluate("selected()[0].text")== 'Mix.\nBake.'
  page.click('#fit');page.evaluate('setSelect([])');page.screenshot(path=str(root/'tests'/'preview.png'))
  page.on('dialog',lambda d:d.accept())
@@ -38,6 +43,6 @@ with sync_playwright() as p:
  page.locator('#file').set_input_files(str(root/'tests'/'test-project.json'))
  page.wait_for_timeout(300);assert page.evaluate('state.objects.length')==7
  assert not errors,errors
- print('PASS: 18 layouts, 24 styles, 37 borders, 9 sizes, columns, selection, group scaling, copy/paste/delete, undo/redo, step editing, PNG export, project save/load; no browser exceptions.')
+ print('PASS: 18 layouts, 81 themes, 97 border choices, 9 sizes, border inset/depth and fit, toolbar panels, columns, selection, group scaling, copy/paste/delete, undo/redo, step editing, PNG export, project save/load; no browser exceptions.')
  browser.close()
 server.shutdown()
