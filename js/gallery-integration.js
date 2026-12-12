@@ -1,0 +1,7 @@
+/* Gallery links are explicit actions, never replace a saved draft on refresh. */
+function updateAccessibleCard(){let summary=document.getElementById('accessibleCard');if(!summary)return;let parts=state.objects.filter(o=>!o.hidden).map(o=>o.type==='image'?(o.alt?'Image: '+o.alt:'Image (description not provided)'):[o.heading,o.text].filter(Boolean).join(': '));let text=parts.join('\n');if(summary.textContent!==text)summary.textContent=text;}
+const acc=document.createElement('div');acc.id='accessibleCard';acc.className='sr-only';canvas.after(acc);canvas.setAttribute('aria-describedby',acc.id);updateAccessibleCard();
+const requestedSample=new URLSearchParams(location.search).get('sample');if(requestedSample!==null){let i=Number(requestedSample);if(Number.isInteger(i)&&samples[i]){if(confirm('Open this gallery sample? Save your current recipe first if needed.')){action(()=>{state=sampleProject(samples[i]);selection=[]});$('sampleSource').href=samples[i].source||'';$('sampleSource').hidden=!samples[i].source;$('sampleSource').textContent='Published reference: '+samples[i].author;}}try{window.history.replaceState(null,'',location.pathname+location.hash)}catch(e){}}
+$('samplesMenu').onclick=()=>{location.href='gallery.html'};
+for(const o of state.objects){if(o.type==='image'&&o.alt===undefined){let r=samples.find(r=>r.photo===o.src);o.alt=r?.alt||''}}
+updateAccessibleCard();saveLocal();
