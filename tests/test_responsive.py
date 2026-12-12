@@ -14,7 +14,7 @@ with sync_playwright() as p:
   import re
   html=(root/'index.html').read_text()
   html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split("?")[0]).read_text()+'</script>',html)
-  html=html.replace('<link rel="stylesheet" href="css/editor.css?v=5">','<style>'+ (root/'css/editor.css').read_text()+'</style>')
+  html=html.replace('<link rel="stylesheet" href="css/editor.css?v=6">','<style>'+ (root/'css/editor.css').read_text()+'</style>')
   page.set_content(html);page.wait_for_timeout(250)
   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(w,h,'horizontal overflow')
   assert page.locator('#stage').bounding_box()['height']>30,(w,h,'stage')

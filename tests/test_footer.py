@@ -11,7 +11,7 @@ with sync_playwright() as p:
  import re
  html=(root/'index.html').read_text()
  html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split('?')[0]).read_text()+'</script>',html)
- html=html.replace('<link rel="stylesheet" href="css/editor.css?v=5">','<style>'+ (root/'css/editor.css').read_text()+'</style>')
+ html=html.replace('<link rel="stylesheet" href="css/editor.css?v=6">','<style>'+ (root/'css/editor.css').read_text()+'</style>')
  for w,h in [(320,568),(390,844),(768,1024),(844,390),(1440,900)]:
   page=b.new_page(viewport={'width':w,'height':h});page.set_content(html);page.wait_for_function('typeof state!=="undefined" && state.objects.length>0')
   page.evaluate("setSelect([state.objects.find(o=>o.role==='title').id])");page.click('[data-panel=fontPanel]');f=page.locator('[data-property=size]');

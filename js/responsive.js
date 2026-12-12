@@ -3,7 +3,7 @@
  const media=matchMedia('(min-width:850px)'), tools=$('tools'), toggle=$('collapseTools');
  let scheduled=0;
  function fitSoon(){if(!autoFitView)return;cancelAnimationFrame(scheduled);scheduled=requestAnimationFrame(()=>{if(autoFitView&&!drag&&$('stage').clientHeight>0)fitView()})}
- function collapsed(value){tools.classList.toggle('collapsed',value);toggle.textContent=value?'Show tools':'Hide tools';toggle.setAttribute('aria-expanded',String(!value));fitSoon()}
+ function collapsed(value){tools.classList.toggle('collapsed',value);toggle.textContent=value?'Show editor':'Hide editor';toggle.setAttribute('aria-expanded',String(!value));fitSoon()}
  collapsed(!media.matches);
  media.addEventListener('change',e=>collapsed(!e.matches));
  toggle.addEventListener('click',()=>collapsed(!tools.classList.contains('collapsed')));

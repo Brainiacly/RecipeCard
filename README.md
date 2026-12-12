@@ -37,3 +37,8 @@ The card opens at the largest zoom that fits both available workspace dimensions
 ## V5
 Font sizes accept 1–200 canvas pixels in 0.01 increments, with two decimal places displayed. Auto fit may reduce the rendered size; disable it for exact sizing. Selection actions remain in a persistent bottom dock, and checkbox labels align horizontally.
 Run `python tests/test_footer.py` for precision and footer regression checks.
+
+## V6 recipe-first workspace
+The Recipe panel is the default. Choose Title, Servings & time, Ingredients, Steps, Family story, Notes or Photo. Entries can be added, removed and reordered. Design & layout opens Themes, Borders, Paper and Add; Object tools opens Content, Font, Arrange and Layers. The card fits the available workspace with reduced padding; Hide editor enlarges the workspace. Existing saved projects remain compatible. `tests/test_builder.py` checks the new workflow in Chromium using an inline test harness. Older regression tests may require opening the secondary menus before clicking their controls.
+
+V6 also moves the secondary menus into the top toolbar, leaving the form area scrollable. Arrange offers left/right/top/bottom alignment to the safe border and horizontal/vertical centering of the selection. Dragging within eight screen pixels of the card center snaps to the center and shows a temporary guide; hold Alt to bypass snapping. X/Y and dimensions are percentages of the card. `python tests/test_alignment.py` and `python tests/test_auto_fit.py` verify center alignment, guides and startup fitting. Tests use Chromium, not physical touch devices or printers.

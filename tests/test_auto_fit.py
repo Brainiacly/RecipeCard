@@ -16,10 +16,10 @@ with sync_playwright() as p:
  import re
  html=(root/'index.html').read_text()
  html=re.sub(r'<script src="([^"]+)"></script>',lambda m:'<script>'+ (root/m[1].split('?')[0]).read_text()+'</script>',html)
- html=html.replace('<link rel="stylesheet" href="css/editor.css?v=5">','<style>'+ (root/'css/editor.css').read_text()+'</style>')
+ html=html.replace('<link rel="stylesheet" href="css/editor.css?v=6">','<style>'+ (root/'css/editor.css').read_text()+'</style>')
  for w,h in [(320,568),(390,844),(768,1024),(844,390),(1440,900),(2560,1440)]:
   page.close();page=browser.new_page(viewport=dict(width=w,height=h));page.on('pageerror',lambda e:errors.append(str(e)));page.set_content(html);check();print('PASS startup fit',w,h)
- page.click('[data-panel=paperPanel]');page.select_option('#paper','0');check();page.select_option('#orientation','Landscape');check();page.click('#undo');check();page.click('#new');check()
+ page.click('#showDesign');page.click('[data-panel=paperPanel]');page.select_option('#paper','0');check();page.select_option('#orientation','Landscape');check();page.click('#undo');check();page.click('#new');check()
  page.evaluate("$('zoom').value=50;$('zoom').dispatchEvent(new Event('input'))");page.set_viewport_size(dict(width=1200,height=800));page.wait_for_timeout(150);assert page.evaluate('zoom')==.5;page.click('#fit');check();assert not errors,errors
  print('PASS paper changes, orientation, undo, new, manual zoom and fit')
  browser.close()
